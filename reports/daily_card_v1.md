@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-11-28T16:03Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-11-28T16:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 184 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 49 · research predictions: 228
+Predictions in the next window: 178 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 47 · research predictions: 224
 
 ## 1. Best predictions today
 
@@ -17,39 +17,39 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 5 | football | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | double_chance | 1X | 81.4% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | no price | no |
 | 6 | football | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | double_chance | X2 | 81.2% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | no price | no |
 | 7 | football | Nice v Troyes | 2026-11-28T19:45 | double_chance | 1X | 80.1% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.25 | no price | no |
-| 8 | football | Angers v RC Lens | 2026-11-28T16:15 | double_chance | X2 | 79.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.26 | no price | no |
-| 9 | football | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | double_chance | 12 | 79.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 10 | football | VfB Stuttgart v Eintracht Frankfurt | 2026-11-28T17:30 | double_chance | 12 | 79.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 11 | football | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | double_chance | 12 | 78.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 12 | football | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | double_chance | 12 | 78.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 13 | football | Everton v Liverpool | 2026-11-29T12:00 | double_chance | X2 | 78.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 14 | football | Paris Saint Germain v Lorient | 2026-11-28T19:45 | 1x2 | home | 77.7% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | 1.21 (smarkets) | no |
-| 15 | football | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | double_chance | 12 | 77.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
-| 16 | football | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | double_chance | 1X | 76.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 17 | football | Angers v RC Lens | 2026-11-28T16:15 | double_chance | 12 | 76.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 18 | football | Nice v Troyes | 2026-11-28T19:45 | double_chance | 12 | 76.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 19 | football | PSV Eindhoven v Go Ahead Eagles | 2026-11-28T17:45 | 1x2 | home | 76.1% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | 1.22 (coral) | no |
-| 20 | football | Hearts v Celtic | 2026-11-29T15:00 | double_chance | 12 | 76.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 21 | football | Feyenoord v Ajax | 2026-11-29T13:30 | double_chance | 12 | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 22 | football | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | double_chance | X2 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 23 | football | SC Freiburg v RB Leipzig | 2026-11-29T14:30 | double_chance | 12 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 24 | football | SC Cambuur v Sparta Rotterdam | 2026-11-28T20:00 | double_chance | 12 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 25 | football | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | double_chance | 12 | 75.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 26 | football | Ipswich Town v Aston Villa | 2026-11-28T17:30 | double_chance | 12 | 75.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 27 | football | Crystal Palace v Hull City | 2026-11-29T14:05 | double_chance | 1X | 75.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 28 | football | Everton v Liverpool | 2026-11-29T12:00 | double_chance | 12 | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 29 | football | VfB Stuttgart v Eintracht Frankfurt | 2026-11-28T17:30 | double_chance | 1X | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 30 | football | Swansea City v Cardiff City | 2026-11-29T12:00 | double_chance | 12 | 75.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 31 | football | Auxerre v Marseille | 2026-11-29T14:00 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 32 | football | Fortuna Sittard v Heerenveen | 2026-11-29T13:30 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 33 | football | Sunderland v Tottenham Hotspur | 2026-11-29T14:05 | double_chance | X2 | 74.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 34 | football | Crystal Palace v Hull City | 2026-11-29T14:05 | double_chance | 12 | 74.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 35 | football | Le Mans FC v Lille | 2026-11-28T19:45 | double_chance | X2 | 74.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 36 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | 12 | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 37 | football | ADO Den Haag v FC Utrecht | 2026-11-29T11:15 | double_chance | 12 | 74.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 38 | football | Toulouse v Rennes | 2026-11-29T16:15 | double_chance | 12 | 73.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 39 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | 1X | 73.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 40 | football | Auxerre v Marseille | 2026-11-29T14:00 | double_chance | X2 | 73.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 8 | football | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | double_chance | 12 | 79.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 9 | football | VfB Stuttgart v Eintracht Frankfurt | 2026-11-28T17:30 | double_chance | 12 | 79.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 10 | football | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | double_chance | 12 | 78.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 11 | football | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | double_chance | 12 | 78.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 12 | football | Everton v Liverpool | 2026-11-29T12:00 | double_chance | X2 | 78.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 13 | football | Paris Saint Germain v Lorient | 2026-11-28T19:45 | 1x2 | home | 77.7% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | 1.21 (smarkets) | no |
+| 14 | football | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | double_chance | 12 | 77.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
+| 15 | football | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | double_chance | 1X | 76.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 16 | football | Nice v Troyes | 2026-11-28T19:45 | double_chance | 12 | 76.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 17 | football | PSV Eindhoven v Go Ahead Eagles | 2026-11-28T17:45 | 1x2 | home | 76.1% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | 1.22 (coral) | no |
+| 18 | football | Hearts v Celtic | 2026-11-29T15:00 | double_chance | 12 | 76.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 19 | football | Feyenoord v Ajax | 2026-11-29T13:30 | double_chance | 12 | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 20 | football | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | double_chance | X2 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 21 | football | SC Freiburg v RB Leipzig | 2026-11-29T14:30 | double_chance | 12 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 22 | football | SC Cambuur v Sparta Rotterdam | 2026-11-28T20:00 | double_chance | 12 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 23 | football | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | double_chance | 12 | 75.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 24 | football | Ipswich Town v Aston Villa | 2026-11-28T17:30 | double_chance | 12 | 75.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 25 | football | Crystal Palace v Hull City | 2026-11-29T14:05 | double_chance | 1X | 75.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 26 | football | Everton v Liverpool | 2026-11-29T12:00 | double_chance | 12 | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 27 | football | VfB Stuttgart v Eintracht Frankfurt | 2026-11-28T17:30 | double_chance | 1X | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 28 | football | Swansea City v Cardiff City | 2026-11-29T12:00 | double_chance | 12 | 75.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 29 | football | Auxerre v Marseille | 2026-11-29T14:00 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 30 | football | Fortuna Sittard v Heerenveen | 2026-11-29T13:30 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 31 | football | Sunderland v Tottenham Hotspur | 2026-11-29T14:05 | double_chance | X2 | 74.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 32 | football | Crystal Palace v Hull City | 2026-11-29T14:05 | double_chance | 12 | 74.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 33 | football | Le Mans FC v Lille | 2026-11-28T19:45 | double_chance | X2 | 74.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 34 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | 12 | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 35 | football | ADO Den Haag v FC Utrecht | 2026-11-29T11:15 | double_chance | 12 | 74.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 36 | football | Toulouse v Rennes | 2026-11-29T16:15 | double_chance | 12 | 73.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 37 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | 1X | 73.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 38 | football | Auxerre v Marseille | 2026-11-29T14:00 | double_chance | X2 | 73.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 39 | football | Le Havre v Strasbourg | 2026-11-28T19:45 | double_chance | 12 | 73.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 40 | football | Motherwell v Hibernian | 2026-11-28T17:45 | double_chance | 12 | 73.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -72,7 +72,6 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Brighton and Hove Albion v Newcastle United (2026-11-29T14:05) | double_chance: 1X | 81.4% | 1.23 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | FC Zwolle v AZ Alkmaar (2026-11-29T15:45) | double_chance: X2 | 81.2% | 1.23 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Nice v Troyes (2026-11-28T19:45) | double_chance: 1X | 80.1% | 1.25 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Angers v RC Lens (2026-11-28T16:15) | double_chance: X2 | 79.6% | 1.26 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | FC Zwolle v AZ Alkmaar (2026-11-29T15:45) | double_chance: 12 | 79.0% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | VfB Stuttgart v Eintracht Frankfurt (2026-11-28T17:30) | double_chance: 12 | 79.0% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | TSG Hoffenheim v Augsburg (2026-11-29T16:30) | double_chance: 12 | 78.9% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -81,7 +80,6 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Paris Saint Germain v Lorient (2026-11-28T19:45) | 1x2: home | 77.7% | 1.29 | 1.21 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | NEC Nijmegen v FC Twente Enschede (2026-11-29T19:00) | double_chance: 12 | 77.3% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | TSG Hoffenheim v Augsburg (2026-11-29T16:30) | double_chance: 1X | 76.6% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Angers v RC Lens (2026-11-28T16:15) | double_chance: 12 | 76.6% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Nice v Troyes (2026-11-28T19:45) | double_chance: 12 | 76.4% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | PSV Eindhoven v Go Ahead Eagles (2026-11-28T17:45) | 1x2: home | 76.1% | 1.31 | 1.22 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | Hearts v Celtic (2026-11-29T15:00) | double_chance: 12 | 76.0% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -117,7 +115,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 184 · NO_EXECUTABLE_PRICE 87 · P_BELOW_FLOOR 86 · NET_EV_NOT_POSITIVE 78 · COMMISSION_UNKNOWN 2 · PRICE_STALE 1
+ENGINE_STATUS_INELIGIBLE 178 · NO_EXECUTABLE_PRICE 84 · P_BELOW_FLOOR 83 · NET_EV_NOT_POSITIVE 77 · COMMISSION_UNKNOWN 2 · PRICE_STALE 1
 
 ## 4. Research predictions — not money eligible
 
@@ -186,14 +184,12 @@ _Model probabilities from research engines. Shown for information and to build a
 | Cambuur v Sparta Rotterdam (N1) | 2026-11-28 | total_corners | under 11.5 | 67.8% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Freiburg v RB Leipzig (D1) | 2026-11-29 | total_corners | under 10.5 | 67.7% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | St Truiden v Genk (B1) | 2026-11-29 | total_corners | under 11.5 | 67.7% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Angers v Lens (F1) | 2026-11-28 | total_corners | under 11.5 | 67.6% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Cercle Brugge v Mechelen (B1) | 2026-11-28 | total_corners | over 8.5 | 67.5% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Feyenoord v Ajax (N1) | 2026-11-29 | total_corners | under 11.5 | 67.4% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Le Havre v Strasbourg (F1) | 2026-11-28 | total_corners | under 10.5 | 67.1% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | For Sittard v Heerenveen (N1) | 2026-11-29 | total_corners | under 11.5 | 67.1% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Gil Vicente v Estoril (P1) | 2026-11-29 | total_corners | under 10.5 | 66.8% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | For Sittard v Heerenveen (N1) | 2026-11-29 | total_corners | over 8.5 | 66.8% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Angers v Lens (F1) | 2026-11-28 | total_corners | over 8.5 | 66.7% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Cercle Brugge v Mechelen (B1) | 2026-11-28 | total_corners | under 11.5 | 66.7% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Roma v Monza (I1) | 2026-11-29 | total_corners | under 10.5 | 66.6% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Feyenoord v Ajax (N1) | 2026-11-29 | total_corners | over 8.5 | 66.5% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -289,7 +285,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Charleroi v Beveren (B1) | 2026-11-28 | total_corners | over 9.5 | 57.1% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | St Truiden v Genk (B1) | 2026-11-29 | total_corners | under 10.5 | 57.1% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Hearts v Celtic (SC0) | 2026-11-29 | total_corners | over 9.5 | 57.0% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Angers v Lens (F1) | 2026-11-28 | total_corners | under 10.5 | 57.0% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Le Havre v Strasbourg (F1) | 2026-11-28 | total_corners | over 8.5 | 56.8% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Academico Viseu v Alverca (P1) | 2026-11-28 | total_corners | under 9.5 | 56.8% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Feyenoord v Ajax (N1) | 2026-11-29 | total_corners | under 10.5 | 56.7% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -312,7 +307,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Hearts v Celtic (SC0) | 2026-11-29 | total_corners | under 10.5 | 54.8% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Espanol v Getafe (SP1) | 2026-11-30 | total_corners | under 9.5 | 54.8% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Elche v Ath Madrid (SP1) | 2026-11-28 | total_corners | under 9.5 | 54.8% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Angers v Lens (F1) | 2026-11-28 | total_corners | over 9.5 | 54.8% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Inter v Genoa (I1) | 2026-11-28 | total_corners | under 9.5 | 54.7% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Lecce v Atalanta (I1) | 2026-11-30 | total_corners | over 8.5 | 54.7% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Casa Pia v Sp Braga (P1) | 2026-11-30 | total_corners | under 9.5 | 54.7% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |

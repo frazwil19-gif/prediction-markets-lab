@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-11-28T16:03Z · events scanned 29 · valid predictions 184 · high-P (≥70%) 49 · priced 95 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 184 · new paper bets 0 · Money Card qualified 0
+Run 2026-11-28T16:16Z · events scanned 28 · valid predictions 178 · high-P (≥70%) 47 · priced 92 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 178 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 184 · NO_EXECUTABLE_PRICE 87 · P_BELOW_FLOOR 86 · NET_EV_NOT_POSITIVE 78 · COMMISSION_UNKNOWN 2 · PRICE_STALE 1
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 178 · NO_EXECUTABLE_PRICE 84 · P_BELOW_FLOOR 83 · NET_EV_NOT_POSITIVE 77 · COMMISSION_UNKNOWN 2 · PRICE_STALE 1
 
 ## Candidates (latest run, best price per prediction)
 
@@ -19,7 +19,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 184 · NO_EXECUTABLE_PRICE 8
 | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | 1X | 81.4% | 1.23 | — | — | — | REJECT |
 | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | X2 | 81.2% | 1.23 | — | — | — | REJECT |
 | Nice v Troyes | 2026-11-28T19:45 | 1X | 80.1% | 1.25 | — | — | — | REJECT |
-| Angers v RC Lens | 2026-11-28T16:15 | X2 | 79.6% | 1.26 | — | — | — | REJECT |
 | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
 | VfB Stuttgart v Eintracht Frankfurt | 2026-11-28T17:30 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
 | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
@@ -29,7 +28,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 184 · NO_EXECUTABLE_PRICE 8
 | PSV Eindhoven v Go Ahead Eagles | 2026-11-28T17:45 | home | 78.2% | 1.28 | 1.22 (coral) | 82.0% | -4.6% | REJECT |
 | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | 12 | 77.3% | 1.29 | — | — | — | REJECT |
 | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 1X | 76.6% | 1.31 | — | — | — | REJECT |
-| Angers v RC Lens | 2026-11-28T16:15 | 12 | 76.6% | 1.31 | — | — | — | REJECT |
 | Nice v Troyes | 2026-11-28T19:45 | 12 | 76.4% | 1.31 | — | — | — | REJECT |
 | Hearts v Celtic | 2026-11-29T15:00 | 12 | 76.0% | 1.32 | — | — | — | REJECT |
 | Feyenoord v Ajax | 2026-11-29T13:30 | 12 | 75.9% | 1.32 | — | — | — | REJECT |
@@ -52,6 +50,8 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 184 · NO_EXECUTABLE_PRICE 8
 | Toulouse v Rennes | 2026-11-29T16:15 | 12 | 73.8% | 1.36 | — | — | — | REJECT |
 | Arsenal v Manchester City | 2026-11-29T16:30 | 1X | 73.7% | 1.36 | — | — | — | REJECT |
 | Auxerre v Marseille | 2026-11-29T14:00 | X2 | 73.5% | 1.36 | — | — | — | REJECT |
+| Le Havre v Strasbourg | 2026-11-28T19:45 | 12 | 73.4% | 1.36 | — | — | — | REJECT |
+| Motherwell v Hibernian | 2026-11-28T17:45 | 12 | 73.3% | 1.36 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
