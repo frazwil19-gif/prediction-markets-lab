@@ -2,8 +2,8 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 26 · Valid predictions: 166 · Sports: football
-Counts: >=70: 45 · >=75: 28 · >=80: 7 · >=85: 4 · >=90: 1 · >=95: 0
+Upcoming events: 29 · Valid predictions: 184 · Sports: football
+Counts: >=70: 49 · >=75: 31 · >=80: 7 · >=85: 4 · >=90: 1 · >=95: 0
 Settled yesterday: 109 · System: **HEALTHY** · API credits (last observed): 84
 
 ## Top predictions (P ≥ 80%)
@@ -22,7 +22,7 @@ Settled yesterday: 109 · System: **HEALTHY** · API credits (last observed): 84
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 1731 | 651 | EARLY | 4 | 81.1% → 100.0% |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 1740 | 651 | EARLY | 4 | 81.1% → 100.0% |
 | football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 246 | 218 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
@@ -30,14 +30,14 @@ Settled yesterday: 109 · System: **HEALTHY** · API credits (last observed): 84
 | nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 236 | 219 | EARLY | 31 | 84.2% → 93.5% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 159 | 122 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 56 | 41 | COLLECTING | 3 | 82.3% → 100.0% |
-| football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 1731 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
+| football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 1740 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
 ## System health
 
-- daily_scan: OK (last 2026-11-27T17:19:08.648067+00:00)
+- daily_scan: OK (last 2026-11-28T16:02:58.941969+00:00)
 - settlement: OK (last 2026-11-28T03:13:28.543858+00:00)
 - tennis_board: OK (last 2026-11-28T15:46:14.438594+00:00)
-- ci_tests: OK (last 2026-11-28T15:46:15.167506+00:00)
+- ci_tests: OK (last 2026-11-28T16:02:59.563348+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
