@@ -4,54 +4,54 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-11-28T07:18Z · events scanned 50 · valid predictions 326 · high-P (≥70%) 92 · priced 168 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 326 · new paper bets 0 · Money Card qualified 1
+Run 2026-11-28T15:46Z · events scanned 26 · valid predictions 166 · high-P (≥70%) 45 · priced 86 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 166 · new paper bets 0 · Money Card qualified 1
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 326 · PRICE_STALE 176 · P_BELOW_FLOOR 151 · NO_EXECUTABLE_PRICE 150 · NET_EV_NOT_POSITIVE 132 · COMMISSION_UNKNOWN 8
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 166 · PRICE_STALE 88 · P_BELOW_FLOOR 78 · NO_EXECUTABLE_PRICE 78 · NET_EV_NOT_POSITIVE 72 · COMMISSION_UNKNOWN 2
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
 | Paris Saint Germain v Lorient | 2026-11-28T19:45 | 1X | 91.9% | 1.09 | — | — | — | REJECT |
-| Rangers v Falkirk F.C. | 2026-11-28T15:00 | 1X | 90.6% | 1.10 | — | — | — | REJECT |
 | PSV Eindhoven v Go Ahead Eagles | 2026-11-28T17:45 | 1X | 89.7% | 1.11 | — | — | — | REJECT |
-| Hamburger SV v Bayern Munich | 2026-11-28T14:30 | X2 | 89.7% | 1.12 | — | — | — | REJECT |
 | PSV Eindhoven v Go Ahead Eagles | 2026-11-28T17:45 | 12 | 86.5% | 1.16 | — | — | — | REJECT |
 | Paris Saint Germain v Lorient | 2026-11-28T19:45 | 12 | 85.9% | 1.16 | — | — | — | REJECT |
-| Hamburger SV v Bayern Munich | 2026-11-28T14:30 | 12 | 85.3% | 1.17 | — | — | — | REJECT |
-| Rangers v Falkirk F.C. | 2026-11-28T15:00 | 12 | 85.2% | 1.17 | — | — | — | REJECT |
-| Leeds United v Coventry City | 2026-11-28T15:00 | 1X | 84.7% | 1.18 | — | — | — | REJECT |
-| Hertha Berlin v Karlsruher SC | 2026-11-28T12:00 | 1X | 84.3% | 1.19 | — | — | — | REJECT |
-| FSV Mainz 05 v Union Berlin | 2026-11-28T14:30 | 1X | 83.5% | 1.20 | — | — | — | REJECT |
-| Birmingham City v Bolton Wanderers | 2026-11-28T15:00 | 1X | 83.0% | 1.20 | — | — | — | REJECT |
-| Lincoln City v Wolverhampton Wanderers | 2026-11-28T12:30 | X2 | 82.0% | 1.22 | — | — | — | REJECT |
 | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | 1X | 81.4% | 1.23 | — | — | — | REJECT |
-| Hertha Berlin v Karlsruher SC | 2026-11-28T12:00 | 12 | 81.4% | 1.23 | — | — | — | REJECT |
 | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | X2 | 81.2% | 1.23 | — | — | — | REJECT |
-| West Bromwich Albion v Bristol City | 2026-11-28T15:00 | 1X | 80.3% | 1.24 | — | — | — | REJECT |
 | Nice v Troyes | 2026-11-28T19:45 | 1X | 80.1% | 1.25 | — | — | — | REJECT |
-| West Ham United v Stoke City | 2026-11-28T15:00 | 1X | 79.9% | 1.25 | — | — | — | REJECT |
 | Angers v RC Lens | 2026-11-28T16:15 | X2 | 79.6% | 1.26 | — | — | — | REJECT |
-| Leeds United v Coventry City | 2026-11-28T15:00 | 12 | 79.3% | 1.26 | — | — | — | REJECT |
-| FSV Mainz 05 v Union Berlin | 2026-11-28T14:30 | 12 | 79.2% | 1.26 | — | — | — | REJECT |
 | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
 | VfB Stuttgart v Eintracht Frankfurt | 2026-11-28T17:30 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
-| Preston North End v Norwich City | 2026-11-28T12:30 | X2 | 78.9% | 1.27 | — | — | — | REJECT |
 | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | Everton v Liverpool | 2026-11-29T12:00 | X2 | 78.7% | 1.27 | — | — | — | REJECT |
-| Dundee United v St Johnstone | 2026-11-28T15:00 | 1X | 78.6% | 1.27 | — | — | — | REJECT |
-| Birmingham City v Bolton Wanderers | 2026-11-28T15:00 | 12 | 78.4% | 1.28 | — | — | — | REJECT |
 | Paris Saint Germain v Lorient | 2026-11-28T19:45 | home | 78.2% | 1.28 | 1.22 (ladbrokes) | 82.0% | -4.6% | REJECT |
-| Dundee United v St Johnstone | 2026-11-28T15:00 | 12 | 77.4% | 1.29 | — | — | — | REJECT |
-| Lincoln City v Wolverhampton Wanderers | 2026-11-28T12:30 | 12 | 77.1% | 1.30 | — | — | — | REJECT |
-| West Ham United v Stoke City | 2026-11-28T15:00 | 12 | 77.1% | 1.30 | — | — | — | REJECT |
-| Preston North End v Norwich City | 2026-11-28T12:30 | 12 | 76.6% | 1.31 | — | — | — | REJECT |
 | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 1X | 76.6% | 1.31 | — | — | — | REJECT |
 | Angers v RC Lens | 2026-11-28T16:15 | 12 | 76.6% | 1.31 | — | — | — | REJECT |
 | Nice v Troyes | 2026-11-28T19:45 | 12 | 76.4% | 1.31 | — | — | — | REJECT |
 | PSV Eindhoven v Go Ahead Eagles | 2026-11-28T17:45 | home | 76.2% | 1.31 | 1.25 (coral) | 80.0% | -4.8% | REJECT |
 | Hearts v Celtic | 2026-11-29T15:00 | 12 | 76.0% | 1.32 | — | — | — | REJECT |
+| Feyenoord v Ajax | 2026-11-29T13:30 | 12 | 75.9% | 1.32 | — | — | — | REJECT |
+| SC Freiburg v RB Leipzig | 2026-11-29T14:30 | 12 | 75.7% | 1.32 | — | — | — | REJECT |
+| SC Cambuur v Sparta Rotterdam | 2026-11-28T20:00 | 12 | 75.7% | 1.32 | — | — | — | REJECT |
+| Ipswich Town v Aston Villa | 2026-11-28T17:30 | 12 | 75.5% | 1.33 | — | — | — | REJECT |
+| Crystal Palace v Hull City | 2026-11-29T14:05 | 1X | 75.4% | 1.33 | — | — | — | REJECT |
+| Everton v Liverpool | 2026-11-29T12:00 | 12 | 75.3% | 1.33 | — | — | — | REJECT |
+| VfB Stuttgart v Eintracht Frankfurt | 2026-11-28T17:30 | 1X | 75.3% | 1.33 | — | — | — | REJECT |
+| Swansea City v Cardiff City | 2026-11-29T12:00 | 12 | 75.1% | 1.33 | — | — | — | REJECT |
+| Auxerre v Marseille | 2026-11-29T14:00 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
+| Fortuna Sittard v Heerenveen | 2026-11-29T13:30 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
+| Sunderland v Tottenham Hotspur | 2026-11-29T14:05 | X2 | 74.6% | 1.34 | — | — | — | REJECT |
+| Crystal Palace v Hull City | 2026-11-29T14:05 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
+| Le Mans FC v Lille | 2026-11-28T19:45 | X2 | 74.3% | 1.35 | — | — | — | REJECT |
+| Arsenal v Manchester City | 2026-11-29T16:30 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
+| ADO Den Haag v FC Utrecht | 2026-11-29T11:15 | 12 | 74.1% | 1.35 | — | — | — | REJECT |
+| Toulouse v Rennes | 2026-11-29T16:15 | 12 | 73.8% | 1.36 | — | — | — | REJECT |
+| Arsenal v Manchester City | 2026-11-29T16:30 | 1X | 73.7% | 1.36 | — | — | — | REJECT |
+| Auxerre v Marseille | 2026-11-29T14:00 | X2 | 73.5% | 1.36 | — | — | — | REJECT |
+| Le Havre v Strasbourg | 2026-11-28T19:45 | 12 | 73.4% | 1.36 | — | — | — | REJECT |
+| Motherwell v Hibernian | 2026-11-28T17:45 | 12 | 73.3% | 1.36 | — | — | — | REJECT |
+| Ipswich Town v Aston Villa | 2026-11-28T17:30 | X2 | 73.2% | 1.37 | — | — | — | REJECT |
 
 ## Paper results (all time)
 

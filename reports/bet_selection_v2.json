@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-11-28T07:18:18.093221+00:00",
+ "generated_at": "2026-11-28T15:46:18.028970+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 178,
+  "runs": 179,
   "totals_over_runs": {
-   "events_scanned": 5796,
-   "valid_predictions": 21788,
-   "high_p_candidates": 6193,
-   "priced_candidates": 11155,
+   "events_scanned": 5822,
+   "valid_predictions": 21954,
+   "high_p_candidates": 6238,
+   "priced_candidates": 11241,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 240,
    "WATCH": 80,
-   "REJECT": 21849,
+   "REJECT": 22015,
    "paper_bets_added": 13,
-   "money_card_qualified": 17
+   "money_card_qualified": 18
   },
   "note": "per-run counts summed; a prediction re-evaluated in several runs is counted in each run",
   "days_evaluated": 61,
@@ -87,17 +87,17 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-11-28T07:18:18.093221+00:00",
-  "trigger": "workflow_dispatch",
+  "run_at": "2026-11-28T15:46:18.028970+00:00",
+  "trigger": "schedule",
   "rule_version": "bsv2-4",
-  "events_scanned": "50",
-  "valid_predictions": "326",
-  "high_p_candidates": "92",
-  "priced_candidates": "168",
+  "events_scanned": "26",
+  "valid_predictions": "166",
+  "high_p_candidates": "45",
+  "priced_candidates": "86",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
   "WATCH": "0",
-  "REJECT": "326",
+  "REJECT": "166",
   "paper_bets_added": "0",
   "snapshots_added": "0",
   "money_card_qualified": "1",
@@ -105,30 +105,30 @@
  },
  "latest_decisions": {
   "decisions": {
-   "REJECT": 326
+   "REJECT": 166
   },
   "reason_counts": {
-   "ENGINE_STATUS_INELIGIBLE": 326,
-   "PRICE_STALE": 176,
-   "P_BELOW_FLOOR": 151,
-   "NO_EXECUTABLE_PRICE": 150,
-   "NET_EV_NOT_POSITIVE": 132,
-   "COMMISSION_UNKNOWN": 8
+   "ENGINE_STATUS_INELIGIBLE": 166,
+   "PRICE_STALE": 88,
+   "P_BELOW_FLOOR": 78,
+   "NO_EXECUTABLE_PRICE": 78,
+   "NET_EV_NOT_POSITIVE": 72,
+   "COMMISSION_UNKNOWN": 2
   },
   "by_sport": {
    "football": {
-    "REJECT": 326
+    "REJECT": 166
    }
   },
   "by_engine": {
    "football_1x2.market_consensus": {
-    "REJECT": 150
+    "REJECT": 78
    },
    "football_double_chance.derived_1x2": {
-    "REJECT": 150
+    "REJECT": 78
    },
    "football_ou25.market": {
-    "REJECT": 26
+    "REJECT": 10
    }
   }
  },
