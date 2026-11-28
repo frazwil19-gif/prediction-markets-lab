@@ -2,21 +2,16 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 28 · Valid predictions: 178 · Sports: football
-Counts: >=70: 47 · >=75: 29 · >=80: 7 · >=85: 4 · >=90: 1 · >=95: 0
+Upcoming events: 19 · Valid predictions: 122 · Sports: football
+Counts: >=70: 30 · >=75: 17 · >=80: 2 · >=85: 0 · >=90: 0 · >=95: 0
 Settled yesterday: 109 · System: **HEALTHY** · API credits (last observed): 75
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | Paris Saint Germain v Lorient | 2026-11-28T19:45 | double_chance | 1X | 91.9% | 1.09 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.05 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | PSV Eindhoven v Go Ahead Eagles | 2026-11-28T17:45 | double_chance | 1X | 89.7% | 1.11 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.08 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | PSV Eindhoven v Go Ahead Eagles | 2026-11-28T17:45 | double_chance | 12 | 86.5% | 1.16 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Paris Saint Germain v Lorient | 2026-11-28T19:45 | double_chance | 12 | 85.9% | 1.16 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.13 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | double_chance | 1X | 81.4% | 1.23 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | double_chance | X2 | 81.2% | 1.23 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.18 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Nice v Troyes | 2026-11-28T19:45 | double_chance | 1X | 80.1% | 1.25 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 
 ## Prospective evidence
 
@@ -36,8 +31,8 @@ Settled yesterday: 109 · System: **HEALTHY** · API credits (last observed): 75
 
 - daily_scan: OK (last 2026-11-28T16:02:58.941969+00:00)
 - settlement: OK (last 2026-11-28T03:13:28.543858+00:00)
-- tennis_board: OK (last 2026-11-28T16:16:29.117831+00:00)
-- ci_tests: OK (last 2026-11-28T16:16:29.868368+00:00)
+- tennis_board: OK (last 2026-11-28T22:14:04.691593+00:00)
+- ci_tests: OK (last 2026-11-28T22:14:05.485156+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
