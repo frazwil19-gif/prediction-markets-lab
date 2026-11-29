@@ -4,54 +4,51 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-11-29T07:16Z · events scanned 19 · valid predictions 122 · high-P (≥70%) 30 · priced 64 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 122 · new paper bets 0 · Money Card qualified 0
+Run 2026-11-29T15:47Z · events scanned 6 · valid predictions 37 · high-P (≥70%) 9 · priced 19 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 37 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 122 · P_BELOW_FLOOR 57 · NO_EXECUTABLE_PRICE 57 · NET_EV_NOT_POSITIVE 53 · PRICE_STALE 4 · COMMISSION_UNKNOWN 1
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 37 · PRICE_STALE 19 · P_BELOW_FLOOR 18 · NO_EXECUTABLE_PRICE 18 · NET_EV_NOT_POSITIVE 17
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | 1X | 81.4% | 1.23 | — | — | — | REJECT |
-| FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | X2 | 81.2% | 1.23 | — | — | — | REJECT |
-| FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
 | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
-| Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
-| Everton v Liverpool | 2026-11-29T12:00 | X2 | 78.7% | 1.27 | — | — | — | REJECT |
 | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | 12 | 77.3% | 1.29 | — | — | — | REJECT |
 | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 1X | 76.6% | 1.31 | — | — | — | REJECT |
-| Hearts v Celtic | 2026-11-29T15:00 | 12 | 76.0% | 1.32 | — | — | — | REJECT |
-| Feyenoord v Ajax | 2026-11-29T13:30 | 12 | 75.9% | 1.32 | — | — | — | REJECT |
 | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | X2 | 75.7% | 1.32 | — | — | — | REJECT |
-| SC Freiburg v RB Leipzig | 2026-11-29T14:30 | 12 | 75.7% | 1.32 | — | — | — | REJECT |
 | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | 12 | 75.5% | 1.32 | — | — | — | REJECT |
-| Crystal Palace v Hull City | 2026-11-29T14:05 | 1X | 75.4% | 1.33 | — | — | — | REJECT |
-| Everton v Liverpool | 2026-11-29T12:00 | 12 | 75.3% | 1.33 | — | — | — | REJECT |
-| Swansea City v Cardiff City | 2026-11-29T12:00 | 12 | 75.1% | 1.33 | — | — | — | REJECT |
-| Auxerre v Marseille | 2026-11-29T14:00 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
-| Fortuna Sittard v Heerenveen | 2026-11-29T13:30 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
-| Sunderland v Tottenham Hotspur | 2026-11-29T14:05 | X2 | 74.6% | 1.34 | — | — | — | REJECT |
-| Crystal Palace v Hull City | 2026-11-29T14:05 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
 | Arsenal v Manchester City | 2026-11-29T16:30 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
-| ADO Den Haag v FC Utrecht | 2026-11-29T11:15 | 12 | 74.1% | 1.35 | — | — | — | REJECT |
 | Toulouse v Rennes | 2026-11-29T16:15 | 12 | 73.8% | 1.36 | — | — | — | REJECT |
 | Arsenal v Manchester City | 2026-11-29T16:30 | 1X | 73.7% | 1.36 | — | — | — | REJECT |
-| Auxerre v Marseille | 2026-11-29T14:00 | X2 | 73.5% | 1.36 | — | — | — | REJECT |
-| Fortuna Sittard v Heerenveen | 2026-11-29T13:30 | X2 | 73.2% | 1.37 | — | — | — | REJECT |
-| Hearts v Celtic | 2026-11-29T15:00 | X2 | 73.0% | 1.37 | — | — | — | REJECT |
-| Fulham v Bournemouth | 2026-11-29T14:05 | 12 | 72.5% | 1.38 | — | — | — | REJECT |
-| Sunderland v Tottenham Hotspur | 2026-11-29T14:05 | 12 | 72.2% | 1.39 | — | — | — | REJECT |
 | Lyon v AS Monaco | 2026-11-29T19:45 | 12 | 71.9% | 1.39 | — | — | — | REJECT |
-| Swansea City v Cardiff City | 2026-11-29T12:00 | 1X | 69.4% | 1.44 | — | — | — | REJECT |
 | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | 1X | 69.0% | 1.45 | — | — | — | REJECT |
 | Lyon v AS Monaco | 2026-11-29T19:45 | 1X | 68.4% | 1.46 | — | — | — | REJECT |
-| Feyenoord v Ajax | 2026-11-29T13:30 | 1X | 66.7% | 1.50 | — | — | — | REJECT |
-| Fulham v Bournemouth | 2026-11-29T14:05 | X2 | 65.9% | 1.52 | — | — | — | REJECT |
-| ADO Den Haag v FC Utrecht | 2026-11-29T11:15 | X2 | 64.7% | 1.54 | — | — | — | REJECT |
-| Swansea City v Cardiff City | 2026-11-29T12:00 | over | 64.5% | 1.55 | 1.44 (william hill) | 69.4% | -7.1% | REJECT |
-| Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | over | 64.5% | 1.55 | 1.44 (william hill) | 69.4% | -7.1% | REJECT |
-| Hearts v Celtic | 2026-11-29T15:00 | over | 64.5% | 1.55 | 1.44 (william hill) | 69.4% | -7.1% | REJECT |
-| SC Freiburg v RB Leipzig | 2026-11-29T14:30 | X2 | 64.4% | 1.55 | — | — | — | REJECT |
+| Toulouse v Rennes | 2026-11-29T16:15 | 1X | 64.1% | 1.56 | — | — | — | REJECT |
+| Toulouse v Rennes | 2026-11-29T16:15 | X2 | 62.1% | 1.61 | — | — | — | REJECT |
+| Lyon v AS Monaco | 2026-11-29T19:45 | X2 | 59.6% | 1.68 | — | — | — | REJECT |
+| Arsenal v Manchester City | 2026-11-29T16:30 | over | 57.6% | 1.74 | 1.68 (grosvenor) | 59.5% | -3.2% | REJECT |
+| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | X2 | 55.6% | 1.80 | — | — | — | REJECT |
+| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | away | 55.2% | 1.81 | 1.73 (coral) | 57.8% | -4.5% | REJECT |
+| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | home | 53.6% | 1.86 | 1.85 (smarkets) | 54.6% | -1.7% | REJECT |
+| Arsenal v Manchester City | 2026-11-29T16:30 | X2 | 52.1% | 1.92 | — | — | — | REJECT |
+| Arsenal v Manchester City | 2026-11-29T16:30 | home | 48.4% | 2.06 | 2.02 (smarkets) | 50.0% | -3.2% | REJECT |
+| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | 1X | 46.9% | 2.13 | — | — | — | REJECT |
+| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | home | 44.6% | 2.24 | 2.20 (smarkets) | 46.0% | -2.9% | REJECT |
+| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | X2 | 44.5% | 2.25 | — | — | — | REJECT |
+| Toulouse v Rennes | 2026-11-29T16:15 | home | 42.2% | 2.37 | 2.36 (betfair) | 43.6% | -3.3% | REJECT |
+| Lyon v AS Monaco | 2026-11-29T19:45 | home | 40.9% | 2.45 | 2.42 (smarkets) | 41.8% | -2.2% | REJECT |
+| Toulouse v Rennes | 2026-11-29T16:15 | away | 32.1% | 3.11 | 3.15 (smarkets) | 32.2% | -0.2% | REJECT |
+| Lyon v AS Monaco | 2026-11-29T19:45 | away | 31.4% | 3.19 | 3.20 (smarkets) | 31.7% | -1.0% | REJECT |
+| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | away | 31.1% | 3.22 | 3.20 (smarkets) | 31.7% | -1.9% | REJECT |
+| Lyon v AS Monaco | 2026-11-29T19:45 | draw | 27.8% | 3.60 | 3.50 (smarkets) | 29.0% | -4.1% | REJECT |
+| Arsenal v Manchester City | 2026-11-29T16:30 | away | 26.2% | 3.81 | 3.85 (betfair) | 27.0% | -2.8% | REJECT |
+| Toulouse v Rennes | 2026-11-29T16:15 | draw | 26.0% | 3.84 | 3.80 (smarkets) | 26.7% | -2.5% | REJECT |
+| Arsenal v Manchester City | 2026-11-29T16:30 | draw | 25.3% | 3.96 | 3.95 (betfair) | 26.3% | -3.9% | REJECT |
+| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | away | 24.9% | 4.01 | 4.10 (virgin bet) | 24.4% | 2.2% | REJECT |
+| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | draw | 24.3% | 4.12 | 4.10 (smarkets) | 24.8% | -2.0% | REJECT |
+| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | home | 22.6% | 4.42 | 4.60 (smarkets) | 22.1% | 2.4% | REJECT |
+| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | draw | 22.2% | 4.51 | 4.60 (betfair) | 22.6% | -2.1% | REJECT |
+| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | draw | 21.2% | 4.71 | 4.70 (betfair) | 22.1% | -4.1% | REJECT |
 
 ## Paper results (all time)
 

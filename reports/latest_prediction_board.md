@@ -2,16 +2,17 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 19 · Valid predictions: 122 · Sports: football
-Counts: >=70: 30 · >=75: 17 · >=80: 2 · >=85: 0 · >=90: 0 · >=95: 0
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 75
+> **SYSTEM DEGRADED: API credits below reserve: 60.** Predictions below may be incomplete or stale.
+
+Upcoming events: 6 · Valid predictions: 37 · Sports: football
+Counts: >=70: 9 · >=75: 5 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
+Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 60
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | double_chance | 1X | 81.4% | 1.23 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | FC Zwolle v AZ Alkmaar | 2026-11-29T15:45 | double_chance | X2 | 81.2% | 1.23 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.18 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
+| — | no upcoming prediction at this level | | | | | | | | | | | |
 
 ## Prospective evidence
 
@@ -31,8 +32,9 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 75
 
 - daily_scan: OK (last 2026-11-29T07:16:33.410643+00:00)
 - settlement: OK (last 2026-11-29T01:58:32.079600+00:00)
-- tennis_board: OK (last 2026-11-28T22:14:04.691593+00:00)
-- ci_tests: OK (last 2026-11-29T07:16:34.287974+00:00)
+- tennis_board: OK (last 2026-11-29T15:47:41.817663+00:00)
+- ci_tests: OK (last 2026-11-29T15:47:42.411226+00:00)
+- Warnings: API credits below reserve: 60
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
