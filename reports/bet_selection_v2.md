@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-11-28T22:14Z · events scanned 19 · valid predictions 122 · high-P (≥70%) 30 · priced 64 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 122 · new paper bets 0 · Money Card qualified 0
+Run 2026-11-29T07:16Z · events scanned 19 · valid predictions 122 · high-P (≥70%) 30 · priced 64 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 122 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 122 · PRICE_STALE 65 · P_BELOW_FLOOR 57 · NO_EXECUTABLE_PRICE 57 · NET_EV_NOT_POSITIVE 56 · COMMISSION_UNKNOWN 1
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 122 · P_BELOW_FLOOR 57 · NO_EXECUTABLE_PRICE 57 · NET_EV_NOT_POSITIVE 53 · PRICE_STALE 4 · COMMISSION_UNKNOWN 1
 
 ## Candidates (latest run, best price per prediction)
 
@@ -57,7 +57,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 122 · PRICE_STALE 65 · P_B
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 61 · no-bet days 57 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28)
+Days evaluated 62 · no-bet days 58 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 

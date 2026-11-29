@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-11-29T03:09Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-11-29T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -46,9 +46,9 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 34 | football | Feyenoord v Ajax | 2026-11-29T13:30 | double_chance | 1X | 66.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.50 | no price | no |
 | 35 | football | Fulham v Bournemouth | 2026-11-29T14:05 | double_chance | X2 | 65.9% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.52 | no price | no |
 | 36 | football | ADO Den Haag v FC Utrecht | 2026-11-29T11:15 | double_chance | X2 | 64.7% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.54 | no price | no |
-| 37 | football | Swansea City v Cardiff City | 2026-11-29T12:00 | over_under_2_5 | over | 64.5% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.55 | price not usable (stale/wide/unknown commission) | no |
-| 38 | football | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | over_under_2_5 | over | 64.5% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.55 | price not usable (stale/wide/unknown commission) | no |
-| 39 | football | Hearts v Celtic | 2026-11-29T15:00 | over_under_2_5 | over | 64.5% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.55 | price not usable (stale/wide/unknown commission) | no |
+| 37 | football | Swansea City v Cardiff City | 2026-11-29T12:00 | over_under_2_5 | over | 64.5% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.55 | 1.44 (william hill) | no |
+| 38 | football | Brighton and Hove Albion v Newcastle United | 2026-11-29T14:05 | over_under_2_5 | over | 64.5% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.55 | 1.44 (william hill) | no |
+| 39 | football | Hearts v Celtic | 2026-11-29T15:00 | over_under_2_5 | over | 64.5% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.55 | 1.44 (william hill) | no |
 | 40 | football | SC Freiburg v RB Leipzig | 2026-11-29T14:30 | double_chance | X2 | 64.4% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.55 | no price | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
@@ -98,7 +98,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 122 · PRICE_STALE 65 · NO_EXECUTABLE_PRICE 57 · P_BELOW_FLOOR 57 · NET_EV_NOT_POSITIVE 56 · COMMISSION_UNKNOWN 1
+ENGINE_STATUS_INELIGIBLE 122 · NO_EXECUTABLE_PRICE 57 · P_BELOW_FLOOR 57 · NET_EV_NOT_POSITIVE 53 · PRICE_STALE 4 · COMMISSION_UNKNOWN 1
 
 ## 4. Research predictions — not money eligible
 
