@@ -1,0 +1,202 @@
+{
+ "generated_at": "2026-11-29T15:44:14.655686+00:00",
+ "credits_charged": 0,
+ "warnings": [],
+ "leagues": {
+  "E0": {
+   "fd_fixtures": 120,
+   "odds_events": 80,
+   "known": 20,
+   "proposed": {},
+   "method": {},
+   "evidence": {},
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 50,
+   "rejected": "",
+   "odds_names_not_in_alias_table": []
+  },
+  "E1": {
+   "fd_fixtures": 216,
+   "odds_events": 144,
+   "known": 24,
+   "proposed": {},
+   "method": {},
+   "evidence": {},
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 95,
+   "rejected": "verification failed for Cardiff v Birmingham 2026-10-24 14:00",
+   "odds_names_not_in_alias_table": []
+  },
+  "SC0": {
+   "fd_fixtures": 89,
+   "odds_events": 71,
+   "known": 12,
+   "proposed": {},
+   "method": {},
+   "evidence": {},
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 42,
+   "rejected": "verification failed for St Johnstone v Dundee United 2026-10-17 14:00",
+   "odds_names_not_in_alias_table": []
+  },
+  "N1": {
+   "fd_fixtures": 126,
+   "odds_events": 12,
+   "known": 0,
+   "proposed": {},
+   "method": {},
+   "evidence": {},
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 122,
+   "rejected": "contradiction: a name has no fixture-consistent candidate (For Sittard, Heerenveen)",
+   "odds_names_not_in_alias_table": [
+    "ADO Den Haag",
+    "AZ Alkmaar",
+    "Ajax",
+    "Excelsior",
+    "FC Twente Enschede",
+    "FC Utrecht",
+    "FC Zwolle",
+    "Feyenoord",
+    "Fortuna Sittard",
+    "Go Ahead Eagles",
+    "Groningen",
+    "Heerenveen",
+    "NEC Nijmegen",
+    "PSV Eindhoven",
+    "SC Cambuur",
+    "SC Telstar",
+    "Sparta Rotterdam",
+    "Willem II"
+   ]
+  },
+  "D1": {
+   "fd_fixtures": 99,
+   "odds_events": 12,
+   "known": 0,
+   "proposed": {
+    "Augsburg": "Augsburg",
+    "Dortmund": "Borussia Dortmund",
+    "Freiburg": "SC Freiburg",
+    "Hoffenheim": "TSG Hoffenheim",
+    "Leverkusen": "Bayer Leverkusen",
+    "RB Leipzig": "RB Leipzig"
+   },
+   "method": {
+    "Augsburg": "FIXTURE_IDENTITY",
+    "Dortmund": "FIXTURE_IDENTITY",
+    "Freiburg": "FIXTURE_IDENTITY",
+    "Hoffenheim": "FIXTURE_IDENTITY",
+    "Leverkusen": "FIXTURE_IDENTITY",
+    "RB Leipzig": "FIXTURE_IDENTITY"
+   },
+   "evidence": {
+    "Augsburg": [
+     "2026-11-29 16:30Z Hoffenheim v Augsburg = TSG Hoffenheim v Augsburg"
+    ],
+    "Dortmund": [
+     "2026-11-29 18:30Z Dortmund v Leverkusen = Borussia Dortmund v Bayer Leverkusen"
+    ],
+    "Freiburg": [
+     "2026-11-29 14:30Z Freiburg v RB Leipzig = SC Freiburg v RB Leipzig"
+    ],
+    "Hoffenheim": [
+     "2026-11-29 16:30Z Hoffenheim v Augsburg = TSG Hoffenheim v Augsburg"
+    ],
+    "Leverkusen": [
+     "2026-11-29 18:30Z Dortmund v Leverkusen = Borussia Dortmund v Bayer Leverkusen"
+    ],
+    "RB Leipzig": [
+     "2026-11-29 14:30Z Freiburg v RB Leipzig = SC Freiburg v RB Leipzig"
+    ]
+   },
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 96,
+   "rejected": "",
+   "odds_names_not_in_alias_table": [
+    "1. FC K\u00f6ln",
+    "Augsburg",
+    "Bayer Leverkusen",
+    "Bayern Munich",
+    "Borussia Dortmund",
+    "Borussia Monchengladbach",
+    "Eintracht Frankfurt",
+    "Elversberg",
+    "FC Schalke 04",
+    "FSV Mainz 05",
+    "Hamburger SV",
+    "RB Leipzig",
+    "SC Freiburg",
+    "SC Paderborn",
+    "TSG Hoffenheim",
+    "Union Berlin",
+    "VfB Stuttgart",
+    "Werder Bremen"
+   ]
+  },
+  "F1": {
+   "fd_fixtures": 108,
+   "odds_events": 12,
+   "known": 0,
+   "proposed": {
+    "Auxerre": "Auxerre",
+    "Lyon": "Lyon",
+    "Marseille": "Marseille",
+    "Monaco": "AS Monaco",
+    "Rennes": "Rennes",
+    "Toulouse": "Toulouse"
+   },
+   "method": {
+    "Auxerre": "FIXTURE_IDENTITY",
+    "Lyon": "FIXTURE_IDENTITY",
+    "Marseille": "FIXTURE_IDENTITY",
+    "Monaco": "FIXTURE_IDENTITY",
+    "Rennes": "FIXTURE_IDENTITY",
+    "Toulouse": "FIXTURE_IDENTITY"
+   },
+   "evidence": {
+    "Auxerre": [
+     "2026-11-29 14:00Z Auxerre v Marseille = Auxerre v Marseille"
+    ],
+    "Lyon": [
+     "2026-11-29 19:45Z Lyon v Monaco = Lyon v AS Monaco"
+    ],
+    "Marseille": [
+     "2026-11-29 14:00Z Auxerre v Marseille = Auxerre v Marseille"
+    ],
+    "Monaco": [
+     "2026-11-29 19:45Z Lyon v Monaco = Lyon v AS Monaco"
+    ],
+    "Rennes": [
+     "2026-11-29 16:15Z Toulouse v Rennes = Toulouse v Rennes"
+    ],
+    "Toulouse": [
+     "2026-11-29 16:15Z Toulouse v Rennes = Toulouse v Rennes"
+    ]
+   },
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 105,
+   "rejected": "",
+   "odds_names_not_in_alias_table": [
+    "AS Monaco",
+    "Angers",
+    "Auxerre",
+    "Brest",
+    "Le Havre",
+    "Le Mans FC",
+    "Lille",
+    "Lorient",
+    "Lyon",
+    "Marseille",
+    "Nice",
+    "Paris FC",
+    "Paris Saint Germain",
+    "RC Lens",
+    "Rennes",
+    "Strasbourg",
+    "Toulouse",
+    "Troyes"
+   ]
+  }
+ }
+}
