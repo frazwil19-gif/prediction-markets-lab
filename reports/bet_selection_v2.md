@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-11-29T15:47Z · events scanned 6 · valid predictions 37 · high-P (≥70%) 9 · priced 19 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 37 · new paper bets 0 · Money Card qualified 0
+Run 2026-11-29T16:16Z · events scanned 5 · valid predictions 31 · high-P (≥70%) 8 · priced 16 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 31 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 37 · PRICE_STALE 19 · P_BELOW_FLOOR 18 · NO_EXECUTABLE_PRICE 18 · NET_EV_NOT_POSITIVE 17
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 31 · PRICE_STALE 16 · P_BELOW_FLOOR 15 · NO_EXECUTABLE_PRICE 15 · NET_EV_NOT_POSITIVE 14
 
 ## Candidates (latest run, best price per prediction)
 
@@ -18,13 +18,10 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 37 · PRICE_STALE 19 · P_BE
 | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | X2 | 75.7% | 1.32 | — | — | — | REJECT |
 | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | 12 | 75.5% | 1.32 | — | — | — | REJECT |
 | Arsenal v Manchester City | 2026-11-29T16:30 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
-| Toulouse v Rennes | 2026-11-29T16:15 | 12 | 73.8% | 1.36 | — | — | — | REJECT |
 | Arsenal v Manchester City | 2026-11-29T16:30 | 1X | 73.7% | 1.36 | — | — | — | REJECT |
 | Lyon v AS Monaco | 2026-11-29T19:45 | 12 | 71.9% | 1.39 | — | — | — | REJECT |
 | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | 1X | 69.0% | 1.45 | — | — | — | REJECT |
 | Lyon v AS Monaco | 2026-11-29T19:45 | 1X | 68.4% | 1.46 | — | — | — | REJECT |
-| Toulouse v Rennes | 2026-11-29T16:15 | 1X | 64.1% | 1.56 | — | — | — | REJECT |
-| Toulouse v Rennes | 2026-11-29T16:15 | X2 | 62.1% | 1.61 | — | — | — | REJECT |
 | Lyon v AS Monaco | 2026-11-29T19:45 | X2 | 59.6% | 1.68 | — | — | — | REJECT |
 | Arsenal v Manchester City | 2026-11-29T16:30 | over | 57.6% | 1.74 | 1.68 (grosvenor) | 59.5% | -3.2% | REJECT |
 | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | X2 | 55.6% | 1.80 | — | — | — | REJECT |
@@ -35,14 +32,11 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 37 · PRICE_STALE 19 · P_BE
 | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | 1X | 46.9% | 2.13 | — | — | — | REJECT |
 | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | home | 44.6% | 2.24 | 2.20 (smarkets) | 46.0% | -2.9% | REJECT |
 | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | X2 | 44.5% | 2.25 | — | — | — | REJECT |
-| Toulouse v Rennes | 2026-11-29T16:15 | home | 42.2% | 2.37 | 2.36 (betfair) | 43.6% | -3.3% | REJECT |
 | Lyon v AS Monaco | 2026-11-29T19:45 | home | 40.9% | 2.45 | 2.42 (smarkets) | 41.8% | -2.2% | REJECT |
-| Toulouse v Rennes | 2026-11-29T16:15 | away | 32.1% | 3.11 | 3.15 (smarkets) | 32.2% | -0.2% | REJECT |
 | Lyon v AS Monaco | 2026-11-29T19:45 | away | 31.4% | 3.19 | 3.20 (smarkets) | 31.7% | -1.0% | REJECT |
 | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | away | 31.1% | 3.22 | 3.20 (smarkets) | 31.7% | -1.9% | REJECT |
 | Lyon v AS Monaco | 2026-11-29T19:45 | draw | 27.8% | 3.60 | 3.50 (smarkets) | 29.0% | -4.1% | REJECT |
 | Arsenal v Manchester City | 2026-11-29T16:30 | away | 26.2% | 3.81 | 3.85 (betfair) | 27.0% | -2.8% | REJECT |
-| Toulouse v Rennes | 2026-11-29T16:15 | draw | 26.0% | 3.84 | 3.80 (smarkets) | 26.7% | -2.5% | REJECT |
 | Arsenal v Manchester City | 2026-11-29T16:30 | draw | 25.3% | 3.96 | 3.95 (betfair) | 26.3% | -3.9% | REJECT |
 | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | away | 24.9% | 4.01 | 4.10 (virgin bet) | 24.4% | 2.2% | REJECT |
 | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | draw | 24.3% | 4.12 | 4.10 (smarkets) | 24.8% | -2.0% | REJECT |

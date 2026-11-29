@@ -4,8 +4,8 @@ _Paper research board: what is most likely to happen. Not a betting card (see th
 
 > **SYSTEM DEGRADED: API credits below reserve: 60.** Predictions below may be incomplete or stale.
 
-Upcoming events: 6 · Valid predictions: 37 · Sports: football
-Counts: >=70: 9 · >=75: 5 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
+Upcoming events: 5 · Valid predictions: 31 · Sports: football
+Counts: >=70: 8 · >=75: 5 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
 Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 60
 
 ## Top predictions (P ≥ 80%)
@@ -32,8 +32,8 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 60
 
 - daily_scan: OK (last 2026-11-29T07:16:33.410643+00:00)
 - settlement: OK (last 2026-11-29T01:58:32.079600+00:00)
-- tennis_board: OK (last 2026-11-29T15:47:41.817663+00:00)
-- ci_tests: OK (last 2026-11-29T15:47:42.411226+00:00)
+- tennis_board: OK (last 2026-11-29T16:16:31.949741+00:00)
+- ci_tests: OK (last 2026-11-29T16:16:32.636630+00:00)
 - Warnings: API credits below reserve: 60
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).

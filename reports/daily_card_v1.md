@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-11-29T15:47Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-11-29T16:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 37 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 9 · research predictions: 76
+Predictions in the next window: 31 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 8 · research predictions: 72
 
 ## 1. Best predictions today
 
@@ -16,19 +16,16 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 4 | football | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | double_chance | X2 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
 | 5 | football | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | double_chance | 12 | 75.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
 | 6 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | 12 | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 7 | football | Toulouse v Rennes | 2026-11-29T16:15 | double_chance | 12 | 73.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 8 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | 1X | 73.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 9 | football | Lyon v AS Monaco | 2026-11-29T19:45 | double_chance | 12 | 71.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
-| 10 | football | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | double_chance | 1X | 69.0% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
-| 11 | football | Lyon v AS Monaco | 2026-11-29T19:45 | double_chance | 1X | 68.4% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.46 | no price | no |
-| 12 | football | Toulouse v Rennes | 2026-11-29T16:15 | double_chance | 1X | 64.1% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.56 | no price | no |
-| 13 | football | Toulouse v Rennes | 2026-11-29T16:15 | double_chance | X2 | 62.1% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.61 | no price | no |
-| 14 | football | Lyon v AS Monaco | 2026-11-29T19:45 | double_chance | X2 | 59.6% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.68 | no price | no |
-| 15 | football | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | double_chance | X2 | 55.6% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.80 | no price | no |
-| 16 | football | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 1x2 | home | 55.5% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.80 | price not usable (stale/wide/unknown commission) | no |
-| 17 | football | Arsenal v Manchester City | 2026-11-29T16:30 | over_under_2_5 | over | 55.0% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.82 | price not usable (stale/wide/unknown commission) | no |
-| 18 | football | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | 1x2 | away | 53.1% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.88 | price not usable (stale/wide/unknown commission) | no |
-| 19 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | X2 | 52.1% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.92 | no price | no |
+| 7 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | 1X | 73.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 8 | football | Lyon v AS Monaco | 2026-11-29T19:45 | double_chance | 12 | 71.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
+| 9 | football | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | double_chance | 1X | 69.0% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
+| 10 | football | Lyon v AS Monaco | 2026-11-29T19:45 | double_chance | 1X | 68.4% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.46 | no price | no |
+| 11 | football | Lyon v AS Monaco | 2026-11-29T19:45 | double_chance | X2 | 59.6% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.68 | no price | no |
+| 12 | football | Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | double_chance | X2 | 55.6% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.80 | no price | no |
+| 13 | football | TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 1x2 | home | 55.5% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.80 | price not usable (stale/wide/unknown commission) | no |
+| 14 | football | Arsenal v Manchester City | 2026-11-29T16:30 | over_under_2_5 | over | 55.0% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.82 | price not usable (stale/wide/unknown commission) | no |
+| 15 | football | NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | 1x2 | away | 53.1% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.88 | price not usable (stale/wide/unknown commission) | no |
+| 16 | football | Arsenal v Manchester City | 2026-11-29T16:30 | double_chance | X2 | 52.1% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.92 | no price | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -50,13 +47,12 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | NEC Nijmegen v FC Twente Enschede (2026-11-29T19:00) | double_chance: X2 | 75.7% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Borussia Dortmund v Bayer Leverkusen (2026-11-29T18:30) | double_chance: 12 | 75.5% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Arsenal v Manchester City (2026-11-29T16:30) | double_chance: 12 | 74.2% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Toulouse v Rennes (2026-11-29T16:15) | double_chance: 12 | 73.8% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Arsenal v Manchester City (2026-11-29T16:30) | double_chance: 1X | 73.7% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Lyon v AS Monaco (2026-11-29T19:45) | double_chance: 12 | 71.9% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 37 · PRICE_STALE 19 · NO_EXECUTABLE_PRICE 18 · P_BELOW_FLOOR 18 · NET_EV_NOT_POSITIVE 17
+ENGINE_STATUS_INELIGIBLE 31 · PRICE_STALE 16 · NO_EXECUTABLE_PRICE 15 · P_BELOW_FLOOR 15 · NET_EV_NOT_POSITIVE 14
 
 ## 4. Research predictions — not money eligible
 
@@ -73,7 +69,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Espanol v Getafe (SP1) | 2026-11-30 | total_corners | under 11.5 | 76.1% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Casa Pia v Sp Braga (P1) | 2026-11-30 | total_corners | under 11.5 | 75.9% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sociedad v Sevilla (SP1) | 2026-11-29 | total_corners | under 11.5 | 74.6% | 1.34 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Toulouse v Rennes (F1) | 2026-11-29 | total_corners | under 11.5 | 74.0% | 1.35 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Como v Juventus (I1) | 2026-11-29 | total_corners | under 11.5 | 74.0% | 1.35 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Dortmund v Leverkusen (D1) | 2026-11-29 | total_corners | under 11.5 | 72.9% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Cagliari v Milan (I1) | 2026-11-30 | total_corners | under 10.5 | 72.7% | 1.38 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -96,7 +91,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Sociedad v Sevilla (SP1) | 2026-11-29 | total_corners | under 10.5 | 64.7% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Lyon v Monaco (F1) | 2026-11-29 | total_corners | over 8.5 | 64.6% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nijmegen v Twente (N1) | 2026-11-29 | total_corners | over 8.5 | 64.3% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Toulouse v Rennes (F1) | 2026-11-29 | total_corners | under 10.5 | 64.0% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Arsenal v Man City (E0) | 2026-11-29 | total_corners | over 8.5 | 64.0% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Como v Juventus (I1) | 2026-11-29 | total_corners | under 10.5 | 64.0% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Standard v Club Brugge (B1) | 2026-11-29 | total_corners | under 11.5 | 63.5% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -106,7 +100,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Dortmund v Leverkusen (D1) | 2026-11-29 | total_corners | over 8.5 | 61.2% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Arsenal v Man City (E0) | 2026-11-29 | total_corners | under 10.5 | 60.2% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Como v Juventus (I1) | 2026-11-29 | total_corners | over 8.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Toulouse v Rennes (F1) | 2026-11-29 | total_corners | over 8.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nijmegen v Twente (N1) | 2026-11-29 | total_corners | under 10.5 | 59.7% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Lyon v Monaco (F1) | 2026-11-29 | total_corners | under 10.5 | 59.3% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sociedad v Sevilla (SP1) | 2026-11-29 | total_corners | over 8.5 | 59.2% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -131,7 +124,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | St. Gilloise v Gent (B1) | 2026-11-29 | total_corners | over 9.5 | 54.0% | 1.85 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Benfica v Famalicao (P1) | 2026-11-30 | total_corners | over 9.5 | 53.4% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sociedad v Sevilla (SP1) | 2026-11-29 | total_corners | under 9.5 | 53.2% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Toulouse v Rennes (F1) | 2026-11-29 | total_corners | under 9.5 | 52.5% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nijmegen v Twente (N1) | 2026-11-29 | total_corners | over 9.5 | 52.5% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Lyon v Monaco (F1) | 2026-11-29 | total_corners | over 9.5 | 52.5% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Standard v Club Brugge (B1) | 2026-11-29 | total_corners | under 10.5 | 52.5% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
