@@ -4,51 +4,27 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-11-29T16:16Z · events scanned 5 · valid predictions 31 · high-P (≥70%) 8 · priced 16 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 31 · new paper bets 0 · Money Card qualified 0
+Run 2026-11-30T07:16Z · events scanned 1 · valid predictions 7 · high-P (≥70%) 1 · priced 4 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 7 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 31 · PRICE_STALE 16 · P_BELOW_FLOOR 15 · NO_EXECUTABLE_PRICE 15 · NET_EV_NOT_POSITIVE 14
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 7 · NET_EV_NOT_POSITIVE 4 · P_BELOW_FLOOR 3 · NO_EXECUTABLE_PRICE 3
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
-| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | 12 | 77.3% | 1.29 | — | — | — | REJECT |
-| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | 1X | 76.6% | 1.31 | — | — | — | REJECT |
-| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | X2 | 75.7% | 1.32 | — | — | — | REJECT |
-| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | 12 | 75.5% | 1.32 | — | — | — | REJECT |
-| Arsenal v Manchester City | 2026-11-29T16:30 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
-| Arsenal v Manchester City | 2026-11-29T16:30 | 1X | 73.7% | 1.36 | — | — | — | REJECT |
-| Lyon v AS Monaco | 2026-11-29T19:45 | 12 | 71.9% | 1.39 | — | — | — | REJECT |
-| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | 1X | 69.0% | 1.45 | — | — | — | REJECT |
-| Lyon v AS Monaco | 2026-11-29T19:45 | 1X | 68.4% | 1.46 | — | — | — | REJECT |
-| Lyon v AS Monaco | 2026-11-29T19:45 | X2 | 59.6% | 1.68 | — | — | — | REJECT |
-| Arsenal v Manchester City | 2026-11-29T16:30 | over | 57.6% | 1.74 | 1.68 (grosvenor) | 59.5% | -3.2% | REJECT |
-| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | X2 | 55.6% | 1.80 | — | — | — | REJECT |
-| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | away | 55.2% | 1.81 | 1.73 (coral) | 57.8% | -4.5% | REJECT |
-| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | home | 53.6% | 1.86 | 1.85 (smarkets) | 54.6% | -1.7% | REJECT |
-| Arsenal v Manchester City | 2026-11-29T16:30 | X2 | 52.1% | 1.92 | — | — | — | REJECT |
-| Arsenal v Manchester City | 2026-11-29T16:30 | home | 48.4% | 2.06 | 2.02 (smarkets) | 50.0% | -3.2% | REJECT |
-| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | 1X | 46.9% | 2.13 | — | — | — | REJECT |
-| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | home | 44.6% | 2.24 | 2.20 (smarkets) | 46.0% | -2.9% | REJECT |
-| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | X2 | 44.5% | 2.25 | — | — | — | REJECT |
-| Lyon v AS Monaco | 2026-11-29T19:45 | home | 40.9% | 2.45 | 2.42 (smarkets) | 41.8% | -2.2% | REJECT |
-| Lyon v AS Monaco | 2026-11-29T19:45 | away | 31.4% | 3.19 | 3.20 (smarkets) | 31.7% | -1.0% | REJECT |
-| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | away | 31.1% | 3.22 | 3.20 (smarkets) | 31.7% | -1.9% | REJECT |
-| Lyon v AS Monaco | 2026-11-29T19:45 | draw | 27.8% | 3.60 | 3.50 (smarkets) | 29.0% | -4.1% | REJECT |
-| Arsenal v Manchester City | 2026-11-29T16:30 | away | 26.2% | 3.81 | 3.85 (betfair) | 27.0% | -2.8% | REJECT |
-| Arsenal v Manchester City | 2026-11-29T16:30 | draw | 25.3% | 3.96 | 3.95 (betfair) | 26.3% | -3.9% | REJECT |
-| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | away | 24.9% | 4.01 | 4.10 (virgin bet) | 24.4% | 2.2% | REJECT |
-| Borussia Dortmund v Bayer Leverkusen | 2026-11-29T18:30 | draw | 24.3% | 4.12 | 4.10 (smarkets) | 24.8% | -2.0% | REJECT |
-| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | home | 22.6% | 4.42 | 4.60 (smarkets) | 22.1% | 2.4% | REJECT |
-| NEC Nijmegen v FC Twente Enschede | 2026-11-29T19:00 | draw | 22.2% | 4.51 | 4.60 (betfair) | 22.6% | -2.1% | REJECT |
-| TSG Hoffenheim v Augsburg | 2026-11-29T16:30 | draw | 21.2% | 4.71 | 4.70 (betfair) | 22.1% | -4.1% | REJECT |
+| Coventry City v Ipswich Town | 2026-12-01T20:00 | 12 | 72.9% | 1.37 | — | — | — | REJECT |
+| Coventry City v Ipswich Town | 2026-12-01T20:00 | 1X | 67.9% | 1.47 | — | — | — | REJECT |
+| Coventry City v Ipswich Town | 2026-12-01T20:00 | X2 | 59.3% | 1.69 | — | — | — | REJECT |
+| Coventry City v Ipswich Town | 2026-12-01T20:00 | over | 55.8% | 1.79 | 1.68 (grosvenor) | 59.5% | -6.3% | REJECT |
+| Coventry City v Ipswich Town | 2026-12-01T20:00 | home | 40.7% | 2.46 | 2.44 (betfair) | 42.2% | -3.6% | REJECT |
+| Coventry City v Ipswich Town | 2026-12-01T20:00 | away | 32.1% | 3.11 | 3.10 (smarkets) | 32.7% | -1.8% | REJECT |
+| Coventry City v Ipswich Town | 2026-12-01T20:00 | draw | 27.1% | 3.69 | 3.65 (smarkets) | 27.8% | -2.5% | REJECT |
 
 ## Paper results (all time)
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 62 · no-bet days 58 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29)
+Days evaluated 63 · no-bet days 59 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 

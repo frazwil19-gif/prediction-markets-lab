@@ -1,12 +1,12 @@
-# STAGE A PREDICTION BOARD — 2026-11-30T03:38Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-11-30T07:16Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 0 · strong (P ≥ 70%): 0 on 0 events · strong by price status: —
+Predictions: 7 · strong (P ≥ 70%): 1 on 1 events · strong by price status: PRICE_UNAVAILABLE 1
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| — | | no strong prediction | | | | | | | | | | | | | |
+| 1 | football | Coventry City v Ipswich Town | 2026-12-01T20:00 | double_chance | 12 | 72.9% | 72.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 
 P = P current scan when one exists, else P first snapshot (football 1X2: normalised H/D/A triplet; raw kept in the ledger). Ranking uses P only.
 ⟳ = start time rescheduled since first observation (est-1: the current provider start is used).
