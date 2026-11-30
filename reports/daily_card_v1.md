@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-11-30T20:02Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-11-30T20:31Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 7 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 1 · research predictions: 8
+Predictions in the next window: 7 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 1 · research predictions: 0
 
 ## 1. Best predictions today
 
@@ -39,13 +39,4 @@ ENGINE_STATUS_INELIGIBLE 7 · NET_EV_NOT_POSITIVE 4 · NO_EXECUTABLE_PRICE 3 · 
 
 _Model probabilities from research engines. Shown for information and to build a prospective record; they are NOT betting recommendations._
 
-| Event | Start | Market | Selection | P | Model fair odds | Model | Status |
-|---|---|---|---|---|---|---|---|
-| Casa Pia v Sp Braga (P1) | 2026-11-30 | total_corners | under 11.5 | 75.9% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Benfica v Famalicao (P1) | 2026-11-30 | total_corners | under 11.5 | 68.9% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Casa Pia v Sp Braga (P1) | 2026-11-30 | total_corners | under 10.5 | 66.3% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Benfica v Famalicao (P1) | 2026-11-30 | total_corners | over 8.5 | 64.7% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Benfica v Famalicao (P1) | 2026-11-30 | total_corners | under 10.5 | 58.2% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Casa Pia v Sp Braga (P1) | 2026-11-30 | total_corners | over 8.5 | 57.7% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Casa Pia v Sp Braga (P1) | 2026-11-30 | total_corners | under 9.5 | 54.7% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Benfica v Famalicao (P1) | 2026-11-30 | total_corners | over 9.5 | 53.4% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+None in the window (corners collector lists no covered-league fixtures yet).
