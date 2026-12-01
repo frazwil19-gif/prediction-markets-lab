@@ -1,12 +1,12 @@
-# DAILY PREDICTION BOARD — 2026-11-30
+# DAILY PREDICTION BOARD — 2026-12-01
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-> **SYSTEM DEGRADED: settlement: STALE (last 2026-11-29T01:58:32.079600+00:00); API credits below reserve: 52.** Predictions below may be incomplete or stale.
+> **SYSTEM DEGRADED: settlement: OUTAGE (last 2026-11-29T01:58:32.079600+00:00).** Predictions below may be incomplete or stale.
 
-Upcoming events: 11 · Valid predictions: 77 · Sports: football
-Counts: >=70: 24 · >=75: 15 · >=80: 9 · >=85: 4 · >=90: 0 · >=95: 0
-Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 52
+Upcoming events: 28 · Valid predictions: 94 · Sports: basketball, football, icehockey
+Counts: >=70: 26 · >=75: 15 · >=80: 9 · >=85: 4 · >=90: 0 · >=95: 0
+Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 499
 
 ## Top predictions (P ≥ 80%)
 
@@ -31,18 +31,18 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 52
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 236 | 219 | EARLY | 31 | 84.2% → 93.5% |
-| nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 159 | 122 | EARLY | 0 | — → — |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 244 | 219 | EARLY | 31 | 84.2% → 93.5% |
+| nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 168 | 122 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 56 | 41 | COLLECTING | 3 | 82.3% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 1773 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
 ## System health
 
 - daily_scan: OK (last 2026-11-30T20:02:16.838042+00:00)
-- settlement: STALE (last 2026-11-29T01:58:32.079600+00:00)
-- tennis_board: OK (last 2026-11-30T16:16:35.940921+00:00)
-- ci_tests: OK (last 2026-11-30T20:02:17.465806+00:00)
-- Warnings: settlement: STALE (last 2026-11-29T01:58:32.079600+00:00); API credits below reserve: 52
+- settlement: OUTAGE (last 2026-11-29T01:58:32.079600+00:00)
+- tennis_board: OK (last 2026-12-01T06:03:01.414386+00:00)
+- ci_tests: OK (last 2026-12-01T06:03:02.079834+00:00)
+- Warnings: settlement: OUTAGE (last 2026-11-29T01:58:32.079600+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
