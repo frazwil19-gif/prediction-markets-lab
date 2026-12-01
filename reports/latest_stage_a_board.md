@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2026-12-01T09:50Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-01T11:03Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 134 · strong (P ≥ 70%): 37 on 19 events · strong by price status: POOR_PAYOUT 5 · PRICE_QUALITY_FAIL 1 · PRICE_UNAVAILABLE 31
+Predictions: 134 · strong (P ≥ 70%): 37 on 19 events · strong by price status: POOR_PAYOUT 4 · PRICE_QUALITY_FAIL 2 · PRICE_UNAVAILABLE 31
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -33,13 +33,13 @@ Predictions: 134 · strong (P ≥ 70%): 37 on 19 events · strong by price statu
 | 25 | football | Falkirk F.C. v Motherwell | 2026-12-02T19:45 | double_chance | 12 | 74.0% | 74.0% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 26 | football | Brentford v Arsenal | 2026-12-02T20:15 | double_chance | 12 | 73.9% | 73.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 27 | football | Aston Villa v Everton | 2026-12-02T20:15 | double_chance | 12 | 73.9% | 73.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 28 | icehockey | Vancouver Canucks @ Washington Capitals | 2026-12-02T00:10 | moneyline | Washington Capitals | 73.8% | 73.8% | — | — | nhl_moneyline.market | GATE_B | STRONG_PREDICTION_POOR_PAYOUT |  | 1.31 (smarkets) | -3.8% |
+| 28 | icehockey | Vancouver Canucks @ Washington Capitals | 2026-12-02T00:10 | moneyline | Washington Capitals | 73.8% | 73.8% | — | — | nhl_moneyline.market | GATE_B | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 | 29 | football | Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | double_chance | 12 | 73.6% | 73.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 30 | football | Hull City v Nottingham Forest | 2026-12-02T19:30 | double_chance | 12 | 73.4% | 73.4% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 31 | football | Coventry City v Ipswich Town | 2026-12-01T20:00 | double_chance | 12 | 72.9% | 72.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 32 | football | St Johnstone v St Mirren | 2026-12-02T19:45 | double_chance | 1X | 72.7% | 72.7% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 33 | football | Liverpool v Sunderland | 2026-12-02T19:30 | 1x2 | home | 71.9% | 71.9% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.33 (smarkets) | -4.5% |
-| 34 | basketball | New York Knicks @ Chicago Bulls | 2026-12-02T01:10 | moneyline | New York Knicks | 71.6% | 71.6% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN | — | — |
+| 34 | basketball | New York Knicks @ Chicago Bulls | 2026-12-02T01:10 | moneyline | New York Knicks | 71.6% | 71.6% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
 | 35 | football | Kilmarnock v Hibernian | 2026-12-02T19:45 | double_chance | X2 | 70.9% | 70.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 36 | football | Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | double_chance | 1X | 70.3% | 70.3% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 37 | football | Dundee FC v Celtic | 2026-12-02T19:45 | 1x2 | away | 70.2% | 70.2% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.35 (virgin bet) | -4.8% |

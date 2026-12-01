@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-01T07:16Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-01T11:04Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 30 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 5 · research predictions: 0
+Predictions in the next window: 134 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 37 · research predictions: 0
 
 ## 1. Best predictions today
 
@@ -10,30 +10,46 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | Band | σ | Evidence | Fair odds | Best price | Bet? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | football | Real Sociedad v Real Madrid | 2026-12-02T18:00 | double_chance | X2 | 83.7% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.20 | no price | no |
-| 2 | football | Real Sociedad v Real Madrid | 2026-12-02T18:00 | double_chance | 12 | 81.5% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | no price | no |
-| 3 | icehockey | Vancouver Canucks @ Washington Capitals | 2026-12-02T00:10 | moneyline | Washington Capitals | 73.8% | 70%+ | — | PROVISIONAL | 1.36 | 1.31 (smarkets) | no |
-| 4 | football | Coventry City v Ipswich Town | 2026-12-01T20:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 5 | basketball | New York Knicks @ Chicago Bulls | 2026-12-02T01:10 | moneyline | New York Knicks | 71.6% | 70%+ | 1.4% | VALIDATED | 1.40 | price not usable (stale/wide/unknown commission) | no |
-| 6 | icehockey | San Jose Sharks @ New Jersey Devils | 2026-12-02T00:40 | moneyline | New Jersey Devils | 69.5% | 60%+ | — | PROVISIONAL | 1.44 | 1.40 (smarkets) | no |
-| 7 | basketball | Toronto Raptors @ Houston Rockets | 2026-12-02T01:40 | moneyline | Houston Rockets | 68.4% | 60%+ | 1.4% | VALIDATED | 1.46 | 1.40 (unibet_uk) | no |
-| 8 | football | Coventry City v Ipswich Town | 2026-12-01T20:00 | double_chance | 1X | 67.9% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.47 | no price | no |
-| 9 | basketball | Los Angeles Clippers @ Phoenix Suns | 2026-12-02T02:10 | moneyline | Phoenix Suns | 67.6% | 60%+ | 1.4% | VALIDATED | 1.48 | 1.42 (unibet_uk) | no |
-| 10 | football | Real Sociedad v Real Madrid | 2026-12-02T18:00 | 1x2 | away | 65.2% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.53 | 1.47 (betfair) | no |
-| 11 | basketball | Memphis Grizzlies @ Philadelphia 76ers | 2026-12-02T00:10 | moneyline | Philadelphia 76ers | 64.7% | 60%+ | 1.5% | VALIDATED | 1.55 | 1.50 (skybet) | no |
-| 12 | icehockey | Dallas Stars @ Seattle Kraken | 2026-12-02T02:50 | moneyline | Dallas Stars | 61.0% | 60%+ | — | PROVISIONAL | 1.64 | 1.58 (smarkets) | no |
-| 13 | basketball | Utah Jazz @ Golden State Warriors | 2026-12-02T03:10 | moneyline | Golden State Warriors | 60.1% | 60%+ | 1.5% | VALIDATED | 1.66 | 1.64 (smarkets) | no |
-| 14 | football | Coventry City v Ipswich Town | 2026-12-01T20:00 | double_chance | X2 | 59.3% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.69 | no price | no |
-| 15 | icehockey | Minnesota Wild @ Anaheim Ducks | 2026-12-02T03:10 | moneyline | Minnesota Wild | 59.0% | 50%+ | — | PROVISIONAL | 1.69 | price not usable (stale/wide/unknown commission) | no |
-| 16 | basketball | Indiana Pacers @ Cleveland Cavaliers | 2026-12-02T00:10 | moneyline | Cleveland Cavaliers | 57.7% | 50%+ | 1.5% | VALIDATED | 1.73 | price not usable (stale/wide/unknown commission) | no |
-| 17 | icehockey | Calgary Flames @ Detroit Red Wings | 2026-12-02T00:10 | moneyline | Detroit Red Wings | 57.5% | 50%+ | — | PROVISIONAL | 1.74 | price not usable (stale/wide/unknown commission) | no |
-| 18 | icehockey | Buffalo Sabres @ Edmonton Oilers | 2026-12-02T01:10 | moneyline | Edmonton Oilers | 57.0% | 50%+ | — | PROVISIONAL | 1.75 | price not usable (stale/wide/unknown commission) | no |
-| 19 | basketball | Minnesota Timberwolves @ Portland Trail Blazers | 2026-12-02T04:10 | moneyline | Portland Trail Blazers | 56.9% | 50%+ | 1.5% | VALIDATED | 1.76 | 1.73 (skybet) | no |
-| 20 | football | Coventry City v Ipswich Town | 2026-12-01T20:00 | over_under_2_5 | over | 55.8% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.79 | 1.72 (grosvenor) | no |
-| 21 | basketball | Atlanta Hawks @ Miami Heat | 2026-12-02T00:40 | moneyline | Miami Heat | 55.6% | 50%+ | 1.5% | VALIDATED | 1.80 | price not usable (stale/wide/unknown commission) | no |
-| 22 | icehockey | Florida Panthers @ New York Islanders | 2026-12-02T00:10 | moneyline | Florida Panthers | 55.0% | 50%+ | — | PROVISIONAL | 1.82 | price not usable (stale/wide/unknown commission) | no |
-| 23 | icehockey | Vegas Golden Knights @ Los Angeles Kings | 2026-12-02T03:10 | moneyline | Vegas Golden Knights | 53.2% | 50%+ | — | PROVISIONAL | 1.88 | price not usable (stale/wide/unknown commission) | no |
-| 24 | icehockey | Colorado Avalanche @ Boston Bruins | 2026-12-02T01:10 | moneyline | Colorado Avalanche | 53.1% | 50%+ | — | PROVISIONAL | 1.88 | price not usable (stale/wide/unknown commission) | no |
+| 1 | football | Rangers v Dundee United | 2026-12-02T19:45 | double_chance | 1X | 89.5% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.12 | no price | no |
+| 2 | football | Liverpool v Sunderland | 2026-12-02T19:30 | double_chance | 1X | 89.1% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.12 | no price | no |
+| 3 | football | Dundee FC v Celtic | 2026-12-02T19:45 | double_chance | X2 | 87.6% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.14 | no price | no |
+| 4 | football | Rangers v Dundee United | 2026-12-02T19:45 | double_chance | 12 | 85.7% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.17 | no price | no |
+| 5 | football | Barcelona v Atlético Madrid | 2026-12-02T20:30 | double_chance | 1X | 84.6% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.18 | no price | no |
+| 6 | football | Real Sociedad v Real Madrid | 2026-12-02T18:00 | double_chance | X2 | 83.7% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.20 | no price | no |
+| 7 | football | Barcelona v Atlético Madrid | 2026-12-02T20:30 | double_chance | 12 | 82.9% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.21 | no price | no |
+| 8 | football | Liverpool v Sunderland | 2026-12-02T19:30 | double_chance | 12 | 82.8% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.21 | no price | no |
+| 9 | football | Dundee FC v Celtic | 2026-12-02T19:45 | double_chance | 12 | 82.6% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.21 | no price | no |
+| 10 | football | Real Sociedad v Real Madrid | 2026-12-02T18:00 | double_chance | 12 | 81.5% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | no price | no |
+| 11 | football | Hearts v Aberdeen | 2026-12-02T19:45 | double_chance | 1X | 81.2% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | no price | no |
+| 12 | football | Chelsea v Crystal Palace | 2026-12-02T19:30 | double_chance | 1X | 80.9% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.24 | no price | no |
+| 13 | football | Manchester City v Leeds United | 2026-12-02T19:30 | double_chance | 1X | 80.6% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.24 | no price | no |
+| 14 | football | Hearts v Aberdeen | 2026-12-02T19:45 | double_chance | 12 | 78.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 15 | football | Chelsea v Crystal Palace | 2026-12-02T19:30 | double_chance | 12 | 78.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 16 | football | Manchester City v Leeds United | 2026-12-02T19:30 | double_chance | 12 | 77.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
+| 17 | football | Rangers v Dundee United | 2026-12-02T19:45 | over_under_2_5 | over | 76.6% | 70%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.30 | 1.22 (william hill) | no |
+| 18 | football | Hull City v Nottingham Forest | 2026-12-02T19:30 | double_chance | X2 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 19 | football | Brentford v Arsenal | 2026-12-02T20:15 | double_chance | X2 | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 20 | football | Newcastle United v Manchester United | 2026-12-02T20:15 | double_chance | 12 | 75.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 21 | football | Rangers v Dundee United | 2026-12-02T19:45 | 1x2 | home | 75.2% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | 1.28 (betfair) | no |
+| 22 | football | St Johnstone v St Mirren | 2026-12-02T19:45 | double_chance | 12 | 74.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 23 | football | Kilmarnock v Hibernian | 2026-12-02T19:45 | double_chance | 12 | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 24 | football | Aston Villa v Everton | 2026-12-02T20:15 | double_chance | 1X | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 25 | football | Falkirk F.C. v Motherwell | 2026-12-02T19:45 | double_chance | 12 | 74.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 26 | football | Brentford v Arsenal | 2026-12-02T20:15 | double_chance | 12 | 73.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 27 | football | Aston Villa v Everton | 2026-12-02T20:15 | double_chance | 12 | 73.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 28 | icehockey | Vancouver Canucks @ Washington Capitals | 2026-12-02T00:10 | moneyline | Washington Capitals | 73.8% | 70%+ | — | PROVISIONAL | 1.36 | price not usable (stale/wide/unknown commission) | no |
+| 29 | football | Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | double_chance | 12 | 73.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 30 | football | Hull City v Nottingham Forest | 2026-12-02T19:30 | double_chance | 12 | 73.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 31 | football | Coventry City v Ipswich Town | 2026-12-01T20:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 32 | football | St Johnstone v St Mirren | 2026-12-02T19:45 | double_chance | 1X | 72.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 33 | football | Liverpool v Sunderland | 2026-12-02T19:30 | 1x2 | home | 71.9% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | 1.33 (smarkets) | no |
+| 34 | basketball | New York Knicks @ Chicago Bulls | 2026-12-02T01:10 | moneyline | New York Knicks | 71.6% | 70%+ | 1.4% | VALIDATED | 1.40 | price not usable (stale/wide/unknown commission) | no |
+| 35 | football | Kilmarnock v Hibernian | 2026-12-02T19:45 | double_chance | X2 | 70.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.41 | no price | no |
+| 36 | football | Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | double_chance | 1X | 70.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.42 | no price | no |
+| 37 | football | Dundee FC v Celtic | 2026-12-02T19:45 | 1x2 | away | 70.2% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.42 | 1.35 (virgin bet) | no |
+| 38 | icehockey | San Jose Sharks @ New Jersey Devils | 2026-12-02T00:40 | moneyline | New Jersey Devils | 69.5% | 60%+ | — | PROVISIONAL | 1.44 | price not usable (stale/wide/unknown commission) | no |
+| 39 | football | Dundee FC v Celtic | 2026-12-02T19:45 | over_under_2_5 | over | 68.8% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | 1.36 (william hill) | no |
+| 40 | basketball | Toronto Raptors @ Houston Rockets | 2026-12-02T01:40 | moneyline | Houston Rockets | 68.4% | 60%+ | 1.4% | VALIDATED | 1.46 | price not usable (stale/wide/unknown commission) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -49,15 +65,47 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 | Event | Selection | P | Fair odds | Best clean price | Why no bet |
 |---|---|---|---|---|---|
+| Rangers v Dundee United (2026-12-02T19:45) | double_chance: 1X | 89.5% | 1.12 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Liverpool v Sunderland (2026-12-02T19:30) | double_chance: 1X | 89.1% | 1.12 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Dundee FC v Celtic (2026-12-02T19:45) | double_chance: X2 | 87.6% | 1.14 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Rangers v Dundee United (2026-12-02T19:45) | double_chance: 12 | 85.7% | 1.17 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Barcelona v Atlético Madrid (2026-12-02T20:30) | double_chance: 1X | 84.6% | 1.18 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Real Sociedad v Real Madrid (2026-12-02T18:00) | double_chance: X2 | 83.7% | 1.20 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Barcelona v Atlético Madrid (2026-12-02T20:30) | double_chance: 12 | 82.9% | 1.21 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Liverpool v Sunderland (2026-12-02T19:30) | double_chance: 12 | 82.8% | 1.21 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Dundee FC v Celtic (2026-12-02T19:45) | double_chance: 12 | 82.6% | 1.21 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Real Sociedad v Real Madrid (2026-12-02T18:00) | double_chance: 12 | 81.5% | 1.23 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Vancouver Canucks @ Washington Capitals (2026-12-02T00:10) | moneyline: Washington Capitals | 73.8% | 1.36 | 1.31 | NET_EV_NOT_POSITIVE |
+| Hearts v Aberdeen (2026-12-02T19:45) | double_chance: 1X | 81.2% | 1.23 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Chelsea v Crystal Palace (2026-12-02T19:30) | double_chance: 1X | 80.9% | 1.24 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Manchester City v Leeds United (2026-12-02T19:30) | double_chance: 1X | 80.6% | 1.24 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Hearts v Aberdeen (2026-12-02T19:45) | double_chance: 12 | 78.6% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Chelsea v Crystal Palace (2026-12-02T19:30) | double_chance: 12 | 78.6% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Manchester City v Leeds United (2026-12-02T19:30) | double_chance: 12 | 77.3% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Rangers v Dundee United (2026-12-02T19:45) | over_under_2_5: over | 76.6% | 1.30 | 1.22 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
+| Hull City v Nottingham Forest (2026-12-02T19:30) | double_chance: X2 | 75.7% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Brentford v Arsenal (2026-12-02T20:15) | double_chance: X2 | 75.3% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Newcastle United v Manchester United (2026-12-02T20:15) | double_chance: 12 | 75.2% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Rangers v Dundee United (2026-12-02T19:45) | 1x2: home | 75.2% | 1.33 | 1.28 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
+| St Johnstone v St Mirren (2026-12-02T19:45) | double_chance: 12 | 74.7% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Kilmarnock v Hibernian (2026-12-02T19:45) | double_chance: 12 | 74.2% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Aston Villa v Everton (2026-12-02T20:15) | double_chance: 1X | 74.2% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Falkirk F.C. v Motherwell (2026-12-02T19:45) | double_chance: 12 | 74.0% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Brentford v Arsenal (2026-12-02T20:15) | double_chance: 12 | 73.9% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Aston Villa v Everton (2026-12-02T20:15) | double_chance: 12 | 73.9% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Vancouver Canucks @ Washington Capitals (2026-12-02T00:10) | moneyline: Washington Capitals | 73.8% | 1.36 | — | NET_EV_NOT_POSITIVE |
+| Bournemouth v Brighton and Hove Albion (2026-12-02T20:15) | double_chance: 12 | 73.6% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Hull City v Nottingham Forest (2026-12-02T19:30) | double_chance: 12 | 73.4% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Coventry City v Ipswich Town (2026-12-01T20:00) | double_chance: 12 | 72.9% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| St Johnstone v St Mirren (2026-12-02T19:45) | double_chance: 1X | 72.7% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Liverpool v Sunderland (2026-12-02T19:30) | 1x2: home | 71.9% | 1.39 | 1.33 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | New York Knicks @ Chicago Bulls (2026-12-02T01:10) | moneyline: New York Knicks | 71.6% | 1.40 | — | COMMISSION_UNKNOWN |
+| Kilmarnock v Hibernian (2026-12-02T19:45) | double_chance: X2 | 70.9% | 1.41 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Bournemouth v Brighton and Hove Albion (2026-12-02T20:15) | double_chance: 1X | 70.3% | 1.42 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Dundee FC v Celtic (2026-12-02T19:45) | 1x2: away | 70.2% | 1.42 | 1.35 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 13 · NET_EV_NOT_POSITIVE 13 · COMMISSION_UNKNOWN 9 · NO_EXECUTABLE_PRICE 6 · P_BELOW_FLOOR 6
+ENGINE_STATUS_INELIGIBLE 117 · NET_EV_NOT_POSITIVE 61 · NO_EXECUTABLE_PRICE 51 · P_BELOW_FLOOR 51 · COMMISSION_UNKNOWN 11 · PRICE_STALE 3
 
 ## 4. Research predictions — not money eligible
 

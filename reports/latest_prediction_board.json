@@ -1,7 +1,7 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-01T09:50:42.621454+00:00",
+ "generated_at": "2026-12-01T11:03:59.734404+00:00",
  "date": "2026-12-01",
  "summary": {
   "upcoming_events": 34,
@@ -30,50 +30,48 @@
    ">=95": 0
   },
   "settled_yesterday": 0,
-  "system": "DEGRADED",
-  "api_credits_last_observed": 499
+  "system": "HEALTHY",
+  "api_credits_last_observed": 485
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-01T09:50:42.621454+00:00",
-  "overall": "DEGRADED",
-  "outage_flag": true,
+  "generated_at": "2026-12-01T11:03:59.734404+00:00",
+  "overall": "HEALTHY",
+  "outage_flag": false,
   "components": {
    "daily_scan": {
     "last": "2026-12-01T07:16:40.953017+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 2.6
+    "age_hours": 3.8
    },
    "settlement": {
-    "last": "2026-11-29T01:58:32.079600+00:00",
+    "last": "2026-12-01T09:50:44.509772+00:00",
     "status": "success",
-    "flag": "OUTAGE",
-    "age_hours": 55.9
+    "flag": "OK",
+    "age_hours": 1.2
    },
    "tennis_board": {
     "last": "2026-12-01T06:03:01.414386+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 3.8
+    "age_hours": 5.0
    },
    "ci_tests": {
-    "last": "2026-12-01T09:50:25.306639+00:00",
+    "last": "2026-12-01T11:03:35.027210+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 499,
-   "observed_at": "2026-12-01T06:03:02.954425+00:00",
+   "remaining": 485,
+   "observed_at": "2026-12-01T11:03:58.924538+00:00",
    "source": "nba_credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
-  "warnings": [
-   "settlement: OUTAGE (last 2026-11-29T01:58:32.079600+00:00)"
-  ],
-  "stale_data_warning": true
+  "warnings": [],
+  "stale_data_warning": false
  },
  "prospective_evidence": {
   "football_1x2.market_consensus": {
