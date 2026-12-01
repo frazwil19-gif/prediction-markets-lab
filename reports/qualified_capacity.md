@@ -1,4 +1,4 @@
-# Qualified Turnover Capacity & expected vs realised (qtc-2, 2026-11-29T01:58Z)
+# Qualified Turnover Capacity & expected vs realised (qtc-2, 2026-12-01T09:50Z)
 
 ## Expected vs realised (paper qualifying bets, £1 each)
 
@@ -6,11 +6,11 @@ Settled 12 (open 1). Expected profit **£0.56** vs realised **£-1.57**. Expecte
 
 Small samples: |wins_z| < 2 is ordinary noise; do not react to it (first-weekend rule).
 
-Capacity below uses only rule **bsv2-4** (174 evaluation runs). Paper bets by rule version: {'bsv2-1': 9, 'bsv2-3': 1, 'bsv2-4': 3}.
+Capacity below uses only rule **bsv2-4** (182 evaluation runs). Paper bets by rule version: {'bsv2-1': 9, 'bsv2-3': 1, 'bsv2-4': 3}.
 
 ## Capacity
 
-3 qualifying bets over 60 days → 1.5/month (LOW_SAMPLE; bets on 3 of those days). Odds mean 1.56 / median 1.53; net EV mean 0.026 / median 0.0239.
+3 qualifying bets over 62 days → 1.5/month (LOW_SAMPLE; bets on 3 of those days). Odds mean 1.56 / median 1.53; net EV mean 0.026 / median 0.0239.
 
 | Group | Bets | /month | Odds mean | EV mean |
 |---|---|---|---|---|
@@ -21,17 +21,17 @@ Capacity below uses only rule **bsv2-4** (174 evaluation runs). Paper bets by ru
 
 | Flat stake | Turnover/month | Expected profit/month |
 |---|---|---|
-| £1 | £1.5 | £0.04 |
-| £5 | £7.5 | £0.19 |
-| £10 | £15.0 | £0.39 |
+| £1 | £1.45 | £0.04 |
+| £5 | £7.26 | £0.19 |
+| £10 | £14.52 | £0.38 |
 
 | Bankroll | Stake | Daily cap | Max bets/day | Exp. profit/month (no cap) | after daily cap | Turnover/month |
 |---|---|---|---|---|---|---|
-| £50 | £1.0 | £5.0 | 5 | £0.04 | £0.04 | £1.5 |
-| £100 | £2.0 | £10.0 | 5 | £0.08 | £0.08 | £3.0 |
-| £250 | £5.0 | £25.0 | 5 | £0.19 | £0.19 | £7.5 |
-| £500 | £10.0 | £50.0 | 5 | £0.39 | £0.39 | £15.0 |
-| £1000 | £20.0 | £100.0 | 5 | £0.78 | £0.78 | £30.0 |
+| £50 | £1.0 | £5.0 | 5 | £0.04 | £0.04 | £1.45 |
+| £100 | £2.0 | £10.0 | 5 | £0.08 | £0.08 | £2.9 |
+| £250 | £5.0 | £25.0 | 5 | £0.19 | £0.19 | £7.26 |
+| £500 | £10.0 | £50.0 | 5 | £0.38 | £0.38 | £14.52 |
+| £1000 | £20.0 | £100.0 | 5 | £0.75 | £0.75 | £29.03 |
 
 Limits:
 - **theoretical**: all qualifying bets staked (no caps) — bankroll_scenarios.*.theoretical
@@ -44,13 +44,13 @@ Expected profit uses the model's own EV estimates; real edge is unproven until s
 
 ## Rejection categories (latest evaluation per prediction)
 
-4592 predictions evaluated.
+4726 predictions evaluated.
 
-- ENGINE_STATUS_INELIGIBLE: 3726
-- NET_EV_NOT_POSITIVE: 2020
-- P_BELOW_FLOOR: 1752
-- NO_EXECUTABLE_PRICE: 1740
-- COMMISSION_UNKNOWN: 417
+- ENGINE_STATUS_INELIGIBLE: 3843
+- NET_EV_NOT_POSITIVE: 2078
+- P_BELOW_FLOOR: 1803
+- NO_EXECUTABLE_PRICE: 1791
+- COMMISSION_UNKNOWN: 428
 - PRICE_STALE: 71
 - PREDICTION_NOT_VALID: 66
 - EXCHANGE_SPREAD_TOO_WIDE: 34
