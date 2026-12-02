@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-02T05:00Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-02T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -46,8 +46,8 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 34 | football | Kilmarnock v Hibernian | 2026-12-02T19:45 | double_chance | X2 | 70.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.41 | no price | no |
 | 35 | football | Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | double_chance | 1X | 70.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.42 | no price | no |
 | 36 | football | Dundee FC v Celtic | 2026-12-02T19:45 | 1x2 | away | 70.2% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.42 | 1.35 (ladbrokes) | no |
-| 37 | football | Dundee FC v Celtic | 2026-12-02T19:45 | over_under_2_5 | over | 68.8% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | 1.36 (william hill) | no |
-| 38 | football | Barcelona v Atlético Madrid | 2026-12-02T20:30 | 1x2 | home | 67.5% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.48 | 1.43 (smarkets) | no |
+| 37 | football | Dundee FC v Celtic | 2026-12-02T19:45 | over_under_2_5 | over | 68.8% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | 1.40 (william hill) | no |
+| 38 | football | Barcelona v Atlético Madrid | 2026-12-02T20:30 | 1x2 | home | 67.5% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.48 | 1.44 (betfair) | no |
 | 39 | football | Falkirk F.C. v Motherwell | 2026-12-02T19:45 | double_chance | 1X | 66.6% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.50 | no price | no |
 | 40 | football | Newcastle United v Manchester United | 2026-12-02T20:15 | over_under_2_5 | over | 66.3% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.51 | 1.40 (william hill) | no |
 
@@ -104,7 +104,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 110 · NET_EV_NOT_POSITIVE 51 · NO_EXECUTABLE_PRICE 48 · P_BELOW_FLOOR 48 · PRICE_STALE 5 · COMMISSION_UNKNOWN 2
+ENGINE_STATUS_INELIGIBLE 110 · NET_EV_NOT_POSITIVE 55 · NO_EXECUTABLE_PRICE 48 · P_BELOW_FLOOR 48 · PRICE_STALE 4 · COMMISSION_UNKNOWN 1
 
 ## 4. Research predictions — not money eligible
 

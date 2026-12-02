@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-02T04:08Z · events scanned 24 · valid predictions 124 · high-P (≥70%) 38 · priced 70 · PAPER_BET 0 · MULTI-research 2 · WATCH 0 · REJECT 122 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-02T07:16Z · events scanned 23 · valid predictions 123 · high-P (≥70%) 38 · priced 70 · PAPER_BET 0 · MULTI-research 2 · WATCH 0 · REJECT 121 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · NET_EV_NOT_POSITIVE 55 · P_BELOW_FLOOR 51 · NO_EXECUTABLE_PRICE 51 · PRICE_STALE 6 · COMMISSION_UNKNOWN 3
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · NET_EV_NOT_POSITIVE 58 · P_BELOW_FLOOR 51 · NO_EXECUTABLE_PRICE 51 · PRICE_STALE 4 · COMMISSION_UNKNOWN 2
 
 ## Candidates (latest run, best price per prediction)
 
@@ -45,13 +45,13 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · NET_EV_NOT_POSITIVE 5
 | Aston Villa v Everton | 2026-12-02T20:15 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
 | Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | 12 | 73.6% | 1.36 | — | — | — | REJECT |
 | Hull City v Nottingham Forest | 2026-12-02T19:30 | 12 | 73.4% | 1.36 | — | — | — | REJECT |
-| Liverpool v Sunderland | 2026-12-02T19:30 | home | 73.2% | 1.37 | 1.32 (smarkets) | 76.1% | -3.9% | REJECT |
+| Liverpool v Sunderland | 2026-12-02T19:30 | home | 73.2% | 1.37 | 1.32 (smarkets) | 76.1% | -3.8% | REJECT |
 | St Johnstone v St Mirren | 2026-12-02T19:45 | 1X | 72.7% | 1.37 | — | — | — | REJECT |
 | Kilmarnock v Hibernian | 2026-12-02T19:45 | X2 | 70.9% | 1.41 | — | — | — | REJECT |
 | Dundee FC v Celtic | 2026-12-02T19:45 | away | 70.5% | 1.42 | 1.35 (ladbrokes) | 74.1% | -4.8% | REJECT |
 | Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | 1X | 70.3% | 1.42 | — | — | — | REJECT |
-| Dundee FC v Celtic | 2026-12-02T19:45 | over | 68.8% | 1.45 | 1.36 (william hill) | 73.5% | -6.4% | REJECT |
-| Barcelona v Atlético Madrid | 2026-12-02T20:30 | home | 67.7% | 1.48 | 1.43 (smarkets) | 70.4% | -3.8% | REJECT |
+| Barcelona v Atlético Madrid | 2026-12-02T20:30 | home | 67.5% | 1.48 | 1.44 (betfair) | 70.5% | -4.3% | REJECT |
+| Real Sociedad v Real Madrid | 2026-12-02T18:00 | away | 67.4% | 1.48 | 1.44 (ladbrokes) | 69.4% | -3.0% | REJECT |
 
 ## Paper results (all time)
 

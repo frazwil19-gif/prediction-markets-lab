@@ -1,11 +1,11 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-02T04:08:48.521508+00:00",
+ "generated_at": "2026-12-02T07:16:37.872215+00:00",
  "date": "2026-12-02",
  "summary": {
-  "upcoming_events": 24,
-  "valid_predictions": 124,
+  "upcoming_events": 23,
+  "valid_predictions": 123,
   "sports_active": [
    "basketball",
    "football",
@@ -35,12 +35,12 @@
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-02T04:08:48.521508+00:00",
+  "generated_at": "2026-12-02T07:16:37.872215+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
    "daily_scan": {
-    "last": "2026-12-02T04:08:47.666638+00:00",
+    "last": "2026-12-02T07:16:37.098005+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
@@ -49,16 +49,16 @@
     "last": "2026-12-01T09:50:44.509772+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 18.3
+    "age_hours": 21.4
    },
    "tennis_board": {
     "last": "2026-12-02T03:20:46.467158+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 0.8
+    "age_hours": 3.9
    },
    "ci_tests": {
-    "last": "2026-12-02T04:08:48.416249+00:00",
+    "last": "2026-12-02T07:16:37.771890+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
@@ -202,11 +202,11 @@
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 124,
-   "EXCLUDED": 4722
+   "ELIGIBLE": 123,
+   "EXCLUDED": 4723
   },
   "exclusion_reason": {
-   "EVENT_STARTED": 4722
+   "EVENT_STARTED": 4723
   },
   "start_time_status": {
    "LEDGER_ONLY": 4338,
@@ -2566,48 +2566,6 @@
    "correct": "",
    "settlement_timestamp": "",
    "event_start_original": "2026-12-02T19:45:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
-   "prediction_id": "332eef6474ef932b",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "88fb69b40d4a7179985fb13ef4952d2e",
-   "event_key": "nba|88fb69b40d4a7179985fb13ef4952d2e",
-   "event_name": "Minnesota Timberwolves @ Portland Trail Blazers",
-   "event_start": "2026-12-02T04:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Portland Trail Blazers",
-   "estimated_probability": "0.5688827964359149",
-   "fair_odds": "1.7578313253012052",
-   "probability_band": "55-59.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-01T15:30:00+00:00",
-   "actual_workflow_start": "2026-12-01T06:01:47Z",
-   "prediction_timestamp": "2026-12-01T06:03:02.558878+00:00",
-   "minutes_to_event": "1327.0",
-   "live_price": "1.73",
-   "live_price_source": "odds_api:skybet",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "True",
-   "single_ineligible_reason": "",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-02T04:10:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   },
