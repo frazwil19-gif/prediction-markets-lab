@@ -1,9 +1,9 @@
 {
  "americanfootball_nfl_last_odds_date": "2026-11-09",
  "americanfootball_nfl_last_scores_date": "2026-12-01",
- "icehockey_nhl_last_odds_date": "2026-12-01",
+ "icehockey_nhl_last_odds_date": "2026-12-02",
  "icehockey_nhl_last_scores_date": "2026-12-01",
- "last_ci_pass": "2026-12-01T16:16:33.477570+00:00",
+ "last_ci_pass": "2026-12-02T03:20:47.288759+00:00",
  "last_runs": {
   "americanfootball_nfl": {
    "added": 0,
@@ -18,16 +18,16 @@
    "candidates": 117
   },
   "icehockey_nhl": {
-   "added": 9,
+   "added": 3,
    "already_recorded": 0,
-   "at": "2026-12-01T06:03:04.190470+00:00",
-   "candidates": 9
+   "at": "2026-12-02T03:20:50.129610+00:00",
+   "candidates": 3
   },
   "nba": {
-   "added": 8,
+   "added": 3,
    "already_recorded": 0,
-   "at": "2026-12-01T06:03:03.195411+00:00",
-   "candidates": 8
+   "at": "2026-12-02T03:20:48.992963+00:00",
+   "candidates": 3
   },
   "settle": {
    "added": 0,
@@ -37,12 +37,12 @@
   "tennis": {
    "added": 0,
    "already_recorded": 522,
-   "at": "2026-12-01T16:16:33.631915+00:00",
+   "at": "2026-12-02T03:20:47.447746+00:00",
    "candidates": 522
   }
  },
- "last_tennis_ingest": "2026-12-01T16:16:33.631959+00:00",
- "nba_last_odds_date": "2026-12-01",
+ "last_tennis_ingest": "2026-12-02T03:20:47.447799+00:00",
+ "nba_last_odds_date": "2026-12-02",
  "nba_last_scores_date": "2026-12-01",
  "pending_review": [
   {
@@ -10222,8 +10222,12 @@
   "football": {
    "football: OUTSIDE_48H_WINDOW": 37
   },
-  "icehockey_nhl": {},
+  "icehockey_nhl": {
+   "nhl_moneyline.market: EVENT_STARTED": 5
+  },
   "nba": {
+   "nba_moneyline.market: ALREADY_PREDICTED_FIRST_SNAPSHOT_CANONICAL": 1,
+   "nba_moneyline.market: EVENT_STARTED": 4,
    "nba_moneyline.market: OUTSIDE_36H_WINDOW": 4
   },
   "tennis": {}

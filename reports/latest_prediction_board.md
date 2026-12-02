@@ -1,10 +1,10 @@
-# DAILY PREDICTION BOARD — 2026-12-01
+# DAILY PREDICTION BOARD — 2026-12-02
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 34 · Valid predictions: 134 · Sports: basketball, football, icehockey
-Counts: >=70: 37 · >=75: 21 · >=80: 13 · >=85: 4 · >=90: 0 · >=95: 0
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 481
+Upcoming events: 23 · Valid predictions: 117 · Sports: basketball, football, icehockey
+Counts: >=70: 36 · >=75: 23 · >=80: 15 · >=85: 4 · >=90: 0 · >=95: 0
+Settled yesterday: 196 · System: **HEALTHY** · API credits (last observed): 480
 
 ## Top predictions (P ≥ 80%)
 
@@ -19,8 +19,10 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 481
 | football | Barcelona v Atlético Madrid | 2026-12-02T20:30 | double_chance | 12 | 82.9% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Liverpool v Sunderland | 2026-12-02T19:30 | double_chance | 12 | 82.8% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Dundee FC v Celtic | 2026-12-02T19:45 | double_chance | 12 | 82.6% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.20 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
+| basketball | Charlotte Hornets @ Boston Celtics | 2026-12-03T00:40 | moneyline | Boston Celtics | 82.2% | 1.22 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.18 (odds_api:smarkets) | no | yes |
 | football | Real Sociedad v Real Madrid | 2026-12-02T18:00 | double_chance | 12 | 81.5% | 1.23 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.20 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Hearts v Aberdeen | 2026-12-02T19:45 | double_chance | 1X | 81.2% | 1.23 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.20 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
+| basketball | Brooklyn Nets @ Oklahoma City Thunder | 2026-12-03T01:10 | moneyline | Oklahoma City Thunder | 80.9% | 1.24 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.19 (odds_api:smarkets) | no | yes |
 | football | Chelsea v Crystal Palace | 2026-12-02T19:30 | double_chance | 1X | 80.9% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.21 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Manchester City v Leeds United | 2026-12-02T19:30 | double_chance | 1X | 80.6% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 
@@ -33,8 +35,8 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 481
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 244 | 219 | EARLY | 31 | 84.2% → 93.5% |
-| nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 168 | 122 | EARLY | 0 | — → — |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 247 | 219 | EARLY | 31 | 84.2% → 93.5% |
+| nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 171 | 122 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 56 | 41 | COLLECTING | 3 | 82.3% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 1791 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
@@ -42,8 +44,8 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 481
 
 - daily_scan: OK (last 2026-12-01T07:16:40.953017+00:00)
 - settlement: OK (last 2026-12-01T09:50:44.509772+00:00)
-- tennis_board: OK (last 2026-12-01T16:16:32.734745+00:00)
-- ci_tests: OK (last 2026-12-01T16:16:33.477570+00:00)
+- tennis_board: OK (last 2026-12-02T03:20:46.467158+00:00)
+- ci_tests: OK (last 2026-12-02T03:20:47.288759+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 

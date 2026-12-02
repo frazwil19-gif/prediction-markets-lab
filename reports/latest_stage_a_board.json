@@ -2,30 +2,31 @@
  "board_version": "stage-a-2",
  "product": "STAGE A PREDICTION BOARD (probability first; NOT a betting card)",
  "principle": "STRONG PREDICTION != VALID BET. Stage B (bet-selection) alone decides bets.",
- "generated_at": "2026-12-01T16:16:35.142480+00:00",
+ "generated_at": "2026-12-02T03:20:50.265058+00:00",
  "strong_prediction_min_probability": 0.7,
  "summary": {
-  "predictions": 134,
-  "strong_predictions": 37,
-  "strong_unique_events": 19,
+  "predictions": 117,
+  "strong_predictions": 36,
+  "strong_unique_events": 18,
   "strong_by_price_status": {
-   "PRICE_QUALITY_FAIL": 6,
-   "PRICE_UNAVAILABLE": 31
+   "POOR_PAYOUT": 2,
+   "PRICE_QUALITY_FAIL": 4,
+   "PRICE_UNAVAILABLE": 30
   },
   "all_by_price_status": {
-   "PRICE_QUALITY_FAIL": 83,
-   "PRICE_UNAVAILABLE": 51
+   "POOR_PAYOUT": 6,
+   "PRICE_QUALITY_FAIL": 63,
+   "PRICE_UNAVAILABLE": 48
   },
   "duplicate_prediction_rows_collapsed": 0,
   "strong_by_sport": {
-   "basketball": 1,
-   "football": 35,
-   "icehockey": 1
+   "basketball": 2,
+   "football": 34
   },
   "all_by_sport": {
-   "basketball": 8,
-   "football": 117,
-   "icehockey": 9
+   "basketball": 4,
+   "football": 110,
+   "icehockey": 3
   }
  },
  "predictions": [
@@ -444,6 +445,52 @@
    "rank": 9
   },
   {
+   "prediction_id": "0f6b0ad659a5bd5d",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|5facc89070f97fbf6de9a946d1560265",
+   "event_name": "Charlotte Hornets @ Boston Celtics",
+   "event_start": "2026-12-03T00:40:00+00:00",
+   "event_start_original": "2026-12-03T00:40:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Boston Celtics",
+   "probability": 0.822191,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-02T03:20:48.089320+00:00",
+   "p_first_snapshot": 0.822191,
+   "p_current_scan": null,
+   "ledger_probability": 0.8221914234469264,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1279.2",
+   "sigma": 0.014137,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014137,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "80-84.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2026-12-02T03:20:48.089320+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "STRONG_PREDICTION_POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.18,
+   "best_clean_net_ev": -0.032774,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-02T03:20:48.089320+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 10
+  },
+  {
    "prediction_id": "8834850302df6391",
    "sport": "football",
    "competition": "La Liga",
@@ -487,7 +534,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 10
+   "rank": 11
   },
   {
    "prediction_id": "e1971f5b9a162a69",
@@ -533,7 +580,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 11
+   "rank": 12
+  },
+  {
+   "prediction_id": "96d4b46e8c2084fd",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|08eea00093454e2dd82966653810392e",
+   "event_name": "Brooklyn Nets @ Oklahoma City Thunder",
+   "event_start": "2026-12-03T01:10:00+00:00",
+   "event_start_original": "2026-12-03T01:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Oklahoma City Thunder",
+   "probability": 0.809171,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-02T03:20:48.089320+00:00",
+   "p_first_snapshot": 0.809171,
+   "p_current_scan": null,
+   "ledger_probability": 0.8091714703604922,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1309.2",
+   "sigma": 0.014137,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014137,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "80-84.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2026-12-02T03:20:48.089320+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "STRONG_PREDICTION_POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.19,
+   "best_clean_net_ev": -0.040161,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-02T03:20:48.089320+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 13
   },
   {
    "prediction_id": "736a02c074aedb3f",
@@ -579,7 +672,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 12
+   "rank": 14
   },
   {
    "prediction_id": "8d3cf4ec845bc57c",
@@ -625,7 +718,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 13
+   "rank": 15
   },
   {
    "prediction_id": "6117a909b04e684b",
@@ -671,7 +764,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 14
+   "rank": 16
   },
   {
    "prediction_id": "e1cb2acddcedfdcc",
@@ -717,7 +810,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 15
+   "rank": 17
   },
   {
    "prediction_id": "e81a08846991eda3",
@@ -763,7 +856,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 16
+   "rank": 18
   },
   {
    "prediction_id": "c9cfd0e5645aa83a",
@@ -809,7 +902,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 17
+   "rank": 19
   },
   {
    "prediction_id": "921aeb4f7288bacc",
@@ -855,7 +948,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 18
+   "rank": 20
   },
   {
    "prediction_id": "12269423964818c7",
@@ -901,7 +994,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 19
+   "rank": 21
   },
   {
    "prediction_id": "bd89ab8fc209264a",
@@ -947,7 +1040,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 20
+   "rank": 22
   },
   {
    "prediction_id": "940dd5f9949de8c0",
@@ -993,7 +1086,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 21
+   "rank": 23
   },
   {
    "prediction_id": "d744d3f441bb41ac",
@@ -1039,7 +1132,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 22
+   "rank": 24
   },
   {
    "prediction_id": "25221097abd159bd",
@@ -1085,7 +1178,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 23
+   "rank": 25
   },
   {
    "prediction_id": "cf26261d61cbf862",
@@ -1131,7 +1224,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 24
+   "rank": 26
   },
   {
    "prediction_id": "c7ea438d89a5210a",
@@ -1177,7 +1270,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 25
+   "rank": 27
   },
   {
    "prediction_id": "719b0268418648f5",
@@ -1223,7 +1316,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 26
+   "rank": 28
   },
   {
    "prediction_id": "82f0f75468b20474",
@@ -1269,53 +1362,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 27
-  },
-  {
-   "prediction_id": "253833f62141f49f",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|73f5b6d09294aee7eca8a4fa6e6d4edf",
-   "event_name": "Vancouver Canucks @ Washington Capitals",
-   "event_start": "2026-12-02T00:10:00+00:00",
-   "event_start_original": "2026-12-02T00:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Washington Capitals",
-   "probability": 0.73772,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.73772,
-   "p_current_scan": null,
-   "ledger_probability": 0.7377201112140872,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1086.9",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "70-74.9%",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "STRONG_PREDICTION",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "STRONG_PREDICTION_PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 28
+   "rank": 29
   },
   {
    "prediction_id": "fffc2a5a9cfa03aa",
@@ -1361,7 +1408,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 29
+   "rank": 30
   },
   {
    "prediction_id": "c80634d6b03614b6",
@@ -1393,52 +1440,6 @@
    "engine_version": "1",
    "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
    "prediction_timestamp": "2026-11-30T20:02:11.979802+00:00",
-   "historical_support": "hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
-   "strength": "STRONG_PREDICTION",
-   "price_status": "PRICE_UNAVAILABLE",
-   "stage_a_label": "STRONG_PREDICTION_PRICE_UNAVAILABLE",
-   "financially_assessable": false,
-   "price_status_reasons": "NO_EXECUTABLE_PRICE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 0,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 30
-  },
-  {
-   "prediction_id": "572c8e057a3bda90",
-   "sport": "football",
-   "competition": "Premier League",
-   "event_key": "football|Premier League|Coventry City v Ipswich Town|2026-12-01T20:00:00+00:00",
-   "event_name": "Coventry City v Ipswich Town",
-   "event_start": "2026-12-01T20:00:00+00:00",
-   "event_start_original": "2026-12-01T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "double_chance",
-   "selection": "12",
-   "probability": 0.728853,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-11-30T07:16:26.853485+00:00",
-   "p_first_snapshot": 0.728853,
-   "p_current_scan": null,
-   "ledger_probability": 0.7288527389510026,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "2203.6",
-   "sigma": 0.003828,
-   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
-   "sigma_calibration": 0.003828,
-   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "70-74.9%",
-   "engine_id": "football_double_chance.derived_1x2",
-   "engine_version": "1",
-   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
-   "prediction_timestamp": "2026-11-30T07:16:26.853485+00:00",
    "historical_support": "hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
    "strength": "STRONG_PREDICTION",
    "price_status": "PRICE_UNAVAILABLE",
@@ -1548,52 +1549,6 @@
    "rank": 33
   },
   {
-   "prediction_id": "de62e311b60288f3",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|0afc051c7af2551d2155356da71536b6",
-   "event_name": "New York Knicks @ Chicago Bulls",
-   "event_start": "2026-12-02T01:10:00+00:00",
-   "event_start_original": "2026-12-02T01:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "New York Knicks",
-   "probability": 0.71631,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "p_first_snapshot": 0.71631,
-   "p_current_scan": null,
-   "ledger_probability": 0.7163096452453814,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1147.0",
-   "sigma": 0.014319,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014319,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "70-74.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-01T06:03:02.558878+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "STRONG_PREDICTION",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "STRONG_PREDICTION_PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 34
-  },
-  {
    "prediction_id": "5c7dd9f2b726b4f1",
    "sport": "football",
    "competition": "Scottish Premiership",
@@ -1637,7 +1592,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 35
+   "rank": 34
   },
   {
    "prediction_id": "9a26472da32b3aa8",
@@ -1683,7 +1638,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 36
+   "rank": 35
   },
   {
    "prediction_id": "7dc9cdc3d9e9c0fb",
@@ -1729,53 +1684,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 37
-  },
-  {
-   "prediction_id": "96133774240a42a4",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|cc139bd079840111d83d62bc353b6f46",
-   "event_name": "San Jose Sharks @ New Jersey Devils",
-   "event_start": "2026-12-02T00:40:00+00:00",
-   "event_start_original": "2026-12-02T00:40:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "New Jersey Devils",
-   "probability": 0.694698,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.694698,
-   "p_current_scan": null,
-   "ledger_probability": 0.6946983546617915,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1116.9",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "65-69.9%",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 38
+   "rank": 36
   },
   {
    "prediction_id": "0592778985986e74",
@@ -1821,145 +1730,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 39
-  },
-  {
-   "prediction_id": "c577217f9ed04493",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|53f52d3ce935c2d20ea97b9fa1ee197d",
-   "event_name": "Toronto Raptors @ Houston Rockets",
-   "event_start": "2026-12-02T01:40:00+00:00",
-   "event_start_original": "2026-12-02T01:40:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Houston Rockets",
-   "probability": 0.68355,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "p_first_snapshot": 0.68355,
-   "p_current_scan": null,
-   "ledger_probability": 0.6835504687690248,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1177.0",
-   "sigma": 0.014319,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014319,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "65-69.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-01T06:03:02.558878+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 40
-  },
-  {
-   "prediction_id": "ad793a38e6808d1f",
-   "sport": "football",
-   "competition": "Premier League",
-   "event_key": "football|Premier League|Coventry City v Ipswich Town|2026-12-01T20:00:00+00:00",
-   "event_name": "Coventry City v Ipswich Town",
-   "event_start": "2026-12-01T20:00:00+00:00",
-   "event_start_original": "2026-12-01T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "double_chance",
-   "selection": "1X",
-   "probability": 0.678637,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-11-30T07:16:26.853485+00:00",
-   "p_first_snapshot": 0.678637,
-   "p_current_scan": null,
-   "ledger_probability": 0.678637438468346,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "2203.6",
-   "sigma": 0.003828,
-   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
-   "sigma_calibration": 0.003828,
-   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "65-69.9%",
-   "engine_id": "football_double_chance.derived_1x2",
-   "engine_version": "1",
-   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
-   "prediction_timestamp": "2026-11-30T07:16:26.853485+00:00",
-   "historical_support": "hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_UNAVAILABLE",
-   "stage_a_label": "PRICE_UNAVAILABLE",
-   "financially_assessable": false,
-   "price_status_reasons": "NO_EXECUTABLE_PRICE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 0,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 41
-  },
-  {
-   "prediction_id": "9353e160e7d25970",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|2dbdfa1ac3e7b7800f68b2f5467dfe76",
-   "event_name": "Los Angeles Clippers @ Phoenix Suns",
-   "event_start": "2026-12-02T02:10:00+00:00",
-   "event_start_original": "2026-12-02T02:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Phoenix Suns",
-   "probability": 0.676068,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "p_first_snapshot": 0.676068,
-   "p_current_scan": null,
-   "ledger_probability": 0.6760683760683761,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1207.0",
-   "sigma": 0.014319,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014319,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "65-69.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-01T06:03:02.558878+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 42
+   "rank": 37
   },
   {
    "prediction_id": "3d8954c3f65b6b3c",
@@ -2005,7 +1776,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 43
+   "rank": 38
   },
   {
    "prediction_id": "b43617d2eb2cdf32",
@@ -2051,7 +1822,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 44
+   "rank": 39
   },
   {
    "prediction_id": "479f046ab611f070",
@@ -2097,7 +1868,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 45
+   "rank": 40
   },
   {
    "prediction_id": "6244f48212691aff",
@@ -2143,7 +1914,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 46
+   "rank": 41
   },
   {
    "prediction_id": "4b5ec02abcffed05",
@@ -2189,53 +1960,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 47
-  },
-  {
-   "prediction_id": "29ebe0f29ba320d8",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|3247d10b995acdf0f33dcc9a9a41b199",
-   "event_name": "Memphis Grizzlies @ Philadelphia 76ers",
-   "event_start": "2026-12-02T00:10:00+00:00",
-   "event_start_original": "2026-12-02T00:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Philadelphia 76ers",
-   "probability": 0.646947,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "p_first_snapshot": 0.646947,
-   "p_current_scan": null,
-   "ledger_probability": 0.6469465648854962,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1087.0",
-   "sigma": 0.014997,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014997,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "60-64.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-01T06:03:02.558878+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 48
+   "rank": 42
   },
   {
    "prediction_id": "d825c7efb10aa33a",
@@ -2281,7 +2006,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 49
+   "rank": 43
   },
   {
    "prediction_id": "b2305f56679193a8",
@@ -2327,53 +2052,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 50
-  },
-  {
-   "prediction_id": "4bd21f2dda3d641c",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|f20ffee436df5e851cd1a97a25a087e4",
-   "event_name": "Dallas Stars @ Seattle Kraken",
-   "event_start": "2026-12-02T02:50:00+00:00",
-   "event_start_original": "2026-12-02T02:50:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Dallas Stars",
-   "probability": 0.610416,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.610416,
-   "p_current_scan": null,
-   "ledger_probability": 0.6104161928587675,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1246.9",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "60-64.9%",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 51
+   "rank": 44
   },
   {
    "prediction_id": "c3b9c05534a6aa41",
@@ -2419,53 +2098,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 52
-  },
-  {
-   "prediction_id": "a15043d747fcb897",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|91ed2dba95756398ec7febd3bf857aab",
-   "event_name": "Utah Jazz @ Golden State Warriors",
-   "event_start": "2026-12-02T03:10:00+00:00",
-   "event_start_original": "2026-12-02T03:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Golden State Warriors",
-   "probability": 0.601148,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "p_first_snapshot": 0.601148,
-   "p_current_scan": null,
-   "ledger_probability": 0.6011483509146748,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1267.0",
-   "sigma": 0.014997,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014997,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "60-64.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-01T06:03:02.558878+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 53
+   "rank": 45
   },
   {
    "prediction_id": "62225d6907914ad8",
@@ -2511,7 +2144,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 54
+   "rank": 46
   },
   {
    "prediction_id": "b75c908e14e221e3",
@@ -2557,7 +2190,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 55
+   "rank": 47
   },
   {
    "prediction_id": "daf990c062c50769",
@@ -2603,7 +2236,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 56
+   "rank": 48
   },
   {
    "prediction_id": "de9feda7de6eeaa4",
@@ -2649,7 +2282,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 57
+   "rank": 49
   },
   {
    "prediction_id": "2cb58c62d3b08a8d",
@@ -2695,99 +2328,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 58
-  },
-  {
-   "prediction_id": "b8d8d59b961ea6ff",
-   "sport": "football",
-   "competition": "Premier League",
-   "event_key": "football|Premier League|Coventry City v Ipswich Town|2026-12-01T20:00:00+00:00",
-   "event_name": "Coventry City v Ipswich Town",
-   "event_start": "2026-12-01T20:00:00+00:00",
-   "event_start_original": "2026-12-01T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "double_chance",
-   "selection": "X2",
-   "probability": 0.59251,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-11-30T07:16:26.853485+00:00",
-   "p_first_snapshot": 0.59251,
-   "p_current_scan": null,
-   "ledger_probability": 0.5925098225806513,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "2203.6",
-   "sigma": 0.008133,
-   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
-   "sigma_calibration": 0.008133,
-   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "55-59.9%",
-   "engine_id": "football_double_chance.derived_1x2",
-   "engine_version": "1",
-   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
-   "prediction_timestamp": "2026-11-30T07:16:26.853485+00:00",
-   "historical_support": "hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_UNAVAILABLE",
-   "stage_a_label": "PRICE_UNAVAILABLE",
-   "financially_assessable": false,
-   "price_status_reasons": "NO_EXECUTABLE_PRICE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 0,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 59
-  },
-  {
-   "prediction_id": "a844616635f84e4b",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|d54abe02837015c791eca34685669b40",
-   "event_name": "Minnesota Wild @ Anaheim Ducks",
-   "event_start": "2026-12-02T03:10:00+00:00",
-   "event_start_original": "2026-12-02T03:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Minnesota Wild",
-   "probability": 0.590395,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.590395,
-   "p_current_scan": null,
-   "ledger_probability": 0.5903948279842992,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1266.9",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "55-59.9%",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 60
+   "rank": 50
   },
   {
    "prediction_id": "6bd815c48b84a3ad",
@@ -2833,7 +2374,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 61
+   "rank": 51
   },
   {
    "prediction_id": "a77a0d41af6336e4",
@@ -2879,53 +2420,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 62
-  },
-  {
-   "prediction_id": "76a4be794de178d4",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|968478b41b6e76e76d67c222a52b2506",
-   "event_name": "Indiana Pacers @ Cleveland Cavaliers",
-   "event_start": "2026-12-02T00:10:00+00:00",
-   "event_start_original": "2026-12-02T00:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Cleveland Cavaliers",
-   "probability": 0.577158,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "p_first_snapshot": 0.577158,
-   "p_current_scan": null,
-   "ledger_probability": 0.5771583956492182,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1087.0",
-   "sigma": 0.014997,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014997,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "55-59.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-01T06:03:02.558878+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 63
+   "rank": 52
   },
   {
    "prediction_id": "4049f42c21bce629",
@@ -2971,53 +2466,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 64
-  },
-  {
-   "prediction_id": "e19b017162429754",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|18f5021e317bfc92f99f41354a3004ae",
-   "event_name": "Calgary Flames @ Detroit Red Wings",
-   "event_start": "2026-12-02T00:10:00+00:00",
-   "event_start_original": "2026-12-02T00:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Detroit Red Wings",
-   "probability": 0.574901,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.574901,
-   "p_current_scan": null,
-   "ledger_probability": 0.5749006777284412,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1086.9",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "55-59.9%",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 65
+   "rank": 53
   },
   {
    "prediction_id": "1199695b4f0e2c5e",
@@ -3063,53 +2512,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 66
-  },
-  {
-   "prediction_id": "b77b54df8b021b87",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|b2ab1be5c7d687498cac7c541dcc4d74",
-   "event_name": "Buffalo Sabres @ Edmonton Oilers",
-   "event_start": "2026-12-02T01:10:00+00:00",
-   "event_start_original": "2026-12-02T01:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Edmonton Oilers",
-   "probability": 0.570256,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.570256,
-   "p_current_scan": null,
-   "ledger_probability": 0.5702556884822896,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1146.9",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "55-59.9%",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 67
+   "rank": 54
   },
   {
    "prediction_id": "332eef6474ef932b",
@@ -3155,7 +2558,7 @@
    "price_observed_at": "2026-12-01T06:03:02.558878+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 68
+   "rank": 55
   },
   {
    "prediction_id": "976081e4bbe88142",
@@ -3201,7 +2604,53 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 69
+   "rank": 56
+  },
+  {
+   "prediction_id": "29f045646531dbc9",
+   "sport": "icehockey",
+   "competition": "NHL",
+   "event_key": "nhl|8a7c76b3c978cbf6c99ae29602b9aae8",
+   "event_name": "Pittsburgh Penguins @ St Louis Blues",
+   "event_start": "2026-12-03T01:10:00+00:00",
+   "event_start_original": "2026-12-03T01:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "St Louis Blues",
+   "probability": 0.563945,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-02T03:20:49.707868+00:00",
+   "p_first_snapshot": 0.563945,
+   "p_current_scan": null,
+   "ledger_probability": 0.5639452571967909,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1309.2",
+   "sigma": null,
+   "sigma_method": "NOT_ESTIMATED",
+   "sigma_calibration": null,
+   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "55-59.9%",
+   "engine_id": "nhl_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "PROVISIONAL_PROSPECTIVE",
+   "prediction_timestamp": "2026-12-02T03:20:49.707868+00:00",
+   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.72,
+   "best_clean_net_ev": -0.038135,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-02T03:20:49.707868+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 57
   },
   {
    "prediction_id": "4af265670403950f",
@@ -3247,7 +2696,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 70
+   "rank": 58
   },
   {
    "prediction_id": "0beee171f48835a0",
@@ -3293,119 +2742,27 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 71
+   "rank": 59
   },
   {
-   "prediction_id": "be05a1416b365483",
-   "sport": "football",
-   "competition": "Premier League",
-   "event_key": "football|Premier League|Coventry City v Ipswich Town|2026-12-01T20:00:00+00:00",
-   "event_name": "Coventry City v Ipswich Town",
-   "event_start": "2026-12-01T20:00:00+00:00",
-   "event_start_original": "2026-12-01T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "over_under_2_5",
-   "selection": "over",
-   "probability": 0.557895,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-11-30T07:16:26.853485+00:00",
-   "p_first_snapshot": 0.557895,
-   "p_current_scan": null,
-   "ledger_probability": 0.5578947368421052,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "2203.6",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=4640; holdout DONE; >=80% coverage 0.001; good | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "55-59.9%",
-   "engine_id": "football_ou25.market",
-   "engine_version": "1",
-   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
-   "prediction_timestamp": "2026-11-30T07:16:26.853485+00:00",
-   "historical_support": "hist n=4640; holdout DONE; >=80% coverage 0.001; good | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 72
-  },
-  {
-   "prediction_id": "434f40e7503dc3a1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|9624072633d6831ccec878409de3e7f8",
-   "event_name": "Atlanta Hawks @ Miami Heat",
-   "event_start": "2026-12-02T00:40:00+00:00",
-   "event_start_original": "2026-12-02T00:40:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Miami Heat",
-   "probability": 0.555724,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "p_first_snapshot": 0.555724,
-   "p_current_scan": null,
-   "ledger_probability": 0.555723720418272,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1117.0",
-   "sigma": 0.014997,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014997,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "55-59.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-01T06:03:02.558878+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:02.558878+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 73
-  },
-  {
-   "prediction_id": "293646ff447ecf8f",
+   "prediction_id": "1908f3ef02c7b018",
    "sport": "icehockey",
    "competition": "NHL",
-   "event_key": "nhl|8cc194f857794535b569d3138dbcb2fe",
-   "event_name": "Florida Panthers @ New York Islanders",
-   "event_start": "2026-12-02T00:10:00+00:00",
-   "event_start_original": "2026-12-02T00:10:00+00:00",
+   "event_key": "nhl|acc75cbc94e4d331aecc8fbaef409406",
+   "event_name": "Winnipeg Jets @ Utah Mammoth",
+   "event_start": "2026-12-03T02:40:00+00:00",
+   "event_start_original": "2026-12-03T02:40:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "market": "moneyline",
-   "selection": "Florida Panthers",
-   "probability": 0.549645,
+   "selection": "Utah Mammoth",
+   "probability": 0.548595,
    "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.549645,
+   "probability_observed_at": "2026-12-02T03:20:49.707868+00:00",
+   "p_first_snapshot": 0.548595,
    "p_current_scan": null,
-   "ledger_probability": 0.549645390070922,
+   "ledger_probability": 0.5485945688423058,
    "normalisation": "",
-   "minutes_to_event_at_prediction": "1086.9",
+   "minutes_to_event_at_prediction": "1399.2",
    "sigma": null,
    "sigma_method": "NOT_ESTIMATED",
    "sigma_calibration": null,
@@ -3416,22 +2773,22 @@
    "engine_id": "nhl_moneyline.market",
    "engine_version": "1",
    "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
+   "prediction_timestamp": "2026-12-02T03:20:49.707868+00:00",
    "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.79,
+   "best_clean_net_ev": -0.026684,
    "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-02T03:20:49.707868+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 74
+   "rank": 60
   },
   {
    "prediction_id": "eb26c19fca91f0b4",
@@ -3477,7 +2834,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 75
+   "rank": 61
+  },
+  {
+   "prediction_id": "d6461eaa551f2116",
+   "sport": "icehockey",
+   "competition": "NHL",
+   "event_key": "nhl|81a0c36038e6d89ebe4df0fcce190466",
+   "event_name": "Tampa Bay Lightning @ Montr\u00e9al Canadiens",
+   "event_start": "2026-12-03T00:40:00+00:00",
+   "event_start_original": "2026-12-03T00:40:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Montr\u00e9al Canadiens",
+   "probability": 0.54526,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-02T03:20:49.707868+00:00",
+   "p_first_snapshot": 0.54526,
+   "p_current_scan": null,
+   "ledger_probability": 0.5452596474511672,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1279.2",
+   "sigma": null,
+   "sigma_method": "NOT_ESTIMATED",
+   "sigma_calibration": null,
+   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "50-54.9%",
+   "engine_id": "nhl_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "PROVISIONAL_PROSPECTIVE",
+   "prediction_timestamp": "2026-12-02T03:20:49.707868+00:00",
+   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.8,
+   "best_clean_net_ev": -0.027257,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-02T03:20:49.707868+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 62
   },
   {
    "prediction_id": "60ab6ee930a9d608",
@@ -3523,99 +2926,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 76
-  },
-  {
-   "prediction_id": "75197a9be1ff553b",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|50ca2b6f2d713f0d49bced9241511f5c",
-   "event_name": "Vegas Golden Knights @ Los Angeles Kings",
-   "event_start": "2026-12-02T03:10:00+00:00",
-   "event_start_original": "2026-12-02T03:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Vegas Golden Knights",
-   "probability": 0.532412,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.532412,
-   "p_current_scan": null,
-   "ledger_probability": 0.5324118207816968,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1266.9",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "50-54.9%",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 77
-  },
-  {
-   "prediction_id": "47eca9c2909beba7",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|24951cb0c4ce9bbd312763a6c8752afe",
-   "event_name": "Colorado Avalanche @ Boston Bruins",
-   "event_start": "2026-12-02T01:10:00+00:00",
-   "event_start_original": "2026-12-02T01:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Colorado Avalanche",
-   "probability": 0.531176,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "p_first_snapshot": 0.531176,
-   "p_current_scan": null,
-   "ledger_probability": 0.5311756306520704,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1146.9",
-   "sigma": null,
-   "sigma_method": "NOT_ESTIMATED",
-   "sigma_calibration": null,
-   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "50-54.9%",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "prediction_timestamp": "2026-12-01T06:03:03.623642+00:00",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T06:03:03.623642+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 78
+   "rank": 63
   },
   {
    "prediction_id": "85bd09f0bdbb3fd6",
@@ -3661,7 +2972,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 79
+   "rank": 64
   },
   {
    "prediction_id": "95199e44c6dbf450",
@@ -3707,7 +3018,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 80
+   "rank": 65
+  },
+  {
+   "prediction_id": "8d88fad806358150",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|f329f72e7960849140f1eff6f520faec",
+   "event_name": "Orlando Magic @ Dallas Mavericks",
+   "event_start": "2026-12-03T01:10:00+00:00",
+   "event_start_original": "2026-12-03T01:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Dallas Mavericks",
+   "probability": 0.514154,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-02T03:20:48.089320+00:00",
+   "p_first_snapshot": 0.514154,
+   "p_current_scan": null,
+   "ledger_probability": 0.514154232324641,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1309.2",
+   "sigma": 0.014997,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014997,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "50-54.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2026-12-02T03:20:48.089320+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.91,
+   "best_clean_net_ev": -0.027323,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-02T03:20:48.089320+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 66
   },
   {
    "prediction_id": "204a3a9ed172d17c",
@@ -3753,7 +3110,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 81
+   "rank": 67
   },
   {
    "prediction_id": "cabce6071350b0bc",
@@ -3799,7 +3156,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 82
+   "rank": 68
   },
   {
    "prediction_id": "8dfbc89e526923ad",
@@ -3845,7 +3202,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 83
+   "rank": 69
   },
   {
    "prediction_id": "fa41b1fe68baaec6",
@@ -3891,7 +3248,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 84
+   "rank": 70
   },
   {
    "prediction_id": "54317fa604de7580",
@@ -3937,7 +3294,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 85
+   "rank": 71
   },
   {
    "prediction_id": "a48699c0d5665116",
@@ -3983,7 +3340,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 86
+   "rank": 72
   },
   {
    "prediction_id": "2f5f0777689d2917",
@@ -4029,7 +3386,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 87
+   "rank": 73
   },
   {
    "prediction_id": "9674fb56bc226de2",
@@ -4075,7 +3432,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 88
+   "rank": 74
   },
   {
    "prediction_id": "338476a767cd7d0c",
@@ -4121,7 +3478,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 89
+   "rank": 75
   },
   {
    "prediction_id": "0d3965497dd3af40",
@@ -4167,7 +3524,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 90
+   "rank": 76
   },
   {
    "prediction_id": "f8759e0881b9cbed",
@@ -4213,53 +3570,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 91
-  },
-  {
-   "prediction_id": "6e1ab4f270fbd600",
-   "sport": "football",
-   "competition": "Premier League",
-   "event_key": "football|Premier League|Coventry City v Ipswich Town|2026-12-01T20:00:00+00:00",
-   "event_name": "Coventry City v Ipswich Town",
-   "event_start": "2026-12-01T20:00:00+00:00",
-   "event_start_original": "2026-12-01T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "1x2",
-   "selection": "home",
-   "probability": 0.40749,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-11-30T07:16:26.853485+00:00",
-   "p_first_snapshot": 0.40749,
-   "p_current_scan": null,
-   "ledger_probability": 0.4072205175914988,
-   "normalisation": "TRIPLET_NORMALISED",
-   "minutes_to_event_at_prediction": "2203.6",
-   "sigma": 0.001813,
-   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
-   "sigma_calibration": 0.001813,
-   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "<50%",
-   "engine_id": "football_1x2.market_consensus",
-   "engine_version": "1",
-   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
-   "prediction_timestamp": "2026-11-30T07:16:26.853485+00:00",
-   "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 92
+   "rank": 77
   },
   {
    "prediction_id": "4fd0264cfb0c8bff",
@@ -4305,7 +3616,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 93
+   "rank": 78
   },
   {
    "prediction_id": "dd8ca24d147c19f1",
@@ -4351,7 +3662,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 94
+   "rank": 79
   },
   {
    "prediction_id": "c79f259742fea0f1",
@@ -4397,7 +3708,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 95
+   "rank": 80
   },
   {
    "prediction_id": "d31dea72dea76615",
@@ -4443,7 +3754,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 96
+   "rank": 81
   },
   {
    "prediction_id": "b0f2fcafe0e2cc58",
@@ -4489,7 +3800,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 97
+   "rank": 82
   },
   {
    "prediction_id": "0a88206210cf698b",
@@ -4535,7 +3846,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 98
+   "rank": 83
   },
   {
    "prediction_id": "97a91b5f66122d00",
@@ -4581,53 +3892,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 99
-  },
-  {
-   "prediction_id": "af7e692c2804826b",
-   "sport": "football",
-   "competition": "Premier League",
-   "event_key": "football|Premier League|Coventry City v Ipswich Town|2026-12-01T20:00:00+00:00",
-   "event_name": "Coventry City v Ipswich Town",
-   "event_start": "2026-12-01T20:00:00+00:00",
-   "event_start_original": "2026-12-01T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "1x2",
-   "selection": "away",
-   "probability": 0.321363,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-11-30T07:16:26.853485+00:00",
-   "p_first_snapshot": 0.321363,
-   "p_current_scan": null,
-   "ledger_probability": 0.3211498973305955,
-   "normalisation": "TRIPLET_NORMALISED",
-   "minutes_to_event_at_prediction": "2203.6",
-   "sigma": 0.001813,
-   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
-   "sigma_calibration": 0.001813,
-   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "<50%",
-   "engine_id": "football_1x2.market_consensus",
-   "engine_version": "1",
-   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
-   "prediction_timestamp": "2026-11-30T07:16:26.853485+00:00",
-   "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 100
+   "rank": 84
   },
   {
    "prediction_id": "efe2735e5e217b87",
@@ -4673,7 +3938,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 101
+   "rank": 85
   },
   {
    "prediction_id": "4ae4731d7d6e8e9c",
@@ -4719,7 +3984,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 102
+   "rank": 86
   },
   {
    "prediction_id": "5fd7fc2573cfb0fc",
@@ -4765,7 +4030,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 103
+   "rank": 87
   },
   {
    "prediction_id": "414ee30ee9d68638",
@@ -4811,7 +4076,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 104
+   "rank": 88
   },
   {
    "prediction_id": "fefb3d21401dcfed",
@@ -4857,53 +4122,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 105
-  },
-  {
-   "prediction_id": "48b0033d4a6ad14d",
-   "sport": "football",
-   "competition": "Premier League",
-   "event_key": "football|Premier League|Coventry City v Ipswich Town|2026-12-01T20:00:00+00:00",
-   "event_name": "Coventry City v Ipswich Town",
-   "event_start": "2026-12-01T20:00:00+00:00",
-   "event_start_original": "2026-12-01T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "1x2",
-   "selection": "draw",
-   "probability": 0.271147,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-11-30T07:16:26.853485+00:00",
-   "p_first_snapshot": 0.271147,
-   "p_current_scan": null,
-   "ledger_probability": 0.27096782721773427,
-   "normalisation": "TRIPLET_NORMALISED",
-   "minutes_to_event_at_prediction": "2203.6",
-   "sigma": 0.001813,
-   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
-   "sigma_calibration": 0.001813,
-   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "<50%",
-   "engine_id": "football_1x2.market_consensus",
-   "engine_version": "1",
-   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
-   "prediction_timestamp": "2026-11-30T07:16:26.853485+00:00",
-   "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 106
+   "rank": 89
   },
   {
    "prediction_id": "2cd1418581aee809",
@@ -4949,7 +4168,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 107
+   "rank": 90
   },
   {
    "prediction_id": "10f3b5364fd83bbc",
@@ -4995,7 +4214,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 108
+   "rank": 91
   },
   {
    "prediction_id": "33310d079b8e6344",
@@ -5041,7 +4260,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 109
+   "rank": 92
   },
   {
    "prediction_id": "fb1813478cefbd82",
@@ -5087,7 +4306,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 110
+   "rank": 93
   },
   {
    "prediction_id": "032f09fb5857b309",
@@ -5133,7 +4352,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 111
+   "rank": 94
   },
   {
    "prediction_id": "8461869c5b9188cb",
@@ -5179,7 +4398,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 112
+   "rank": 95
   },
   {
    "prediction_id": "3a4eb7077cd785c5",
@@ -5225,7 +4444,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 113
+   "rank": 96
   },
   {
    "prediction_id": "0ad888039b2f5a8e",
@@ -5271,7 +4490,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 114
+   "rank": 97
   },
   {
    "prediction_id": "688ca8ffb7235952",
@@ -5317,7 +4536,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 115
+   "rank": 98
   },
   {
    "prediction_id": "b9a3e3624e6de7e2",
@@ -5363,7 +4582,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 116
+   "rank": 99
   },
   {
    "prediction_id": "a99f59e50f2ff66b",
@@ -5409,7 +4628,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 117
+   "rank": 100
   },
   {
    "prediction_id": "5d133052eaa1bf4b",
@@ -5455,7 +4674,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 118
+   "rank": 101
   },
   {
    "prediction_id": "41e09beb985f77e5",
@@ -5501,7 +4720,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 119
+   "rank": 102
   },
   {
    "prediction_id": "7183a23034724ba5",
@@ -5547,7 +4766,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 120
+   "rank": 103
   },
   {
    "prediction_id": "2cbc3fd3bef4d7cc",
@@ -5593,7 +4812,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 121
+   "rank": 104
   },
   {
    "prediction_id": "c85210cfe16e2010",
@@ -5639,7 +4858,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 122
+   "rank": 105
   },
   {
    "prediction_id": "44bc69b751bdb0ec",
@@ -5685,7 +4904,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 123
+   "rank": 106
   },
   {
    "prediction_id": "45034690ec1c14bc",
@@ -5731,7 +4950,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 124
+   "rank": 107
   },
   {
    "prediction_id": "9bac66c2ce91e34b",
@@ -5777,7 +4996,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 125
+   "rank": 108
   },
   {
    "prediction_id": "e43c2e1acc3c33ad",
@@ -5823,7 +5042,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 126
+   "rank": 109
   },
   {
    "prediction_id": "2f1ec8ddaf42eccb",
@@ -5869,7 +5088,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 127
+   "rank": 110
   },
   {
    "prediction_id": "16988c0e22a0c8de",
@@ -5915,7 +5134,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 128
+   "rank": 111
   },
   {
    "prediction_id": "dd65cedb473721f5",
@@ -5961,7 +5180,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 129
+   "rank": 112
   },
   {
    "prediction_id": "9ee6187d7513d1a8",
@@ -6007,7 +5226,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 130
+   "rank": 113
   },
   {
    "prediction_id": "4f0f4ed26c92717f",
@@ -6053,7 +5272,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 131
+   "rank": 114
   },
   {
    "prediction_id": "7e77ab02566fc84d",
@@ -6099,7 +5318,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 132
+   "rank": 115
   },
   {
    "prediction_id": "b48cf4dfff1a2c41",
@@ -6145,7 +5364,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 133
+   "rank": 116
   },
   {
    "prediction_id": "be08564faa9309ca",
@@ -6191,7 +5410,7 @@
    "price_observed_at": "2026-12-01T07:16:34.755777+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 134
+   "rank": 117
   }
  ]
 }
