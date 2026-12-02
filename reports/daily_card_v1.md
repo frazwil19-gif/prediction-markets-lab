@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-02T13:15Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-02T16:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
