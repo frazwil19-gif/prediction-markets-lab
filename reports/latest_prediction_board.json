@@ -1,12 +1,13 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-02T07:16:37.872215+00:00",
+ "generated_at": "2026-12-02T13:15:11.443898+00:00",
  "date": "2026-12-02",
  "summary": {
-  "upcoming_events": 23,
-  "valid_predictions": 123,
+  "upcoming_events": 24,
+  "valid_predictions": 124,
   "sports_active": [
+   "americanfootball",
    "basketball",
    "football",
    "icehockey"
@@ -31,11 +32,11 @@
   },
   "settled_yesterday": 196,
   "system": "HEALTHY",
-  "api_credits_last_observed": 480
+  "api_credits_last_observed": 469
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-02T07:16:37.872215+00:00",
+  "generated_at": "2026-12-02T13:15:11.443898+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
@@ -43,31 +44,31 @@
     "last": "2026-12-02T07:16:37.098005+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 0.0
+    "age_hours": 6.0
    },
    "settlement": {
     "last": "2026-12-01T09:50:44.509772+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 21.4
+    "age_hours": 27.4
    },
    "tennis_board": {
-    "last": "2026-12-02T03:20:46.467158+00:00",
+    "last": "2026-12-02T13:15:09.046646+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 3.9
+    "age_hours": 0.0
    },
    "ci_tests": {
-    "last": "2026-12-02T07:16:37.771890+00:00",
+    "last": "2026-12-02T13:15:09.679406+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 480,
-   "observed_at": "2026-12-02T03:20:48.605076+00:00",
-   "source": "nba_credit_log.csv",
+   "remaining": 469,
+   "observed_at": "2026-12-02T13:15:09.046572+00:00",
+   "source": "credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
   "warnings": [],
@@ -162,7 +163,7 @@
    "status": "VALIDATED_HISTORICAL",
    "prospective_status": "COLLECTING",
    "money_eligible": true,
-   "predictions": 56,
+   "predictions": 57,
    "settled_rows": 41,
    "maturity": "COLLECTING",
    "ge80_settled": 3,
@@ -185,7 +186,7 @@
  },
  "skipped_last_run": {
   "americanfootball_nfl": {
-   "nfl_moneyline.market: OUTSIDE_36H_WINDOW": 14
+   "nfl_moneyline.market: OUTSIDE_36H_WINDOW": 28
   },
   "football": {
    "football: OUTSIDE_48H_WINDOW": 36
@@ -202,14 +203,14 @@
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 123,
+   "ELIGIBLE": 124,
    "EXCLUDED": 4723
   },
   "exclusion_reason": {
    "EVENT_STARTED": 4723
   },
   "start_time_status": {
-   "LEDGER_ONLY": 4338,
+   "LEDGER_ONLY": 4339,
    "RESCHEDULED": 276,
    "UNCHANGED": 232
   },
@@ -2734,6 +2735,48 @@
    "correct": "",
    "settlement_timestamp": "",
    "event_start_original": "2026-12-02T20:15:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "start_time_source": "unified_ledger.event_start"
+  },
+  {
+   "prediction_id": "1c4753fe76d3e181",
+   "engine_id": "nfl_moneyline.market",
+   "engine_version": "1",
+   "sport": "americanfootball",
+   "competition": "NFL",
+   "event_id": "06e52a676b516186989e3b181a37c8a7",
+   "event_key": "nfl|06e52a676b516186989e3b181a37c8a7",
+   "event_name": "Kansas City Chiefs @ Los Angeles Rams",
+   "event_start": "2026-12-04T01:15:00+00:00",
+   "market": "moneyline",
+   "selection": "Kansas City Chiefs",
+   "estimated_probability": "0.5499107287777959",
+   "fair_odds": "1.8184769775678864",
+   "probability_band": "50-54.9%",
+   "probability_source": "Odds API americanfootball_nfl h2h: mean decimal odds per side over >=3 books, proportional",
+   "historical_support": "hist n=2932; holdout DONE (2020-21, n=550; gate A); >=80% coverage None; holdout slope 1.0217 CI [0.8053, 1.2738]; live estimator nfl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "data_quality": "OK",
+   "current_context_status": "NOT_MODELLED",
+   "configured_scan_time": "2026-12-02T15:30:00+00:00",
+   "actual_workflow_start": "2026-12-02T13:14:01Z",
+   "prediction_timestamp": "2026-12-02T13:15:10.811678+00:00",
+   "minutes_to_event": "2159.8",
+   "live_price": "1.83",
+   "live_price_source": "odds_api:matchbook",
+   "paper_status": "PAPER",
+   "prediction_valid": "True",
+   "single_eligible": "True",
+   "single_ineligible_reason": "",
+   "multi_research_eligible": "False",
+   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
+   "origin": "odds_api:americanfootball_nfl",
+   "origin_prediction_id": "",
+   "settlement_status": "",
+   "result": "",
+   "correct": "",
+   "settlement_timestamp": "",
+   "event_start_original": "2026-12-04T01:15:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   },

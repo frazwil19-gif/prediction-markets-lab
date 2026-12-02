@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-02T07:16Z · events scanned 23 · valid predictions 123 · high-P (≥70%) 38 · priced 70 · PAPER_BET 0 · MULTI-research 2 · WATCH 0 · REJECT 121 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-02T13:15Z · events scanned 24 · valid predictions 124 · high-P (≥70%) 38 · priced 70 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 124 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · NET_EV_NOT_POSITIVE 58 · P_BELOW_FLOOR 51 · NO_EXECUTABLE_PRICE 51 · PRICE_STALE 4 · COMMISSION_UNKNOWN 2
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · PRICE_STALE 72 · NET_EV_NOT_POSITIVE 58 · P_BELOW_FLOOR 51 · NO_EXECUTABLE_PRICE 51 · COMMISSION_UNKNOWN 3
 
 ## Candidates (latest run, best price per prediction)
 
@@ -21,10 +21,10 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · NET_EV_NOT_POSITIVE 5
 | Barcelona v Atlético Madrid | 2026-12-02T20:30 | 12 | 82.9% | 1.21 | — | — | — | REJECT |
 | Liverpool v Sunderland | 2026-12-02T19:30 | 12 | 82.8% | 1.21 | — | — | — | REJECT |
 | Dundee FC v Celtic | 2026-12-02T19:45 | 12 | 82.6% | 1.21 | — | — | — | REJECT |
-| Charlotte Hornets @ Boston Celtics | 2026-12-03T00:40 | Boston Celtics | 82.2% | 1.22 | 1.18 (smarkets) | 85.0% | -3.3% | MULTI_RESEARCH_ELIGIBLE |
+| Charlotte Hornets @ Boston Celtics | 2026-12-03T00:40 | Boston Celtics | 82.2% | 1.22 | 1.18 (smarkets) | 85.0% | -3.3% | REJECT |
 | Real Sociedad v Real Madrid | 2026-12-02T18:00 | 12 | 81.5% | 1.23 | — | — | — | REJECT |
 | Hearts v Aberdeen | 2026-12-02T19:45 | 1X | 81.2% | 1.23 | — | — | — | REJECT |
-| Brooklyn Nets @ Oklahoma City Thunder | 2026-12-03T01:10 | Oklahoma City Thunder | 80.9% | 1.24 | 1.19 (smarkets) | 84.3% | -4.0% | MULTI_RESEARCH_ELIGIBLE |
+| Brooklyn Nets @ Oklahoma City Thunder | 2026-12-03T01:10 | Oklahoma City Thunder | 80.9% | 1.24 | 1.19 (smarkets) | 84.3% | -4.0% | REJECT |
 | Chelsea v Crystal Palace | 2026-12-02T19:30 | 1X | 80.9% | 1.24 | — | — | — | REJECT |
 | Manchester City v Leeds United | 2026-12-02T19:30 | 1X | 80.6% | 1.24 | — | — | — | REJECT |
 | Tottenham Hotspur v Fulham | 2026-12-03T20:00 | 1X | 79.3% | 1.26 | — | — | — | REJECT |
