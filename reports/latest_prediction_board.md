@@ -2,8 +2,8 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 23 · Valid predictions: 117 · Sports: basketball, football, icehockey
-Counts: >=70: 36 · >=75: 23 · >=80: 15 · >=85: 4 · >=90: 0 · >=95: 0
+Upcoming events: 24 · Valid predictions: 124 · Sports: basketball, football, icehockey
+Counts: >=70: 38 · >=75: 24 · >=80: 15 · >=85: 4 · >=90: 0 · >=95: 0
 Settled yesterday: 196 · System: **HEALTHY** · API credits (last observed): 480
 
 ## Top predictions (P ≥ 80%)
@@ -30,22 +30,22 @@ Settled yesterday: 196 · System: **HEALTHY** · API credits (last observed): 48
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 1791 | 735 | EARLY | 4 | 81.1% → 100.0% |
-| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 261 | 246 | EARLY | 0 | — → — |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 1794 | 735 | EARLY | 4 | 81.1% → 100.0% |
+| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 262 | 246 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
 | nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 247 | 219 | EARLY | 31 | 84.2% → 93.5% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 171 | 122 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 56 | 41 | COLLECTING | 3 | 82.3% → 100.0% |
-| football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 1791 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
+| football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 1794 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
 ## System health
 
-- daily_scan: OK (last 2026-12-01T07:16:40.953017+00:00)
+- daily_scan: OK (last 2026-12-02T04:08:47.666638+00:00)
 - settlement: OK (last 2026-12-01T09:50:44.509772+00:00)
 - tennis_board: OK (last 2026-12-02T03:20:46.467158+00:00)
-- ci_tests: OK (last 2026-12-02T03:20:47.288759+00:00)
+- ci_tests: OK (last 2026-12-02T04:08:48.416249+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
