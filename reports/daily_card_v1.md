@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-02T04:08Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-02T05:00Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 117 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 36 · research predictions: 0
+Predictions in the next window: 116 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 36 · research predictions: 68
 
 ## 1. Best predictions today
 
@@ -104,10 +104,79 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 110 · NET_EV_NOT_POSITIVE 52 · NO_EXECUTABLE_PRICE 48 · P_BELOW_FLOOR 48 · PRICE_STALE 6 · COMMISSION_UNKNOWN 2
+ENGINE_STATUS_INELIGIBLE 110 · NET_EV_NOT_POSITIVE 51 · NO_EXECUTABLE_PRICE 48 · P_BELOW_FLOOR 48 · PRICE_STALE 5 · COMMISSION_UNKNOWN 2
 
 ## 4. Research predictions — not money eligible
 
 _Model probabilities from research engines. Shown for information and to build a prospective record; they are NOT betting recommendations._
 
-None in the window (corners collector lists no covered-league fixtures yet).
+| Event | Start | Market | Selection | P | Model fair odds | Model | Status |
+|---|---|---|---|---|---|---|---|
+| Rangers v Dundee United (SC0) | 2026-12-02 | total_corners | over 8.5 | 76.4% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Barcelona v Ath Madrid (SP1) | 2026-12-02 | total_corners | under 11.5 | 74.3% | 1.35 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Kilmarnock v Hibernian (SC0) | 2026-12-02 | total_corners | over 8.5 | 72.1% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Arsenal (E0) | 2026-12-02 | total_corners | under 11.5 | 72.1% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Brighton (E0) | 2026-12-02 | total_corners | under 11.5 | 71.8% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hull v Nott'm Forest (E0) | 2026-12-02 | total_corners | under 11.5 | 71.7% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aston Villa v Everton (E0) | 2026-12-02 | total_corners | under 11.5 | 71.7% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Celtic (SC0) | 2026-12-02 | total_corners | over 8.5 | 71.3% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Newcastle v Man United (E0) | 2026-12-02 | total_corners | under 11.5 | 71.0% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Falkirk v Motherwell (SC0) | 2026-12-02 | total_corners | over 8.5 | 70.9% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man City v Leeds (E0) | 2026-12-02 | total_corners | over 8.5 | 70.7% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hearts v Aberdeen (SC0) | 2026-12-02 | total_corners | over 8.5 | 70.5% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sociedad v Real Madrid (SP1) | 2026-12-02 | total_corners | under 11.5 | 70.4% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Johnstone v St Mirren (SC0) | 2026-12-02 | total_corners | over 8.5 | 69.7% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Tottenham v Fulham (E0) | 2026-12-03 | total_corners | over 8.5 | 69.1% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Crystal Palace (E0) | 2026-12-02 | total_corners | over 8.5 | 68.7% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Liverpool v Sunderland (E0) | 2026-12-02 | total_corners | over 8.5 | 67.1% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Liverpool v Sunderland (E0) | 2026-12-02 | total_corners | under 11.5 | 66.5% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rangers v Dundee United (SC0) | 2026-12-02 | total_corners | over 9.5 | 66.5% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Crystal Palace (E0) | 2026-12-02 | total_corners | under 11.5 | 64.8% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Tottenham v Fulham (E0) | 2026-12-03 | total_corners | under 11.5 | 64.5% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Johnstone v St Mirren (SC0) | 2026-12-02 | total_corners | under 11.5 | 64.3% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Barcelona v Ath Madrid (SP1) | 2026-12-02 | total_corners | under 10.5 | 64.1% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sociedad v Real Madrid (SP1) | 2026-12-02 | total_corners | over 8.5 | 63.8% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Newcastle v Man United (E0) | 2026-12-02 | total_corners | over 8.5 | 63.3% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Falkirk v Motherwell (SC0) | 2026-12-02 | total_corners | under 11.5 | 63.1% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hearts v Aberdeen (SC0) | 2026-12-02 | total_corners | under 11.5 | 62.8% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hull v Nott'm Forest (E0) | 2026-12-02 | total_corners | over 8.5 | 62.6% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aston Villa v Everton (E0) | 2026-12-02 | total_corners | over 8.5 | 62.5% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Brighton (E0) | 2026-12-02 | total_corners | over 8.5 | 62.4% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Celtic (SC0) | 2026-12-02 | total_corners | under 11.5 | 62.4% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man City v Leeds (E0) | 2026-12-02 | total_corners | under 11.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Arsenal (E0) | 2026-12-02 | total_corners | over 8.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Arsenal (E0) | 2026-12-02 | total_corners | under 10.5 | 61.9% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hull v Nott'm Forest (E0) | 2026-12-02 | total_corners | under 10.5 | 61.5% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Brighton (E0) | 2026-12-02 | total_corners | under 10.5 | 61.4% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Kilmarnock v Hibernian (SC0) | 2026-12-02 | total_corners | under 11.5 | 61.4% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aston Villa v Everton (E0) | 2026-12-02 | total_corners | under 10.5 | 61.2% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Kilmarnock v Hibernian (SC0) | 2026-12-02 | total_corners | over 9.5 | 61.2% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Newcastle v Man United (E0) | 2026-12-02 | total_corners | under 10.5 | 60.8% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sociedad v Real Madrid (SP1) | 2026-12-02 | total_corners | under 10.5 | 60.1% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Celtic (SC0) | 2026-12-02 | total_corners | over 9.5 | 60.1% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man City v Leeds (E0) | 2026-12-02 | total_corners | over 9.5 | 59.9% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Barcelona v Ath Madrid (SP1) | 2026-12-02 | total_corners | over 8.5 | 59.9% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Falkirk v Motherwell (SC0) | 2026-12-02 | total_corners | over 9.5 | 59.6% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hearts v Aberdeen (SC0) | 2026-12-02 | total_corners | over 9.5 | 59.5% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Johnstone v St Mirren (SC0) | 2026-12-02 | total_corners | over 9.5 | 58.3% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Tottenham v Fulham (E0) | 2026-12-03 | total_corners | over 9.5 | 57.9% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Crystal Palace (E0) | 2026-12-02 | total_corners | over 9.5 | 57.5% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rangers v Dundee United (SC0) | 2026-12-02 | total_corners | over 10.5 | 55.9% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Liverpool v Sunderland (E0) | 2026-12-02 | total_corners | under 10.5 | 55.8% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Liverpool v Sunderland (E0) | 2026-12-02 | total_corners | over 9.5 | 55.7% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rangers v Dundee United (SC0) | 2026-12-02 | total_corners | under 11.5 | 55.0% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Crystal Palace (E0) | 2026-12-02 | total_corners | under 10.5 | 53.8% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Tottenham v Fulham (E0) | 2026-12-03 | total_corners | under 10.5 | 53.6% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Johnstone v St Mirren (SC0) | 2026-12-02 | total_corners | under 10.5 | 53.2% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Barcelona v Ath Madrid (SP1) | 2026-12-02 | total_corners | under 9.5 | 52.6% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Falkirk v Motherwell (SC0) | 2026-12-02 | total_corners | under 10.5 | 52.2% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hearts v Aberdeen (SC0) | 2026-12-02 | total_corners | under 10.5 | 52.0% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sociedad v Real Madrid (SP1) | 2026-12-02 | total_corners | over 9.5 | 51.7% | 1.93 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Celtic (SC0) | 2026-12-02 | total_corners | under 10.5 | 51.6% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man City v Leeds (E0) | 2026-12-02 | total_corners | under 10.5 | 51.3% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Newcastle v Man United (E0) | 2026-12-02 | total_corners | over 9.5 | 51.2% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aston Villa v Everton (E0) | 2026-12-02 | total_corners | over 9.5 | 50.5% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hull v Nott'm Forest (E0) | 2026-12-02 | total_corners | over 9.5 | 50.4% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Brighton (E0) | 2026-12-02 | total_corners | over 9.5 | 50.4% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Kilmarnock v Hibernian (SC0) | 2026-12-02 | total_corners | under 10.5 | 50.4% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Arsenal (E0) | 2026-12-02 | total_corners | under 9.5 | 50.2% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
