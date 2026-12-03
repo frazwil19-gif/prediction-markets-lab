@@ -4,9 +4,9 @@ _Paper research board: what is most likely to happen. Not a betting card (see th
 
 > **SYSTEM DEGRADED: settlement: STALE (last 2026-12-01T09:50:44.509772+00:00).** Predictions below may be incomplete or stale.
 
-Upcoming events: 9 · Valid predictions: 51 · Sports: americanfootball, football
-Counts: >=70: 16 · >=75: 12 · >=80: 8 · >=85: 4 · >=90: 2 · >=95: 0
-Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 468
+Upcoming events: 24 · Valid predictions: 66 · Sports: americanfootball, basketball, football, icehockey
+Counts: >=70: 19 · >=75: 14 · >=80: 8 · >=85: 4 · >=90: 2 · >=95: 0
+Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 454
 
 ## Top predictions (P ≥ 80%)
 
@@ -30,8 +30,8 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 468
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 247 | 219 | EARLY | 31 | 84.2% → 93.5% |
-| nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 171 | 122 | EARLY | 0 | — → — |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 250 | 219 | EARLY | 31 | 84.2% → 93.5% |
+| nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 183 | 122 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 57 | 41 | COLLECTING | 3 | 82.3% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 1815 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
@@ -39,8 +39,8 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 468
 
 - daily_scan: OK (last 2026-12-03T07:16:39.460300+00:00)
 - settlement: STALE (last 2026-12-01T09:50:44.509772+00:00)
-- tennis_board: OK (last 2026-12-02T16:16:31.948754+00:00)
-- ci_tests: OK (last 2026-12-03T07:16:39.878563+00:00)
+- tennis_board: OK (last 2026-12-03T08:03:19.099318+00:00)
+- ci_tests: OK (last 2026-12-03T08:03:19.957412+00:00)
 - Warnings: settlement: STALE (last 2026-12-01T09:50:44.509772+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).

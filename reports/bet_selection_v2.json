@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-03T07:16:40.679668+00:00",
+ "generated_at": "2026-12-03T08:03:25.484555+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 197,
+  "runs": 198,
   "totals_over_runs": {
-   "events_scanned": 6164,
-   "valid_predictions": 23744,
-   "high_p_candidates": 6741,
-   "priced_candidates": 12201,
+   "events_scanned": 6188,
+   "valid_predictions": 23810,
+   "high_p_candidates": 6760,
+   "priced_candidates": 12222,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 246,
    "WATCH": 80,
-   "REJECT": 23799,
+   "REJECT": 23865,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
@@ -92,40 +92,46 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-03T07:16:40.679668+00:00",
-  "trigger": "workflow_dispatch",
+  "run_at": "2026-12-03T08:03:25.484555+00:00",
+  "trigger": "schedule",
   "rule_version": "bsv2-4",
-  "events_scanned": "9",
-  "valid_predictions": "51",
-  "high_p_candidates": "16",
-  "priced_candidates": "19",
+  "events_scanned": "24",
+  "valid_predictions": "66",
+  "high_p_candidates": "19",
+  "priced_candidates": "21",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
   "WATCH": "0",
-  "REJECT": "51",
+  "REJECT": "66",
   "paper_bets_added": "0",
-  "snapshots_added": "26",
+  "snapshots_added": "15",
   "money_card_qualified": "0",
   "football_fixtures_on_card": "142"
  },
  "latest_decisions": {
   "decisions": {
-   "REJECT": 51
+   "REJECT": 66
   },
   "reason_counts": {
    "ENGINE_STATUS_INELIGIBLE": 50,
    "P_BELOW_FLOOR": 24,
    "NO_EXECUTABLE_PRICE": 24,
-   "NET_EV_NOT_POSITIVE": 13,
-   "COMMISSION_UNKNOWN": 8,
+   "COMMISSION_UNKNOWN": 21,
+   "NET_EV_NOT_POSITIVE": 15,
    "PRICE_STALE": 1
   },
   "by_sport": {
    "americanfootball": {
     "REJECT": 1
    },
+   "basketball": {
+    "REJECT": 3
+   },
    "football": {
     "REJECT": 50
+   },
+   "icehockey": {
+    "REJECT": 12
    }
   },
   "by_engine": {
@@ -138,8 +144,14 @@
    "football_ou25.market": {
     "REJECT": 2
    },
+   "nba_moneyline.market": {
+    "REJECT": 3
+   },
    "nfl_moneyline.market": {
     "REJECT": 1
+   },
+   "nhl_moneyline.market": {
+    "REJECT": 12
    }
   }
  },

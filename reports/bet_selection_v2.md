@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-03T07:16Z · events scanned 9 · valid predictions 51 · high-P (≥70%) 16 · priced 19 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 51 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-03T08:03Z · events scanned 24 · valid predictions 66 · high-P (≥70%) 19 · priced 21 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 66 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 50 · P_BELOW_FLOOR 24 · NO_EXECUTABLE_PRICE 24 · NET_EV_NOT_POSITIVE 13 · COMMISSION_UNKNOWN 8 · PRICE_STALE 1
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 50 · P_BELOW_FLOOR 24 · NO_EXECUTABLE_PRICE 24 · COMMISSION_UNKNOWN 21 · NET_EV_NOT_POSITIVE 15 · PRICE_STALE 1
 
 ## Candidates (latest run, best price per prediction)
 
@@ -22,36 +22,36 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 50 · P_BELOW_FLOOR 24 · NO
 | Toulouse v Paris Saint Germain | 2026-12-04T19:45 | 12 | 80.3% | 1.25 | — | — | — | REJECT |
 | Bologna v AS Roma | 2026-12-04T19:45 | X2 | 79.3% | 1.26 | — | — | — | REJECT |
 | Tottenham Hotspur v Fulham | 2026-12-03T20:00 | 1X | 79.3% | 1.26 | — | — | — | REJECT |
+| Washington Wizards @ Miami Heat | 2026-12-04T00:40 | Miami Heat | 78.4% | 1.28 | 1.24 (smarkets) | 81.0% | -3.2% | REJECT |
+| Utah Jazz @ Portland Trail Blazers | 2026-12-04T03:10 | Portland Trail Blazers | 76.6% | 1.30 | 1.27 (matchbook) | — | — | REJECT |
 | Bologna v AS Roma | 2026-12-04T19:45 | 12 | 76.3% | 1.31 | — | — | — | REJECT |
 | Alavés v Espanyol | 2026-12-04T20:00 | 1X | 76.0% | 1.32 | — | — | — | REJECT |
 | SC Telstar v Groningen | 2026-12-04T19:00 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
 | Tottenham Hotspur v Fulham | 2026-12-03T20:00 | 12 | 74.9% | 1.33 | — | — | — | REJECT |
+| Columbus Blue Jackets @ Carolina Hurricanes | 2026-12-04T00:10 | Carolina Hurricanes | 72.8% | 1.37 | 1.34 (matchbook) | — | — | REJECT |
 | Sheffield United v West Ham United | 2026-12-04T20:00 | 12 | 72.7% | 1.38 | — | — | — | REJECT |
 | Alavés v Espanyol | 2026-12-04T20:00 | 12 | 72.2% | 1.38 | — | — | — | REJECT |
 | Sheffield United v West Ham United | 2026-12-04T20:00 | X2 | 69.7% | 1.43 | — | — | — | REJECT |
 | SC Telstar v Groningen | 2026-12-04T19:00 | X2 | 67.6% | 1.48 | — | — | — | REJECT |
+| Chicago Blackhawks @ Nashville Predators | 2026-12-04T01:10 | Nashville Predators | 65.6% | 1.52 | 1.49 (matchbook) | — | — | REJECT |
 | Toulouse v Paris Saint Germain | 2026-12-04T19:45 | away | 63.4% | 1.58 | 1.50 (betfair) | 67.8% | -6.4% | REJECT |
+| Dallas Stars @ Seattle Kraken | 2026-12-04T03:10 | Dallas Stars | 62.7% | 1.60 | 1.55 (matchbook) | — | — | REJECT |
+| Utah Mammoth @ Vegas Golden Knights | 2026-12-04T03:10 | Vegas Golden Knights | 62.0% | 1.61 | 1.58 (matchbook) | — | — | REJECT |
+| San Jose Sharks @ New York Rangers | 2026-12-04T00:10 | New York Rangers | 60.8% | 1.64 | 1.60 (matchbook) | — | — | REJECT |
+| Cleveland Cavaliers @ Chicago Bulls | 2026-12-04T01:10 | Cleveland Cavaliers | 58.9% | 1.70 | 1.68 (matchbook) | — | — | REJECT |
+| Buffalo Sabres @ Calgary Flames | 2026-12-04T01:10 | Buffalo Sabres | 57.7% | 1.73 | 1.67 (williamhill) | 59.9% | -3.6% | REJECT |
+| Colorado Avalanche @ Detroit Red Wings | 2026-12-04T00:10 | Colorado Avalanche | 57.7% | 1.73 | 1.69 (matchbook) | — | — | REJECT |
+| Florida Panthers @ Toronto Maple Leafs | 2026-12-04T00:10 | Florida Panthers | 57.7% | 1.73 | 1.68 (matchbook) | — | — | REJECT |
 | Sheffield United v West Ham United | 2026-12-04T20:00 | 1X | 57.6% | 1.73 | — | — | — | REJECT |
 | SC Telstar v Groningen | 2026-12-04T19:00 | 1X | 57.4% | 1.74 | — | — | — | REJECT |
+| Minnesota Wild @ Los Angeles Kings | 2026-12-04T03:10 | Minnesota Wild | 55.6% | 1.80 | 1.75 (matchbook) | — | — | REJECT |
 | Bologna v AS Roma | 2026-12-04T19:45 | away | 55.6% | 1.80 | 1.71 (smarkets) | 59.0% | -5.8% | REJECT |
 | Kansas City Chiefs @ Los Angeles Rams | 2026-12-04T01:15 | Kansas City Chiefs | 55.0% | 1.82 | 1.83 (matchbook) | — | — | REJECT |
+| New Jersey Devils @ Ottawa Senators | 2026-12-04T00:10 | Ottawa Senators | 54.8% | 1.82 | 1.79 (matchbook) | — | — | REJECT |
 | Tottenham Hotspur v Fulham | 2026-12-03T20:00 | home | 53.9% | 1.86 | 1.83 (betfair) | 55.9% | -3.6% | REJECT |
+| Washington Capitals @ Edmonton Oilers | 2026-12-04T01:10 | Edmonton Oilers | 52.4% | 1.91 | 1.88 (matchbook) | — | — | REJECT |
 | Alavés v Espanyol | 2026-12-04T20:00 | X2 | 51.7% | 1.93 | — | — | — | REJECT |
 | Sheffield United v West Ham United | 2026-12-04T20:00 | over | 50.8% | 1.97 | 1.94 (matchbook) | — | — | REJECT |
-| Tottenham Hotspur v Fulham | 2026-12-03T20:00 | over | 50.4% | 1.98 | 1.98 (matchbook) | — | — | REJECT |
-| Alavés v Espanyol | 2026-12-04T20:00 | home | 48.3% | 2.07 | 2.02 (smarkets) | 50.0% | -3.4% | REJECT |
-| Tottenham Hotspur v Fulham | 2026-12-03T20:00 | X2 | 45.8% | 2.19 | — | — | — | REJECT |
-| Bologna v AS Roma | 2026-12-04T19:45 | 1X | 44.3% | 2.26 | — | — | — | REJECT |
-| SC Telstar v Groningen | 2026-12-04T19:00 | away | 42.7% | 2.34 | 2.25 (coral) | 44.4% | -4.0% | REJECT |
-| Sheffield United v West Ham United | 2026-12-04T20:00 | away | 42.4% | 2.36 | 2.34 (matchbook) | — | — | REJECT |
-| Toulouse v Paris Saint Germain | 2026-12-04T19:45 | 1X | 36.4% | 2.75 | — | — | — | REJECT |
-| SC Telstar v Groningen | 2026-12-04T19:00 | home | 32.5% | 3.08 | 3.05 (betfair) | 33.9% | -4.3% | REJECT |
-| Sheffield United v West Ham United | 2026-12-04T20:00 | home | 30.4% | 3.29 | 3.30 (matchbook) | — | — | REJECT |
-| Alavés v Espanyol | 2026-12-04T20:00 | draw | 27.8% | 3.59 | 3.55 (betfair) | 29.2% | -4.8% | REJECT |
-| Sheffield United v West Ham United | 2026-12-04T20:00 | draw | 27.4% | 3.65 | 3.60 (matchbook) | — | — | REJECT |
-| Tottenham Hotspur v Fulham | 2026-12-03T20:00 | draw | 25.5% | 3.92 | 3.90 (smarkets) | 26.0% | -2.1% | REJECT |
-| SC Telstar v Groningen | 2026-12-04T19:00 | draw | 25.1% | 3.98 | 4.10 (betfair) | 25.3% | -1.0% | REJECT |
-| Alavés v Espanyol | 2026-12-04T20:00 | away | 24.0% | 4.17 | 4.40 (betfair) | 23.6% | 1.5% | REJECT |
 
 ## Paper results (all time)
 
