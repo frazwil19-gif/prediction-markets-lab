@@ -1,7 +1,7 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-03T20:59:37.417480+00:00",
+ "generated_at": "2026-12-03T21:41:11.904293+00:00",
  "date": "2026-12-03",
  "summary": {
   "upcoming_events": 23,
@@ -31,50 +31,48 @@
    ">=95": 0
   },
   "settled_yesterday": 0,
-  "system": "DEGRADED",
-  "api_credits_last_observed": 452
+  "system": "HEALTHY",
+  "api_credits_last_observed": 446
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-03T20:59:37.417480+00:00",
-  "overall": "DEGRADED",
-  "outage_flag": true,
+  "generated_at": "2026-12-03T21:41:11.904293+00:00",
+  "overall": "HEALTHY",
+  "outage_flag": false,
   "components": {
    "daily_scan": {
     "last": "2026-12-03T07:16:39.460300+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 13.7
+    "age_hours": 14.4
    },
    "settlement": {
-    "last": "2026-12-01T09:50:44.509772+00:00",
+    "last": "2026-12-03T20:59:39.653085+00:00",
     "status": "success",
-    "flag": "OUTAGE",
-    "age_hours": 59.1
+    "flag": "OK",
+    "age_hours": 0.7
    },
    "tennis_board": {
     "last": "2026-12-03T16:16:32.900457+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 4.7
+    "age_hours": 5.4
    },
    "ci_tests": {
-    "last": "2026-12-03T20:59:21.454898+00:00",
+    "last": "2026-12-03T21:40:55.923201+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 452,
-   "observed_at": "2026-12-03T16:16:32.900373+00:00",
-   "source": "credit_log.csv",
+   "remaining": 446,
+   "observed_at": "2026-12-03T21:41:11.582990+00:00",
+   "source": "nba_credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
-  "warnings": [
-   "settlement: OUTAGE (last 2026-12-01T09:50:44.509772+00:00)"
-  ],
-  "stale_data_warning": true
+  "warnings": [],
+  "stale_data_warning": false
  },
  "prospective_evidence": {
   "football_1x2.market_consensus": {
@@ -142,11 +140,11 @@
    "prospective_status": "AWAITING_SEASON",
    "money_eligible": true,
    "predictions": 250,
-   "settled_rows": 219,
+   "settled_rows": 230,
    "maturity": "EARLY",
-   "ge80_settled": 31,
-   "ge80_mean_pred": 0.8418156603504793,
-   "ge80_actual": 0.9354838709677419,
+   "ge80_settled": 33,
+   "ge80_mean_pred": 0.8402317686264326,
+   "ge80_actual": 0.9090909090909091,
    "alarm_review_required": false
   },
   "nhl_moneyline.market": {
@@ -154,7 +152,7 @@
    "prospective_status": "COLLECTING",
    "money_eligible": false,
    "predictions": 183,
-   "settled_rows": 122,
+   "settled_rows": 134,
    "maturity": "EARLY",
    "ge80_settled": 0,
    "ge80_mean_pred": null,
