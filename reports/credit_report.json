@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-01T09:50:43.954616+00:00",
+ "generated_at": "2026-12-03T20:59:38.972394+00:00",
  "month": "2026-12",
- "account_used_month_to_date_latest_counter": 7,
- "projected_month_end_at_current_rate": 217,
+ "account_used_month_to_date_latest_counter": 48,
+ "projected_month_end_at_current_rate": 496,
  "by_consumer": {
   "football_daily_scan": {
-   "paid_calls": 2,
-   "credits_charged": 4,
-   "skipped_calls": 4,
-   "credits_saved_estimate": 5
+   "paid_calls": 11,
+   "credits_charged": 19,
+   "skipped_calls": 13,
+   "credits_saved_estimate": 17
   },
   "football_shadow_scan": {
-   "paid_calls": 1,
-   "credits_charged": 1,
-   "skipped_calls": 9,
-   "credits_saved_estimate": 9
+   "paid_calls": 6,
+   "credits_charged": 6,
+   "skipped_calls": 34,
+   "credits_saved_estimate": 34
   },
   "nba_prediction_board": {
    "paid_calls": 0,
-   "credits_charged": 1,
+   "credits_charged": 5,
    "skipped_calls": 0,
    "credits_saved_estimate": 0
   }
@@ -30,10 +30,10 @@
     100
    ],
    "plan_a_to_date_range": [
-    2.3,
-    3.3
+    7.0,
+    10.0
    ],
-   "actual_to_date": 4
+   "actual_to_date": 19
   },
   "football_settlement": {
    "plan_a_month_range": [
@@ -42,7 +42,7 @@
    ],
    "plan_a_to_date_range": [
     0.0,
-    0.7
+    2.0
    ],
    "actual_to_date": 0
   },
@@ -52,8 +52,8 @@
     150
    ],
    "plan_a_to_date_range": [
-    3.3,
-    5.0
+    10.0,
+    15.0
    ],
    "actual_to_date": 0
   },
@@ -63,33 +63,33 @@
     60
    ],
    "plan_a_to_date_range": [
-    0.7,
-    2.0
+    2.0,
+    6.0
    ],
-   "actual_to_date": 1
+   "actual_to_date": 5
   }
  },
  "football_counterfactual": {
-  "scan_days_logged": 1,
-  "baseline_credits_if_ungated": 6,
-  "actual": 4
+  "scan_days_logged": 3,
+  "baseline_credits_if_ungated": 18,
+  "actual": 19
  },
  "utilisation": {
   "month": "2026-12",
-  "day_of_month": 1,
+  "day_of_month": 3,
   "consumers": {
    "football_daily_scan": {
     "allocation": 160,
-    "consumed": 4,
-    "unused": 156,
-    "utilisation_pct": 2.5,
-    "projected_month_end": 124.0,
+    "consumed": 19,
+    "unused": 141,
+    "utilisation_pct": 11.9,
+    "projected_month_end": 196.3,
     "useful_outputs": {
-     "predictions": 40,
+     "predictions": 90,
      "qualifying_bets": 0,
-     "predictions_per_credit": 10.0
+     "predictions_per_credit": 4.74
     },
-    "recommendation": "on plan"
+    "recommendation": "on pace to exceed cap (196.3 > 160); budget guard will stop it \u2014 review"
    },
    "football_settlement": {
     "allocation": 20,
@@ -119,29 +119,29 @@
    },
    "nba_prediction_board": {
     "allocation": 55,
-    "consumed": 1,
-    "unused": 54,
-    "utilisation_pct": 1.8,
-    "projected_month_end": 31.0,
+    "consumed": 5,
+    "unused": 50,
+    "utilisation_pct": 9.1,
+    "projected_month_end": 51.7,
     "useful_outputs": {
-     "predictions": 8,
+     "predictions": 14,
      "qualifying_bets": 0,
-     "predictions_per_credit": 8.0
+     "predictions_per_credit": 2.8
     },
     "recommendation": "on plan"
    },
    "us_sports_board": {
     "allocation": 40,
-    "consumed": 1,
-    "unused": 39,
-    "utilisation_pct": 2.5,
-    "projected_month_end": 31.0,
+    "consumed": 9,
+    "unused": 31,
+    "utilisation_pct": 22.5,
+    "projected_month_end": 93.0,
     "useful_outputs": {
-     "predictions": 9,
+     "predictions": 25,
      "qualifying_bets": 0,
-     "predictions_per_credit": 9.0
+     "predictions_per_credit": 2.78
     },
-    "recommendation": "on plan"
+    "recommendation": "on pace to exceed cap (93.0 > 40); budget guard will stop it \u2014 review"
    },
    "pre_close_capture": {
     "allocation": 25,

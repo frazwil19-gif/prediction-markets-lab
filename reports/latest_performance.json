@@ -1,44 +1,44 @@
 {
   "starting_bankroll_gbp": 10.0,
   "current_paper_bankroll_gbp": 10.5,
-  "pending_bet_count": 34,
+  "pending_bet_count": 21,
   "paper_universe_note": "overall/by_grade/by_sport/by_competition/by_market/by_odds_band above cover the BROAD paper-research candidate universe -- every A+/A/B graded candidate recorded to the ledger, whether or not it passed real-money qualification. See money_strategy below for the narrower, selective real-money strategy's own forward performance; the two are never mixed together in any calculation here.",
   "overall": {
-    "bet_count": 279,
-    "decided_count": 279,
-    "win_rate": 0.2222222222222222,
-    "expected_win_rate": 0.25450181310160347,
-    "average_odds": 5.225842293906811,
+    "bet_count": 298,
+    "decided_count": 298,
+    "win_rate": 0.2181208053691275,
+    "expected_win_rate": 0.25335316033407007,
+    "average_odds": 5.216912751677854,
     "total_staked_gbp": 2.0,
     "total_pnl_gbp": 0.5,
     "roi_yield": 0.25,
-    "brier_score": 0.1626972370192968,
-    "log_loss": 0.5016626700312861,
+    "brier_score": 0.15845097470462596,
+    "log_loss": 0.4916058309521445,
     "calibration_bins": [
       {
-        "n": 55,
-        "mean_predicted_probability": 0.12544154803177338,
-        "observed_frequency": 0.12727272727272726
+        "n": 59,
+        "mean_predicted_probability": 0.12636858147859906,
+        "observed_frequency": 0.11864406779661017
       },
       {
-        "n": 56,
-        "mean_predicted_probability": 0.19302707034308217,
-        "observed_frequency": 0.19642857142857142
+        "n": 59,
+        "mean_predicted_probability": 0.19183282512646152,
+        "observed_frequency": 0.1864406779661017
       },
       {
-        "n": 56,
-        "mean_predicted_probability": 0.23793686312237933,
-        "observed_frequency": 0.17857142857142858
+        "n": 60,
+        "mean_predicted_probability": 0.23559771132152196,
+        "observed_frequency": 0.15
       },
       {
-        "n": 56,
-        "mean_predicted_probability": 0.28344699861775535,
-        "observed_frequency": 0.26785714285714285
+        "n": 60,
+        "mean_predicted_probability": 0.2820033360250376,
+        "observed_frequency": 0.2833333333333333
       },
       {
-        "n": 56,
-        "mean_predicted_probability": 0.43035193780249464,
-        "observed_frequency": 0.3392857142857143
+        "n": 60,
+        "mean_predicted_probability": 0.42782159915101253,
+        "observed_frequency": 0.35
       }
     ],
     "max_drawdown_gbp": 0.5,
@@ -79,41 +79,41 @@
       "clv_note": "not yet populated -- closing_odds_if_available is currently blank on live rows; see docs/HISTORICAL_PRICE_AND_CLV_LIMITATIONS.md"
     },
     "B": {
-      "bet_count": 274,
-      "decided_count": 274,
-      "win_rate": 0.21532846715328466,
-      "expected_win_rate": 0.2498639221313391,
-      "average_odds": 5.276386861313869,
+      "bet_count": 293,
+      "decided_count": 293,
+      "win_rate": 0.21160409556313994,
+      "expected_win_rate": 0.24899641838973527,
+      "average_odds": 5.2640273037542675,
       "total_staked_gbp": 0.0,
       "total_pnl_gbp": 0.0,
       "roi_yield": null,
-      "brier_score": 0.1624121878531185,
-      "log_loss": 0.5009080440578031,
+      "brier_score": 0.15811194814112353,
+      "log_loss": 0.49072852135443096,
       "calibration_bins": [
         {
-          "n": 54,
-          "mean_predicted_probability": 0.12453787173858943,
-          "observed_frequency": 0.12962962962962962
+          "n": 58,
+          "mean_predicted_probability": 0.1255432110236834,
+          "observed_frequency": 0.1206896551724138
         },
         {
-          "n": 55,
-          "mean_predicted_probability": 0.19195194587701706,
-          "observed_frequency": 0.2
+          "n": 58,
+          "mean_predicted_probability": 0.19089305938836992,
+          "observed_frequency": 0.1724137931034483
         },
         {
-          "n": 55,
-          "mean_predicted_probability": 0.2358385906159383,
-          "observed_frequency": 0.16363636363636364
+          "n": 59,
+          "mean_predicted_probability": 0.23359675162176988,
+          "observed_frequency": 0.15254237288135594
         },
         {
-          "n": 55,
-          "mean_predicted_probability": 0.2797709985366316,
-          "observed_frequency": 0.2727272727272727
+          "n": 59,
+          "mean_predicted_probability": 0.27863510879061393,
+          "observed_frequency": 0.288135593220339
         },
         {
-          "n": 55,
-          "mean_predicted_probability": 0.4149415484268333,
-          "observed_frequency": 0.3090909090909091
+          "n": 59,
+          "mean_predicted_probability": 0.413236731185809,
+          "observed_frequency": 0.3220338983050847
         }
       ],
       "max_drawdown_gbp": 0.0,
@@ -123,41 +123,41 @@
   },
   "by_sport": {
     "football": {
-      "bet_count": 279,
-      "decided_count": 279,
-      "win_rate": 0.2222222222222222,
-      "expected_win_rate": 0.25450181310160347,
-      "average_odds": 5.225842293906811,
+      "bet_count": 298,
+      "decided_count": 298,
+      "win_rate": 0.2181208053691275,
+      "expected_win_rate": 0.25335316033407007,
+      "average_odds": 5.216912751677854,
       "total_staked_gbp": 2.0,
       "total_pnl_gbp": 0.5,
       "roi_yield": 0.25,
-      "brier_score": 0.1626972370192968,
-      "log_loss": 0.5016626700312861,
+      "brier_score": 0.15845097470462596,
+      "log_loss": 0.4916058309521445,
       "calibration_bins": [
         {
-          "n": 55,
-          "mean_predicted_probability": 0.12544154803177338,
-          "observed_frequency": 0.12727272727272726
+          "n": 59,
+          "mean_predicted_probability": 0.12636858147859906,
+          "observed_frequency": 0.11864406779661017
         },
         {
-          "n": 56,
-          "mean_predicted_probability": 0.19302707034308217,
-          "observed_frequency": 0.19642857142857142
+          "n": 59,
+          "mean_predicted_probability": 0.19183282512646152,
+          "observed_frequency": 0.1864406779661017
         },
         {
-          "n": 56,
-          "mean_predicted_probability": 0.23793686312237933,
-          "observed_frequency": 0.17857142857142858
+          "n": 60,
+          "mean_predicted_probability": 0.23559771132152196,
+          "observed_frequency": 0.15
         },
         {
-          "n": 56,
-          "mean_predicted_probability": 0.28344699861775535,
-          "observed_frequency": 0.26785714285714285
+          "n": 60,
+          "mean_predicted_probability": 0.2820033360250376,
+          "observed_frequency": 0.2833333333333333
         },
         {
-          "n": 56,
-          "mean_predicted_probability": 0.43035193780249464,
-          "observed_frequency": 0.3392857142857143
+          "n": 60,
+          "mean_predicted_probability": 0.42782159915101253,
+          "observed_frequency": 0.35
         }
       ],
       "max_drawdown_gbp": 0.5,
@@ -209,41 +209,41 @@
       "clv_note": "not yet populated -- closing_odds_if_available is currently blank on live rows; see docs/HISTORICAL_PRICE_AND_CLV_LIMITATIONS.md"
     },
     "Premier League": {
-      "bet_count": 94,
-      "decided_count": 94,
-      "win_rate": 0.22340425531914893,
-      "expected_win_rate": 0.2684214707641245,
-      "average_odds": 4.9838297872340425,
+      "bet_count": 104,
+      "decided_count": 104,
+      "win_rate": 0.21153846153846154,
+      "expected_win_rate": 0.26593364512764484,
+      "average_odds": 4.947692307692307,
       "total_staked_gbp": 0.5,
       "total_pnl_gbp": 0.33,
       "roi_yield": 0.66,
-      "brier_score": 0.16015097407467327,
-      "log_loss": 0.4952857470716242,
+      "brier_score": 0.1528102820596397,
+      "log_loss": 0.47868804236402074,
       "calibration_bins": [
         {
-          "n": 18,
-          "mean_predicted_probability": 0.12738482701971912,
-          "observed_frequency": 0.05555555555555555
+          "n": 20,
+          "mean_predicted_probability": 0.13088630822759845,
+          "observed_frequency": 0.1
         },
         {
-          "n": 19,
-          "mean_predicted_probability": 0.19804562301895134,
-          "observed_frequency": 0.2631578947368421
+          "n": 21,
+          "mean_predicted_probability": 0.1982724712339208,
+          "observed_frequency": 0.19047619047619047
         },
         {
-          "n": 19,
-          "mean_predicted_probability": 0.24863725294902744,
-          "observed_frequency": 0.21052631578947367
+          "n": 21,
+          "mean_predicted_probability": 0.24499868588870574,
+          "observed_frequency": 0.19047619047619047
         },
         {
-          "n": 19,
-          "mean_predicted_probability": 0.30571597099192493,
-          "observed_frequency": 0.15789473684210525
+          "n": 21,
+          "mean_predicted_probability": 0.3012696244820634,
+          "observed_frequency": 0.14285714285714285
         },
         {
-          "n": 19,
-          "mean_predicted_probability": 0.4549006985912937,
-          "observed_frequency": 0.42105263157894735
+          "n": 21,
+          "mean_predicted_probability": 0.44781031023926654,
+          "observed_frequency": 0.42857142857142855
         }
       ],
       "max_drawdown_gbp": 0.0,
@@ -251,85 +251,85 @@
       "clv_note": "not yet populated -- closing_odds_if_available is currently blank on live rows; see docs/HISTORICAL_PRICE_AND_CLV_LIMITATIONS.md"
     },
     "Scottish Premiership": {
-      "bet_count": 58,
-      "decided_count": 58,
-      "win_rate": 0.22413793103448276,
-      "expected_win_rate": 0.22384155448435916,
-      "average_odds": 6.6736206896551735,
+      "bet_count": 67,
+      "decided_count": 67,
+      "win_rate": 0.22388059701492538,
+      "expected_win_rate": 0.2246353021321043,
+      "average_odds": 6.531641791044776,
       "total_staked_gbp": 0.0,
       "total_pnl_gbp": 0.0,
       "roi_yield": null,
-      "brier_score": 0.1608772434472741,
-      "log_loss": 0.4891406633567301,
+      "brier_score": 0.15400990570676676,
+      "log_loss": 0.47280768624738956,
       "calibration_bins": [
         {
-          "n": 11,
-          "mean_predicted_probability": 0.08878120483830437,
+          "n": 13,
+          "mean_predicted_probability": 0.09317350749633335,
           "observed_frequency": 0.0
         },
         {
-          "n": 11,
-          "mean_predicted_probability": 0.15919439455864637,
-          "observed_frequency": 0.18181818181818182
+          "n": 13,
+          "mean_predicted_probability": 0.16115663979996547,
+          "observed_frequency": 0.15384615384615385
         },
         {
-          "n": 12,
-          "mean_predicted_probability": 0.2085129913034909,
-          "observed_frequency": 0.25
+          "n": 13,
+          "mean_predicted_probability": 0.20496905682689356,
+          "observed_frequency": 0.23076923076923078
         },
         {
-          "n": 12,
-          "mean_predicted_probability": 0.25825617828308894,
-          "observed_frequency": 0.4166666666666667
+          "n": 14,
+          "mean_predicted_probability": 0.25854807205836355,
+          "observed_frequency": 0.35714285714285715
         },
         {
-          "n": 12,
-          "mean_predicted_probability": 0.38782071097395127,
-          "observed_frequency": 0.25
+          "n": 14,
+          "mean_predicted_probability": 0.39000018431659983,
+          "observed_frequency": 0.35714285714285715
         }
       ],
       "max_drawdown_gbp": 0.0,
-      "longest_losing_streak": 14,
+      "longest_losing_streak": 15,
       "clv_note": "not yet populated -- closing_odds_if_available is currently blank on live rows; see docs/HISTORICAL_PRICE_AND_CLV_LIMITATIONS.md"
     }
   },
   "by_market": {
     "1x2": {
-      "bet_count": 254,
-      "decided_count": 254,
-      "win_rate": 0.20078740157480315,
-      "expected_win_rate": 0.23273949355070658,
-      "average_odds": 5.525472440944884,
+      "bet_count": 272,
+      "decided_count": 272,
+      "win_rate": 0.1948529411764706,
+      "expected_win_rate": 0.23238054029450755,
+      "average_odds": 5.505588235294121,
       "total_staked_gbp": 2.0,
       "total_pnl_gbp": 0.5,
       "roi_yield": 0.25,
-      "brier_score": 0.1550239750765134,
-      "log_loss": 0.4846663281275435,
+      "brier_score": 0.15016110646906866,
+      "log_loss": 0.4732628769265754,
       "calibration_bins": [
         {
-          "n": 50,
-          "mean_predicted_probability": 0.12069806857771571,
-          "observed_frequency": 0.12
+          "n": 54,
+          "mean_predicted_probability": 0.12206230730325172,
+          "observed_frequency": 0.1111111111111111
         },
         {
-          "n": 51,
-          "mean_predicted_probability": 0.18778673651806976,
-          "observed_frequency": 0.21568627450980393
+          "n": 54,
+          "mean_predicted_probability": 0.1872675436962539,
+          "observed_frequency": 0.2037037037037037
         },
         {
-          "n": 51,
-          "mean_predicted_probability": 0.2270480586091709,
-          "observed_frequency": 0.17647058823529413
+          "n": 54,
+          "mean_predicted_probability": 0.22494982849047568,
+          "observed_frequency": 0.14814814814814814
         },
         {
-          "n": 51,
-          "mean_predicted_probability": 0.2675221958316763,
-          "observed_frequency": 0.23529411764705882
+          "n": 55,
+          "mean_predicted_probability": 0.26618597024227403,
+          "observed_frequency": 0.23636363636363636
         },
         {
-          "n": 51,
-          "mean_predicted_probability": 0.35844551753115533,
-          "observed_frequency": 0.2549019607843137
+          "n": 55,
+          "mean_predicted_probability": 0.35847592553312724,
+          "observed_frequency": 0.2727272727272727
         }
       ],
       "max_drawdown_gbp": 0.5,
@@ -337,41 +337,41 @@
       "clv_note": "not yet populated -- closing_odds_if_available is currently blank on live rows; see docs/HISTORICAL_PRICE_AND_CLV_LIMITATIONS.md"
     },
     "over_under_2_5": {
-      "bet_count": 25,
-      "decided_count": 25,
-      "win_rate": 0.44,
-      "expected_win_rate": 0.4756069797387162,
-      "average_odds": 2.1815999999999995,
+      "bet_count": 26,
+      "decided_count": 26,
+      "win_rate": 0.46153846153846156,
+      "expected_win_rate": 0.472759031517186,
+      "average_odds": 2.1969230769230768,
       "total_staked_gbp": 0.0,
       "total_pnl_gbp": 0.0,
       "roi_yield": null,
-      "brier_score": 0.2406575783579779,
-      "log_loss": 0.6743455037733088,
+      "brier_score": 0.2451757500919958,
+      "log_loss": 0.6835013499888647,
       "calibration_bins": [
         {
           "n": 5,
-          "mean_predicted_probability": 0.41235938181071574,
+          "mean_predicted_probability": 0.40621311367316865,
           "observed_frequency": 0.4
         },
         {
           "n": 5,
-          "mean_predicted_probability": 0.4421961356436551,
-          "observed_frequency": 0.4
+          "mean_predicted_probability": 0.4372872732097927,
+          "observed_frequency": 0.6
         },
         {
           "n": 5,
-          "mean_predicted_probability": 0.4849957297292935,
+          "mean_predicted_probability": 0.47773278851018797,
           "observed_frequency": 0.2
         },
         {
           "n": 5,
-          "mean_predicted_probability": 0.5045605187410186,
+          "mean_predicted_probability": 0.5002256961585869,
           "observed_frequency": 0.6
         },
         {
-          "n": 5,
-          "mean_predicted_probability": 0.533923132768898,
-          "observed_frequency": 0.6
+          "n": 6,
+          "mean_predicted_probability": 0.5307400769480259,
+          "observed_frequency": 0.5
         }
       ],
       "max_drawdown_gbp": 0.0,
@@ -413,16 +413,16 @@
       "clv_note": "not yet populated -- closing_odds_if_available is currently blank on live rows; see docs/HISTORICAL_PRICE_AND_CLV_LIMITATIONS.md"
     },
     "2.00-2.49": {
-      "bet_count": 20,
-      "decided_count": 20,
-      "win_rate": 0.4,
-      "expected_win_rate": 0.47382249653330843,
-      "average_odds": 2.178,
+      "bet_count": 21,
+      "decided_count": 21,
+      "win_rate": 0.42857142857142855,
+      "expected_win_rate": 0.4752613353569289,
+      "average_odds": 2.171904761904762,
       "total_staked_gbp": 0.0,
       "total_pnl_gbp": 0.0,
       "roi_yield": null,
-      "brier_score": 0.24408597841210972,
-      "log_loss": 0.6812781935635567,
+      "brier_score": 0.24417608394095253,
+      "log_loss": 0.6814603460158024,
       "calibration_bins": [
         {
           "n": 5,
@@ -440,51 +440,51 @@
           "observed_frequency": 0.4
         },
         {
-          "n": 5,
-          "mean_predicted_probability": 0.5097995852862953,
-          "observed_frequency": 0.6
+          "n": 6,
+          "mean_predicted_probability": 0.5088393397101356,
+          "observed_frequency": 0.6666666666666666
         }
       ],
       "max_drawdown_gbp": 0.0,
-      "longest_losing_streak": 6,
+      "longest_losing_streak": 5,
       "clv_note": "not yet populated -- closing_odds_if_available is currently blank on live rows; see docs/HISTORICAL_PRICE_AND_CLV_LIMITATIONS.md"
     },
     "2.50+": {
-      "bet_count": 252,
-      "decided_count": 252,
-      "win_rate": 0.19047619047619047,
-      "expected_win_rate": 0.22800875944158897,
-      "average_odds": 5.56059523809524,
+      "bet_count": 270,
+      "decided_count": 270,
+      "win_rate": 0.18518518518518517,
+      "expected_win_rate": 0.2275829821913207,
+      "average_odds": 5.540185185185188,
       "total_staked_gbp": 1.0,
       "total_pnl_gbp": -0.28,
       "roi_yield": -0.28,
-      "brier_score": 0.15557157443957748,
-      "log_loss": 0.48573670200802593,
+      "brier_score": 0.15105155517722385,
+      "log_loss": 0.47501925257767424,
       "calibration_bins": [
         {
-          "n": 50,
-          "mean_predicted_probability": 0.12069806857771571,
-          "observed_frequency": 0.12
+          "n": 54,
+          "mean_predicted_probability": 0.12206230730325172,
+          "observed_frequency": 0.1111111111111111
         },
         {
-          "n": 50,
-          "mean_predicted_probability": 0.18751840438224107,
-          "observed_frequency": 0.22
+          "n": 54,
+          "mean_predicted_probability": 0.1872675436962539,
+          "observed_frequency": 0.2037037037037037
         },
         {
-          "n": 50,
-          "mean_predicted_probability": 0.22574431880216772,
-          "observed_frequency": 0.16
+          "n": 54,
+          "mean_predicted_probability": 0.22494982849047568,
+          "observed_frequency": 0.14814814814814814
         },
         {
-          "n": 51,
-          "mean_predicted_probability": 0.2659310488299913,
-          "observed_frequency": 0.23529411764705882
+          "n": 54,
+          "mean_predicted_probability": 0.2657819641038588,
+          "observed_frequency": 0.24074074074074073
         },
         {
-          "n": 51,
-          "mean_predicted_probability": 0.3372094960949933,
-          "observed_frequency": 0.21568627450980393
+          "n": 54,
+          "mean_predicted_probability": 0.3378532673627638,
+          "observed_frequency": 0.2222222222222222
         }
       ],
       "max_drawdown_gbp": 0.75,

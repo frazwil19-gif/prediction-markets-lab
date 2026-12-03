@@ -1,13 +1,13 @@
 {
  "report_version": "qtc-2",
- "generated_at": "2026-12-01T09:50:44.091961+00:00",
+ "generated_at": "2026-12-03T20:59:39.145058+00:00",
  "capacity_rule_version": "bsv2-4",
  "paper_bets_by_rule_version": {
   "bsv2-1": 9,
   "bsv2-3": 1,
   "bsv2-4": 3
  },
- "runs_under_current_rule": 182,
+ "runs_under_current_rule": 191,
  "expected_vs_realised": {
   "settled_bets": 12,
   "stake_per_bet_gbp": 1.0,
@@ -21,14 +21,14 @@
  },
  "capacity": {
   "qualifying_bets": 3,
-  "days_observed": 62,
+  "days_observed": 64,
   "observed_window": [
    "2026-10-01",
-   "2026-12-01"
+   "2026-12-03"
   ],
   "days_with_a_qualifying_bet": 3,
   "qualifying_per_day": 0.05,
-  "qualifying_per_month": 1.5,
+  "qualifying_per_month": 1.4,
   "sample_flag": "LOW_SAMPLE",
   "odds": {
    "n": 3,
@@ -57,7 +57,7 @@
    },
    "engine=wta_match_winner.betfair_market": {
     "bets": 2,
-    "per_month": 1.0,
+    "per_month": 0.9,
     "odds": {
      "n": 2,
      "mean": 1.575,
@@ -71,7 +71,7 @@
    },
    "market=tennis:match_winner": {
     "bets": 3,
-    "per_month": 1.5,
+    "per_month": 1.4,
     "odds": {
      "n": 3,
      "mean": 1.56,
@@ -85,7 +85,7 @@
    },
    "sport=tennis": {
     "bets": 3,
-    "per_month": 1.5,
+    "per_month": 1.4,
     "odds": {
      "n": 3,
      "mean": 1.56,
@@ -100,16 +100,16 @@
   },
   "flat_turnover": {
    "\u00a31": {
-    "monthly_turnover_gbp": 1.45,
+    "monthly_turnover_gbp": 1.41,
     "monthly_expected_profit_gbp": 0.04
    },
    "\u00a35": {
-    "monthly_turnover_gbp": 7.26,
-    "monthly_expected_profit_gbp": 0.19
+    "monthly_turnover_gbp": 7.03,
+    "monthly_expected_profit_gbp": 0.18
    },
    "\u00a310": {
-    "monthly_turnover_gbp": 14.52,
-    "monthly_expected_profit_gbp": 0.38
+    "monthly_turnover_gbp": 14.06,
+    "monthly_expected_profit_gbp": 0.36
    }
   },
   "bankroll_scenarios": {
@@ -119,44 +119,44 @@
     "max_bets_per_day": 5,
     "expected_profit_per_month_theoretical_gbp": 0.04,
     "expected_profit_per_month_after_daily_cap_gbp": 0.04,
-    "expected_turnover_per_month_gbp": 1.45
+    "expected_turnover_per_month_gbp": 1.41
    },
    "\u00a3100": {
     "stake_gbp": 2.0,
     "daily_cap_gbp": 10.0,
     "max_bets_per_day": 5,
-    "expected_profit_per_month_theoretical_gbp": 0.08,
-    "expected_profit_per_month_after_daily_cap_gbp": 0.08,
-    "expected_turnover_per_month_gbp": 2.9
+    "expected_profit_per_month_theoretical_gbp": 0.07,
+    "expected_profit_per_month_after_daily_cap_gbp": 0.07,
+    "expected_turnover_per_month_gbp": 2.81
    },
    "\u00a3250": {
     "stake_gbp": 5.0,
     "daily_cap_gbp": 25.0,
     "max_bets_per_day": 5,
-    "expected_profit_per_month_theoretical_gbp": 0.19,
-    "expected_profit_per_month_after_daily_cap_gbp": 0.19,
-    "expected_turnover_per_month_gbp": 7.26
+    "expected_profit_per_month_theoretical_gbp": 0.18,
+    "expected_profit_per_month_after_daily_cap_gbp": 0.18,
+    "expected_turnover_per_month_gbp": 7.03
    },
    "\u00a3500": {
     "stake_gbp": 10.0,
     "daily_cap_gbp": 50.0,
     "max_bets_per_day": 5,
-    "expected_profit_per_month_theoretical_gbp": 0.38,
-    "expected_profit_per_month_after_daily_cap_gbp": 0.38,
-    "expected_turnover_per_month_gbp": 14.52
+    "expected_profit_per_month_theoretical_gbp": 0.36,
+    "expected_profit_per_month_after_daily_cap_gbp": 0.36,
+    "expected_turnover_per_month_gbp": 14.06
    },
    "\u00a31000": {
     "stake_gbp": 20.0,
     "daily_cap_gbp": 100.0,
     "max_bets_per_day": 5,
-    "expected_profit_per_month_theoretical_gbp": 0.75,
-    "expected_profit_per_month_after_daily_cap_gbp": 0.75,
-    "expected_turnover_per_month_gbp": 29.03
+    "expected_profit_per_month_theoretical_gbp": 0.73,
+    "expected_profit_per_month_after_daily_cap_gbp": 0.73,
+    "expected_turnover_per_month_gbp": 28.12
    }
   },
   "limits": {
    "theoretical": "all qualifying bets staked (no caps) \u2014 bankroll_scenarios.*.theoretical",
-   "opportunity": "1.5 qualifying bets/month observed \u2014 the binding limit while this is small",
+   "opportunity": "1.4 qualifying bets/month observed \u2014 the binding limit while this is small",
    "daily_cap": "bets beyond the daily cap dropped (lowest EV first) \u2014 bankroll_scenarios.*.after_daily_cap",
    "bankroll": "stake = fraction of bankroll (illustrative 2%; live policy is \u00a31 flat)",
    "execution_price": "UNMEASURED \u2014 needs Bet Log fills (odds taken vs card price, min-odds misses)"
@@ -164,14 +164,14 @@
   "caveat": "Expected profit uses the model's own EV estimates; real edge is unproven until settled results and CLV accrue."
  },
  "rejections": {
-  "predictions_evaluated": 4726,
+  "predictions_evaluated": 4798,
   "rejections_by_reason": {
-   "ENGINE_STATUS_INELIGIBLE": 3843,
-   "NET_EV_NOT_POSITIVE": 2078,
-   "P_BELOW_FLOOR": 1803,
-   "NO_EXECUTABLE_PRICE": 1791,
-   "COMMISSION_UNKNOWN": 428,
-   "PRICE_STALE": 71,
+   "ENGINE_STATUS_INELIGIBLE": 3893,
+   "NET_EV_NOT_POSITIVE": 2099,
+   "P_BELOW_FLOOR": 1827,
+   "NO_EXECUTABLE_PRICE": 1815,
+   "COMMISSION_UNKNOWN": 448,
+   "PRICE_STALE": 73,
    "PREDICTION_NOT_VALID": 66,
    "EXCHANGE_SPREAD_TOO_WIDE": 34,
    "NET_EV_BELOW_PAPER_GATE": 13,

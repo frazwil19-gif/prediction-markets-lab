@@ -4,8 +4,8 @@ _Paper research board: what is most likely to happen. Not a betting card (see th
 
 > **SYSTEM DEGRADED: settlement: OUTAGE (last 2026-12-01T09:50:44.509772+00:00).** Predictions below may be incomplete or stale.
 
-Upcoming events: 24 · Valid predictions: 66 · Sports: americanfootball, basketball, football, icehockey
-Counts: >=70: 19 · >=75: 14 · >=80: 8 · >=85: 4 · >=90: 2 · >=95: 0
+Upcoming events: 23 · Valid predictions: 59 · Sports: americanfootball, basketball, football, icehockey
+Counts: >=70: 17 · >=75: 13 · >=80: 8 · >=85: 4 · >=90: 2 · >=95: 0
 Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 452
 
 ## Top predictions (P ≥ 80%)
@@ -25,8 +25,8 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 452
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 1815 | 735 | EARLY | 4 | 81.1% → 100.0% |
-| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 263 | 246 | EARLY | 0 | — → — |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 1815 | 780 | EARLY | 4 | 81.1% → 100.0% |
+| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 263 | 261 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
@@ -40,7 +40,7 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 452
 - daily_scan: OK (last 2026-12-03T07:16:39.460300+00:00)
 - settlement: OUTAGE (last 2026-12-01T09:50:44.509772+00:00)
 - tennis_board: OK (last 2026-12-03T16:16:32.900457+00:00)
-- ci_tests: OK (last 2026-12-03T16:16:33.485169+00:00)
+- ci_tests: OK (last 2026-12-03T20:59:21.454898+00:00)
 - Warnings: settlement: OUTAGE (last 2026-12-01T09:50:44.509772+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
