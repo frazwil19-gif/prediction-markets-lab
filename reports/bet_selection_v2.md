@@ -1,63 +1,63 @@
-# BET-SELECTION V2 — PAPER RESEARCH (2026-12-02)
+# BET-SELECTION V2 — PAPER RESEARCH (2026-12-03)
 
 _Paper only. Real money disabled. Not a betting card; the Money Card is separate and unchanged._
 
 ## Latest run funnel
 
-Run 2026-12-02T16:16Z · events scanned 24 · valid predictions 124 · high-P (≥70%) 38 · priced 70 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 124 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-03T07:16Z · events scanned 9 · valid predictions 51 · high-P (≥70%) 16 · priced 19 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 51 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · PRICE_STALE 72 · NET_EV_NOT_POSITIVE 58 · P_BELOW_FLOOR 51 · NO_EXECUTABLE_PRICE 51 · COMMISSION_UNKNOWN 3
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 50 · P_BELOW_FLOOR 24 · NO_EXECUTABLE_PRICE 24 · NET_EV_NOT_POSITIVE 13 · COMMISSION_UNKNOWN 8 · PRICE_STALE 1
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| Rangers v Dundee United | 2026-12-02T19:45 | 1X | 89.5% | 1.12 | — | — | — | REJECT |
-| Liverpool v Sunderland | 2026-12-02T19:30 | 1X | 89.1% | 1.12 | — | — | — | REJECT |
-| Dundee FC v Celtic | 2026-12-02T19:45 | X2 | 87.6% | 1.14 | — | — | — | REJECT |
-| Rangers v Dundee United | 2026-12-02T19:45 | 12 | 85.7% | 1.17 | — | — | — | REJECT |
-| Barcelona v Atlético Madrid | 2026-12-02T20:30 | 1X | 84.6% | 1.18 | — | — | — | REJECT |
-| Real Sociedad v Real Madrid | 2026-12-02T18:00 | X2 | 83.7% | 1.20 | — | — | — | REJECT |
-| Barcelona v Atlético Madrid | 2026-12-02T20:30 | 12 | 82.9% | 1.21 | — | — | — | REJECT |
-| Liverpool v Sunderland | 2026-12-02T19:30 | 12 | 82.8% | 1.21 | — | — | — | REJECT |
-| Dundee FC v Celtic | 2026-12-02T19:45 | 12 | 82.6% | 1.21 | — | — | — | REJECT |
-| Charlotte Hornets @ Boston Celtics | 2026-12-03T00:40 | Boston Celtics | 82.2% | 1.22 | 1.18 (smarkets) | 85.0% | -3.3% | REJECT |
-| Real Sociedad v Real Madrid | 2026-12-02T18:00 | 12 | 81.5% | 1.23 | — | — | — | REJECT |
-| Hearts v Aberdeen | 2026-12-02T19:45 | 1X | 81.2% | 1.23 | — | — | — | REJECT |
-| Brooklyn Nets @ Oklahoma City Thunder | 2026-12-03T01:10 | Oklahoma City Thunder | 80.9% | 1.24 | 1.19 (smarkets) | 84.3% | -4.0% | REJECT |
-| Chelsea v Crystal Palace | 2026-12-02T19:30 | 1X | 80.9% | 1.24 | — | — | — | REJECT |
-| Manchester City v Leeds United | 2026-12-02T19:30 | 1X | 80.6% | 1.24 | — | — | — | REJECT |
+| Sporting Lisbon v CS Maritimo | 2026-12-04T20:15 | 1X | 93.7% | 1.07 | — | — | — | REJECT |
+| Bayern Munich v SC Paderborn | 2026-12-04T19:30 | 1X | 91.9% | 1.09 | — | — | — | REJECT |
+| Bayern Munich v SC Paderborn | 2026-12-04T19:30 | 12 | 88.9% | 1.13 | — | — | — | REJECT |
+| Sporting Lisbon v CS Maritimo | 2026-12-04T20:15 | 12 | 87.7% | 1.14 | — | — | — | REJECT |
+| Toulouse v Paris Saint Germain | 2026-12-04T19:45 | X2 | 83.4% | 1.20 | — | — | — | REJECT |
+| Sporting Lisbon v CS Maritimo | 2026-12-04T20:15 | home | 80.4% | 1.24 | 1.20 (coral) | 83.3% | -3.5% | REJECT |
+| Bayern Munich v SC Paderborn | 2026-12-04T19:30 | home | 80.4% | 1.24 | 1.19 (smarkets) | 84.3% | -4.6% | REJECT |
+| Toulouse v Paris Saint Germain | 2026-12-04T19:45 | 12 | 80.3% | 1.25 | — | — | — | REJECT |
+| Bologna v AS Roma | 2026-12-04T19:45 | X2 | 79.3% | 1.26 | — | — | — | REJECT |
 | Tottenham Hotspur v Fulham | 2026-12-03T20:00 | 1X | 79.3% | 1.26 | — | — | — | REJECT |
-| Hearts v Aberdeen | 2026-12-02T19:45 | 12 | 78.6% | 1.27 | — | — | — | REJECT |
-| Chelsea v Crystal Palace | 2026-12-02T19:30 | 12 | 78.6% | 1.27 | — | — | — | REJECT |
-| Manchester City v Leeds United | 2026-12-02T19:30 | 12 | 77.3% | 1.29 | — | — | — | REJECT |
-| Rangers v Dundee United | 2026-12-02T19:45 | over | 76.6% | 1.30 | 1.22 (william hill) | 82.0% | -6.5% | REJECT |
-| Rangers v Dundee United | 2026-12-02T19:45 | home | 76.0% | 1.32 | 1.26 (smarkets) | 79.7% | -4.7% | REJECT |
-| Hull City v Nottingham Forest | 2026-12-02T19:30 | X2 | 75.7% | 1.32 | — | — | — | REJECT |
-| Brentford v Arsenal | 2026-12-02T20:15 | X2 | 75.3% | 1.33 | — | — | — | REJECT |
-| Newcastle United v Manchester United | 2026-12-02T20:15 | 12 | 75.2% | 1.33 | — | — | — | REJECT |
+| Bologna v AS Roma | 2026-12-04T19:45 | 12 | 76.3% | 1.31 | — | — | — | REJECT |
+| Alavés v Espanyol | 2026-12-04T20:00 | 1X | 76.0% | 1.32 | — | — | — | REJECT |
+| SC Telstar v Groningen | 2026-12-04T19:00 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
 | Tottenham Hotspur v Fulham | 2026-12-03T20:00 | 12 | 74.9% | 1.33 | — | — | — | REJECT |
-| St Johnstone v St Mirren | 2026-12-02T19:45 | 12 | 74.7% | 1.34 | — | — | — | REJECT |
-| Kilmarnock v Hibernian | 2026-12-02T19:45 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
-| Aston Villa v Everton | 2026-12-02T20:15 | 1X | 74.2% | 1.35 | — | — | — | REJECT |
-| Falkirk F.C. v Motherwell | 2026-12-02T19:45 | 12 | 74.0% | 1.35 | — | — | — | REJECT |
-| Brentford v Arsenal | 2026-12-02T20:15 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
-| Aston Villa v Everton | 2026-12-02T20:15 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
-| Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | 12 | 73.6% | 1.36 | — | — | — | REJECT |
-| Hull City v Nottingham Forest | 2026-12-02T19:30 | 12 | 73.4% | 1.36 | — | — | — | REJECT |
-| Liverpool v Sunderland | 2026-12-02T19:30 | home | 73.2% | 1.37 | 1.32 (smarkets) | 76.1% | -3.8% | REJECT |
-| St Johnstone v St Mirren | 2026-12-02T19:45 | 1X | 72.7% | 1.37 | — | — | — | REJECT |
-| Kilmarnock v Hibernian | 2026-12-02T19:45 | X2 | 70.9% | 1.41 | — | — | — | REJECT |
-| Dundee FC v Celtic | 2026-12-02T19:45 | away | 70.5% | 1.42 | 1.35 (ladbrokes) | 74.1% | -4.8% | REJECT |
-| Bournemouth v Brighton and Hove Albion | 2026-12-02T20:15 | 1X | 70.3% | 1.42 | — | — | — | REJECT |
-| Barcelona v Atlético Madrid | 2026-12-02T20:30 | home | 67.5% | 1.48 | 1.44 (betfair) | 70.5% | -4.3% | REJECT |
-| Real Sociedad v Real Madrid | 2026-12-02T18:00 | away | 67.4% | 1.48 | 1.44 (ladbrokes) | 69.4% | -3.0% | REJECT |
+| Sheffield United v West Ham United | 2026-12-04T20:00 | 12 | 72.7% | 1.38 | — | — | — | REJECT |
+| Alavés v Espanyol | 2026-12-04T20:00 | 12 | 72.2% | 1.38 | — | — | — | REJECT |
+| Sheffield United v West Ham United | 2026-12-04T20:00 | X2 | 69.7% | 1.43 | — | — | — | REJECT |
+| SC Telstar v Groningen | 2026-12-04T19:00 | X2 | 67.6% | 1.48 | — | — | — | REJECT |
+| Toulouse v Paris Saint Germain | 2026-12-04T19:45 | away | 63.4% | 1.58 | 1.50 (betfair) | 67.8% | -6.4% | REJECT |
+| Sheffield United v West Ham United | 2026-12-04T20:00 | 1X | 57.6% | 1.73 | — | — | — | REJECT |
+| SC Telstar v Groningen | 2026-12-04T19:00 | 1X | 57.4% | 1.74 | — | — | — | REJECT |
+| Bologna v AS Roma | 2026-12-04T19:45 | away | 55.6% | 1.80 | 1.71 (smarkets) | 59.0% | -5.8% | REJECT |
+| Kansas City Chiefs @ Los Angeles Rams | 2026-12-04T01:15 | Kansas City Chiefs | 55.0% | 1.82 | 1.83 (matchbook) | — | — | REJECT |
+| Tottenham Hotspur v Fulham | 2026-12-03T20:00 | home | 53.9% | 1.86 | 1.83 (betfair) | 55.9% | -3.6% | REJECT |
+| Alavés v Espanyol | 2026-12-04T20:00 | X2 | 51.7% | 1.93 | — | — | — | REJECT |
+| Sheffield United v West Ham United | 2026-12-04T20:00 | over | 50.8% | 1.97 | 1.94 (matchbook) | — | — | REJECT |
+| Tottenham Hotspur v Fulham | 2026-12-03T20:00 | over | 50.4% | 1.98 | 1.98 (matchbook) | — | — | REJECT |
+| Alavés v Espanyol | 2026-12-04T20:00 | home | 48.3% | 2.07 | 2.02 (smarkets) | 50.0% | -3.4% | REJECT |
+| Tottenham Hotspur v Fulham | 2026-12-03T20:00 | X2 | 45.8% | 2.19 | — | — | — | REJECT |
+| Bologna v AS Roma | 2026-12-04T19:45 | 1X | 44.3% | 2.26 | — | — | — | REJECT |
+| SC Telstar v Groningen | 2026-12-04T19:00 | away | 42.7% | 2.34 | 2.25 (coral) | 44.4% | -4.0% | REJECT |
+| Sheffield United v West Ham United | 2026-12-04T20:00 | away | 42.4% | 2.36 | 2.34 (matchbook) | — | — | REJECT |
+| Toulouse v Paris Saint Germain | 2026-12-04T19:45 | 1X | 36.4% | 2.75 | — | — | — | REJECT |
+| SC Telstar v Groningen | 2026-12-04T19:00 | home | 32.5% | 3.08 | 3.05 (betfair) | 33.9% | -4.3% | REJECT |
+| Sheffield United v West Ham United | 2026-12-04T20:00 | home | 30.4% | 3.29 | 3.30 (matchbook) | — | — | REJECT |
+| Alavés v Espanyol | 2026-12-04T20:00 | draw | 27.8% | 3.59 | 3.55 (betfair) | 29.2% | -4.8% | REJECT |
+| Sheffield United v West Ham United | 2026-12-04T20:00 | draw | 27.4% | 3.65 | 3.60 (matchbook) | — | — | REJECT |
+| Tottenham Hotspur v Fulham | 2026-12-03T20:00 | draw | 25.5% | 3.92 | 3.90 (smarkets) | 26.0% | -2.1% | REJECT |
+| SC Telstar v Groningen | 2026-12-04T19:00 | draw | 25.1% | 3.98 | 4.10 (betfair) | 25.3% | -1.0% | REJECT |
+| Alavés v Espanyol | 2026-12-04T20:00 | away | 24.0% | 4.17 | 4.40 (betfair) | 23.6% | 1.5% | REJECT |
 
 ## Paper results (all time)
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 65 · no-bet days 61 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02)
+Days evaluated 66 · no-bet days 62 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 
