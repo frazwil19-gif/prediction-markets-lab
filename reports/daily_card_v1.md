@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-04T16:16Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-04T16:25Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 348 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 107 · research predictions: 0
+Predictions in the next window: 348 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 107 · research predictions: 316
 
 ## 1. Best predictions today
 
@@ -181,4 +181,321 @@ ENGINE_STATUS_INELIGIBLE 340 · PRICE_STALE 178 · P_BELOW_FLOOR 163 · NO_EXECU
 
 _Model probabilities from research engines. Shown for information and to build a prospective record; they are NOT betting recommendations._
 
-None in the window (corners collector lists no covered-league fixtures yet).
+| Event | Start | Market | Selection | P | Model fair odds | Model | Status |
+|---|---|---|---|---|---|---|---|
+| Milan v Parma (I1) | 2026-12-06 | total_corners | under 11.5 | 81.1% | 1.23 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Paris FC v Le Mans (F1) | 2026-12-05 | total_corners | under 11.5 | 79.4% | 1.26 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Celtic v St Johnstone (SC0) | 2026-12-05 | total_corners | over 8.5 | 78.6% | 1.27 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Genoa v Torino (I1) | 2026-12-06 | total_corners | under 11.5 | 78.3% | 1.28 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monza v Como (I1) | 2026-12-05 | total_corners | under 11.5 | 78.2% | 1.28 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Estrela v Gil Vicente (P1) | 2026-12-06 | total_corners | under 11.5 | 78.0% | 1.28 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Lisbon v Maritimo (P1) | 2026-12-04 | total_corners | under 11.5 | 77.8% | 1.28 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Strasbourg v Lorient (F1) | 2026-12-05 | total_corners | under 11.5 | 77.4% | 1.29 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Osasuna v Elche (SP1) | 2026-12-06 | total_corners | under 11.5 | 77.4% | 1.29 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Cardiff v Lincoln (E1) | 2026-12-05 | total_corners | over 8.5 | 77.1% | 1.30 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Toulouse v Paris SG (F1) | 2026-12-04 | total_corners | under 11.5 | 76.4% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Freiburg v Hoffenheim (D1) | 2026-12-05 | total_corners | under 11.5 | 76.2% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Newcastle v Sunderland (E0) | 2026-12-06 | total_corners | under 11.5 | 76.0% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Getafe v Valencia (SP1) | 2026-12-06 | total_corners | under 11.5 | 76.0% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Braga v Arouca (P1) | 2026-12-05 | total_corners | under 11.5 | 76.0% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Estoril v Guimaraes (P1) | 2026-12-06 | total_corners | under 11.5 | 75.7% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bologna v Roma (I1) | 2026-12-04 | total_corners | under 11.5 | 75.4% | 1.33 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Schalke 04 v Dortmund (D1) | 2026-12-06 | total_corners | under 11.5 | 75.4% | 1.33 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lazio v Atalanta (I1) | 2026-12-06 | total_corners | under 11.5 | 74.9% | 1.33 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nott'm Forest v Brighton (E0) | 2026-12-05 | total_corners | under 11.5 | 74.8% | 1.34 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santa Clara v Porto (P1) | 2026-12-05 | total_corners | under 11.5 | 74.6% | 1.34 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lille v Auxerre (F1) | 2026-12-05 | total_corners | under 11.5 | 74.6% | 1.34 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Marseille v Nice (F1) | 2026-12-06 | total_corners | under 11.5 | 74.2% | 1.35 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aberdeen v Dundee United (SC0) | 2026-12-05 | total_corners | over 8.5 | 73.8% | 1.36 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Napoli v Lecce (I1) | 2026-12-05 | total_corners | under 11.5 | 73.6% | 1.36 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monaco v Angers (F1) | 2026-12-05 | total_corners | under 11.5 | 73.2% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leeds v Ipswich (E0) | 2026-12-05 | total_corners | under 11.5 | 73.0% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Middlesbrough v Derby (E1) | 2026-12-05 | total_corners | over 8.5 | 73.0% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Wolves v Southampton (E1) | 2026-12-05 | total_corners | over 8.5 | 72.9% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Den Haag v Excelsior (N1) | 2026-12-06 | total_corners | under 11.5 | 72.5% | 1.38 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man United v Coventry (E0) | 2026-12-05 | total_corners | under 11.5 | 72.4% | 1.38 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Milan v Parma (I1) | 2026-12-06 | total_corners | under 10.5 | 72.3% | 1.38 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Burnley v Preston (E1) | 2026-12-06 | total_corners | over 8.5 | 72.0% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bolton v Blackburn (E1) | 2026-12-05 | total_corners | over 8.5 | 71.5% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Alaves v Espanol (SP1) | 2026-12-04 | total_corners | under 11.5 | 71.0% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Norwich v Wrexham (E1) | 2026-12-05 | total_corners | under 11.5 | 71.0% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Famalicao v Academico Viseu (P1) | 2026-12-06 | total_corners | under 11.5 | 70.7% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leverkusen v M'gladbach (D1) | 2026-12-05 | total_corners | over 8.5 | 70.6% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Charlton v Birmingham (E1) | 2026-12-05 | total_corners | over 8.5 | 70.5% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rennes v Brest (F1) | 2026-12-06 | total_corners | over 8.5 | 70.5% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Go Ahead Eagles v Twente (N1) | 2026-12-06 | total_corners | over 8.5 | 70.5% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Motherwell v Kilmarnock (SC0) | 2026-12-05 | total_corners | over 8.5 | 70.4% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ath Bilbao v Real Madrid (SP1) | 2026-12-06 | total_corners | under 11.5 | 70.4% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Falkirk (SC0) | 2026-12-05 | total_corners | over 8.5 | 70.4% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Vallecano v Levante (SP1) | 2026-12-05 | total_corners | under 11.5 | 70.2% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Hull (E0) | 2026-12-05 | total_corners | under 11.5 | 70.2% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Tottenham v Arsenal (E0) | 2026-12-06 | total_corners | under 11.5 | 70.2% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sheffield United v West Ham (E1) | 2026-12-04 | total_corners | over 8.5 | 70.1% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Barcelona v Celta (SP1) | 2026-12-05 | total_corners | under 11.5 | 70.1% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Everton v Fulham (E0) | 2026-12-06 | total_corners | under 11.5 | 70.0% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Paris FC v Le Mans (F1) | 2026-12-05 | total_corners | under 10.5 | 70.0% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rio Ave v Casa Pia (P1) | 2026-12-06 | total_corners | under 11.5 | 69.9% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Union Berlin v Hamburg (D1) | 2026-12-05 | total_corners | under 11.5 | 69.9% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Telstar v Groningen (N1) | 2026-12-04 | total_corners | over 8.5 | 69.8% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| RB Leipzig v Mainz (D1) | 2026-12-05 | total_corners | under 11.5 | 69.7% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Elversberg v Stuttgart (D1) | 2026-12-06 | total_corners | over 8.5 | 69.6% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santander v La Coruna (SP1) | 2026-12-05 | total_corners | over 8.5 | 69.6% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Celtic v St Johnstone (SC0) | 2026-12-05 | total_corners | over 9.5 | 69.5% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Troyes v Lyon (F1) | 2026-12-06 | total_corners | under 11.5 | 69.4% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Watford v Millwall (E1) | 2026-12-05 | total_corners | over 8.5 | 69.4% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Frosinone v Inter (I1) | 2026-12-05 | total_corners | under 11.5 | 69.3% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ein Frankfurt v Werder Bremen (D1) | 2026-12-05 | total_corners | over 8.5 | 69.0% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monza v Como (I1) | 2026-12-05 | total_corners | under 10.5 | 69.0% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Genoa v Torino (I1) | 2026-12-06 | total_corners | under 10.5 | 69.0% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Liverpool (E0) | 2026-12-05 | total_corners | under 11.5 | 68.9% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bristol City v Swansea (E1) | 2026-12-05 | total_corners | over 8.5 | 68.8% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lens v Le Havre (F1) | 2026-12-05 | total_corners | under 11.5 | 68.8% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Villarreal v Sociedad (SP1) | 2026-12-05 | total_corners | over 8.5 | 68.8% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Portsmouth v West Brom (E1) | 2026-12-05 | total_corners | over 8.5 | 68.6% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| AZ Alkmaar v PSV Eindhoven (N1) | 2026-12-05 | total_corners | over 8.5 | 68.6% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sparta Rotterdam v Nijmegen (N1) | 2026-12-05 | total_corners | over 8.5 | 68.5% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Estrela v Gil Vicente (P1) | 2026-12-06 | total_corners | under 10.5 | 68.4% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Mirren v Hearts (SC0) | 2026-12-05 | total_corners | under 11.5 | 68.3% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bayern Munich v Paderborn (D1) | 2026-12-04 | total_corners | over 8.5 | 68.2% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Lisbon v Maritimo (P1) | 2026-12-04 | total_corners | under 10.5 | 68.2% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Man City (E0) | 2026-12-05 | total_corners | under 11.5 | 67.9% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Augsburg v FC Koln (D1) | 2026-12-05 | total_corners | under 11.5 | 67.8% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nacional v Benfica (P1) | 2026-12-05 | total_corners | over 8.5 | 67.8% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Osasuna v Elche (SP1) | 2026-12-06 | total_corners | under 10.5 | 67.8% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Heerenveen v Cambuur (N1) | 2026-12-06 | total_corners | under 11.5 | 67.8% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| For Sittard v Zwolle (N1) | 2026-12-05 | total_corners | over 8.5 | 67.7% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Strasbourg v Lorient (F1) | 2026-12-05 | total_corners | under 10.5 | 67.7% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Juventus v Udinese (I1) | 2026-12-06 | total_corners | under 11.5 | 67.5% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Stoke v QPR (E1) | 2026-12-05 | total_corners | under 11.5 | 67.4% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ajax v Utrecht (N1) | 2026-12-06 | total_corners | over 8.5 | 67.4% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Cardiff v Lincoln (E1) | 2026-12-05 | total_corners | over 9.5 | 67.4% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aston Villa v Crystal Palace (E0) | 2026-12-05 | total_corners | under 11.5 | 67.3% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Willem II v Feyenoord (N1) | 2026-12-05 | total_corners | over 8.5 | 67.1% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Stoke v QPR (E1) | 2026-12-05 | total_corners | over 8.5 | 66.9% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ath Madrid v Betis (SP1) | 2026-12-06 | total_corners | under 11.5 | 66.8% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Toulouse v Paris SG (F1) | 2026-12-04 | total_corners | under 10.5 | 66.8% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ath Madrid v Betis (SP1) | 2026-12-06 | total_corners | over 8.5 | 66.7% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Willem II v Feyenoord (N1) | 2026-12-05 | total_corners | under 11.5 | 66.7% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aston Villa v Crystal Palace (E0) | 2026-12-05 | total_corners | over 8.5 | 66.6% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| For Sittard v Zwolle (N1) | 2026-12-05 | total_corners | under 11.5 | 66.6% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Freiburg v Hoffenheim (D1) | 2026-12-05 | total_corners | under 10.5 | 66.4% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ajax v Utrecht (N1) | 2026-12-06 | total_corners | under 11.5 | 66.4% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Augsburg v FC Koln (D1) | 2026-12-05 | total_corners | over 8.5 | 66.4% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Getafe v Valencia (SP1) | 2026-12-06 | total_corners | under 10.5 | 66.2% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Heerenveen v Cambuur (N1) | 2026-12-06 | total_corners | over 8.5 | 66.2% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Newcastle v Sunderland (E0) | 2026-12-06 | total_corners | under 10.5 | 66.2% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Juventus v Udinese (I1) | 2026-12-06 | total_corners | over 8.5 | 66.1% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Braga v Arouca (P1) | 2026-12-05 | total_corners | under 10.5 | 66.1% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Man City (E0) | 2026-12-05 | total_corners | over 8.5 | 66.1% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Estoril v Guimaraes (P1) | 2026-12-06 | total_corners | under 10.5 | 65.9% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bologna v Roma (I1) | 2026-12-04 | total_corners | under 10.5 | 65.7% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nacional v Benfica (P1) | 2026-12-05 | total_corners | under 11.5 | 65.6% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Mirren v Hearts (SC0) | 2026-12-05 | total_corners | over 8.5 | 65.6% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Schalke 04 v Dortmund (D1) | 2026-12-06 | total_corners | under 10.5 | 65.6% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sparta Rotterdam v Nijmegen (N1) | 2026-12-05 | total_corners | under 11.5 | 65.4% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| AZ Alkmaar v PSV Eindhoven (N1) | 2026-12-05 | total_corners | under 11.5 | 65.4% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Liverpool (E0) | 2026-12-05 | total_corners | over 8.5 | 65.3% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Portsmouth v West Brom (E1) | 2026-12-05 | total_corners | under 11.5 | 65.2% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lens v Le Havre (F1) | 2026-12-05 | total_corners | over 8.5 | 65.2% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bristol City v Swansea (E1) | 2026-12-05 | total_corners | under 11.5 | 65.2% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Villarreal v Sociedad (SP1) | 2026-12-05 | total_corners | under 11.5 | 65.1% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lazio v Atalanta (I1) | 2026-12-06 | total_corners | under 10.5 | 65.0% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ein Frankfurt v Werder Bremen (D1) | 2026-12-05 | total_corners | under 11.5 | 65.0% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Frosinone v Inter (I1) | 2026-12-05 | total_corners | over 8.5 | 65.0% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nott'm Forest v Brighton (E0) | 2026-12-05 | total_corners | under 10.5 | 64.9% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bayern Munich v Paderborn (D1) | 2026-12-04 | total_corners | under 11.5 | 64.9% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santa Clara v Porto (P1) | 2026-12-05 | total_corners | under 10.5 | 64.8% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Watford v Millwall (E1) | 2026-12-05 | total_corners | under 11.5 | 64.8% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| RB Leipzig v Mainz (D1) | 2026-12-05 | total_corners | over 8.5 | 64.6% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rio Ave v Casa Pia (P1) | 2026-12-06 | total_corners | over 8.5 | 64.5% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Union Berlin v Hamburg (D1) | 2026-12-05 | total_corners | over 8.5 | 64.5% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santander v La Coruna (SP1) | 2026-12-05 | total_corners | under 11.5 | 64.5% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Elversberg v Stuttgart (D1) | 2026-12-06 | total_corners | under 11.5 | 64.5% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Troyes v Lyon (F1) | 2026-12-06 | total_corners | over 8.5 | 64.4% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Telstar v Groningen (N1) | 2026-12-04 | total_corners | under 11.5 | 64.3% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lille v Auxerre (F1) | 2026-12-05 | total_corners | under 10.5 | 64.3% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Marseille v Nice (F1) | 2026-12-06 | total_corners | under 10.5 | 64.2% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Everton v Fulham (E0) | 2026-12-06 | total_corners | over 8.5 | 64.2% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sheffield United v West Ham (E1) | 2026-12-04 | total_corners | under 11.5 | 63.9% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Vallecano v Levante (SP1) | 2026-12-05 | total_corners | over 8.5 | 63.9% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ath Bilbao v Real Madrid (SP1) | 2026-12-06 | total_corners | over 8.5 | 63.9% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Hull (E0) | 2026-12-05 | total_corners | over 8.5 | 63.8% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Tottenham v Arsenal (E0) | 2026-12-06 | total_corners | over 8.5 | 63.8% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Go Ahead Eagles v Twente (N1) | 2026-12-06 | total_corners | under 11.5 | 63.7% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Charlton v Birmingham (E1) | 2026-12-05 | total_corners | under 11.5 | 63.6% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Motherwell v Kilmarnock (SC0) | 2026-12-05 | total_corners | under 11.5 | 63.6% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Falkirk (SC0) | 2026-12-05 | total_corners | under 11.5 | 63.5% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Barcelona v Celta (SP1) | 2026-12-05 | total_corners | over 8.5 | 63.4% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Famalicao v Academico Viseu (P1) | 2026-12-06 | total_corners | over 8.5 | 63.3% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Napoli v Lecce (I1) | 2026-12-05 | total_corners | under 10.5 | 63.3% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monaco v Angers (F1) | 2026-12-05 | total_corners | under 10.5 | 63.2% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aberdeen v Dundee United (SC0) | 2026-12-05 | total_corners | over 9.5 | 63.1% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leeds v Ipswich (E0) | 2026-12-05 | total_corners | under 10.5 | 63.0% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Alaves v Espanol (SP1) | 2026-12-04 | total_corners | over 8.5 | 62.9% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Norwich v Wrexham (E1) | 2026-12-05 | total_corners | over 8.5 | 62.9% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Wolves v Southampton (E1) | 2026-12-05 | total_corners | over 9.5 | 62.5% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Den Haag v Excelsior (N1) | 2026-12-06 | total_corners | under 10.5 | 62.4% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man United v Coventry (E0) | 2026-12-05 | total_corners | under 10.5 | 62.3% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Middlesbrough v Derby (E1) | 2026-12-05 | total_corners | over 9.5 | 62.3% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bolton v Blackburn (E1) | 2026-12-05 | total_corners | under 11.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rennes v Brest (F1) | 2026-12-06 | total_corners | under 11.5 | 62.1% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leverkusen v M'gladbach (D1) | 2026-12-05 | total_corners | under 11.5 | 62.0% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man United v Coventry (E0) | 2026-12-05 | total_corners | over 8.5 | 61.9% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Den Haag v Excelsior (N1) | 2026-12-06 | total_corners | over 8.5 | 61.7% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Burnley v Preston (E1) | 2026-12-06 | total_corners | under 11.5 | 61.3% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leeds v Ipswich (E0) | 2026-12-05 | total_corners | over 8.5 | 61.2% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Milan v Parma (I1) | 2026-12-06 | total_corners | under 9.5 | 61.0% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Burnley v Preston (E1) | 2026-12-06 | total_corners | over 9.5 | 61.0% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Norwich v Wrexham (E1) | 2026-12-05 | total_corners | under 10.5 | 61.0% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Alaves v Espanol (SP1) | 2026-12-04 | total_corners | under 10.5 | 60.8% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monaco v Angers (F1) | 2026-12-05 | total_corners | over 8.5 | 60.7% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Napoli v Lecce (I1) | 2026-12-05 | total_corners | over 8.5 | 60.5% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bolton v Blackburn (E1) | 2026-12-05 | total_corners | over 9.5 | 60.4% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Middlesbrough v Derby (E1) | 2026-12-05 | total_corners | under 11.5 | 60.2% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Wolves v Southampton (E1) | 2026-12-05 | total_corners | under 11.5 | 60.2% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Hull (E0) | 2026-12-05 | total_corners | under 10.5 | 60.2% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Famalicao v Academico Viseu (P1) | 2026-12-06 | total_corners | under 10.5 | 60.1% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ath Bilbao v Real Madrid (SP1) | 2026-12-06 | total_corners | under 10.5 | 60.1% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Barcelona v Celta (SP1) | 2026-12-05 | total_corners | under 10.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Tottenham v Arsenal (E0) | 2026-12-06 | total_corners | under 10.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Vallecano v Levante (SP1) | 2026-12-05 | total_corners | under 10.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leverkusen v M'gladbach (D1) | 2026-12-05 | total_corners | over 9.5 | 59.9% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Everton v Fulham (E0) | 2026-12-06 | total_corners | under 10.5 | 59.9% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rennes v Brest (F1) | 2026-12-06 | total_corners | over 9.5 | 59.7% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Marseille v Nice (F1) | 2026-12-06 | total_corners | over 8.5 | 59.7% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lille v Auxerre (F1) | 2026-12-05 | total_corners | over 8.5 | 59.6% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aberdeen v Dundee United (SC0) | 2026-12-05 | total_corners | under 11.5 | 59.4% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rio Ave v Casa Pia (P1) | 2026-12-06 | total_corners | under 10.5 | 59.4% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Celtic v St Johnstone (SC0) | 2026-12-05 | total_corners | over 10.5 | 59.3% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Union Berlin v Hamburg (D1) | 2026-12-05 | total_corners | under 10.5 | 59.3% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| RB Leipzig v Mainz (D1) | 2026-12-05 | total_corners | under 10.5 | 59.3% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santa Clara v Porto (P1) | 2026-12-05 | total_corners | over 8.5 | 59.2% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Falkirk (SC0) | 2026-12-05 | total_corners | over 9.5 | 59.1% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nott'm Forest v Brighton (E0) | 2026-12-05 | total_corners | over 8.5 | 59.1% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Charlton v Birmingham (E1) | 2026-12-05 | total_corners | over 9.5 | 59.1% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Motherwell v Kilmarnock (SC0) | 2026-12-05 | total_corners | over 9.5 | 59.1% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Paris FC v Le Mans (F1) | 2026-12-05 | total_corners | under 9.5 | 59.1% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lazio v Atalanta (I1) | 2026-12-06 | total_corners | over 8.5 | 59.0% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Go Ahead Eagles v Twente (N1) | 2026-12-06 | total_corners | over 9.5 | 59.0% | 1.70 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Frosinone v Inter (I1) | 2026-12-05 | total_corners | under 10.5 | 58.9% | 1.70 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sheffield United v West Ham (E1) | 2026-12-04 | total_corners | over 9.5 | 58.8% | 1.70 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Troyes v Lyon (F1) | 2026-12-06 | total_corners | under 10.5 | 58.7% | 1.70 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Liverpool (E0) | 2026-12-05 | total_corners | under 10.5 | 58.7% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bologna v Roma (I1) | 2026-12-04 | total_corners | over 8.5 | 58.4% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Telstar v Groningen (N1) | 2026-12-04 | total_corners | over 9.5 | 58.3% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Schalke 04 v Dortmund (D1) | 2026-12-06 | total_corners | over 8.5 | 58.3% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lens v Le Havre (F1) | 2026-12-05 | total_corners | under 10.5 | 58.2% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Elversberg v Stuttgart (D1) | 2026-12-06 | total_corners | over 9.5 | 58.2% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Estoril v Guimaraes (P1) | 2026-12-06 | total_corners | over 8.5 | 58.2% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santander v La Coruna (SP1) | 2026-12-05 | total_corners | over 9.5 | 58.2% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Mirren v Hearts (SC0) | 2026-12-05 | total_corners | under 10.5 | 58.1% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Newcastle v Sunderland (E0) | 2026-12-06 | total_corners | over 8.5 | 58.0% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Watford v Millwall (E1) | 2026-12-05 | total_corners | over 9.5 | 57.9% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Getafe v Valencia (SP1) | 2026-12-06 | total_corners | over 8.5 | 57.8% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Genoa v Torino (I1) | 2026-12-06 | total_corners | under 9.5 | 57.7% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ein Frankfurt v Werder Bremen (D1) | 2026-12-05 | total_corners | over 9.5 | 57.6% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Freiburg v Hoffenheim (D1) | 2026-12-05 | total_corners | over 8.5 | 57.6% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monza v Como (I1) | 2026-12-05 | total_corners | under 9.5 | 57.6% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Braga v Arouca (P1) | 2026-12-05 | total_corners | over 8.5 | 57.6% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Man City (E0) | 2026-12-05 | total_corners | under 10.5 | 57.4% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bristol City v Swansea (E1) | 2026-12-05 | total_corners | over 9.5 | 57.4% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Portsmouth v West Brom (E1) | 2026-12-05 | total_corners | over 9.5 | 57.3% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Villarreal v Sociedad (SP1) | 2026-12-05 | total_corners | over 9.5 | 57.3% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Estrela v Gil Vicente (P1) | 2026-12-06 | total_corners | under 9.5 | 57.3% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bayern Munich v Paderborn (D1) | 2026-12-04 | total_corners | over 9.5 | 57.2% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Augsburg v FC Koln (D1) | 2026-12-05 | total_corners | under 10.5 | 57.2% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sparta Rotterdam v Nijmegen (N1) | 2026-12-05 | total_corners | over 9.5 | 57.1% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| AZ Alkmaar v PSV Eindhoven (N1) | 2026-12-05 | total_corners | over 9.5 | 57.1% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Heerenveen v Cambuur (N1) | 2026-12-06 | total_corners | under 10.5 | 57.0% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Toulouse v Paris SG (F1) | 2026-12-04 | total_corners | over 8.5 | 56.9% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Stoke v QPR (E1) | 2026-12-05 | total_corners | under 10.5 | 56.8% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Cardiff v Lincoln (E1) | 2026-12-05 | total_corners | over 10.5 | 56.8% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Lisbon v Maritimo (P1) | 2026-12-04 | total_corners | under 9.5 | 56.8% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nacional v Benfica (P1) | 2026-12-05 | total_corners | over 9.5 | 56.7% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Juventus v Udinese (I1) | 2026-12-06 | total_corners | under 10.5 | 56.7% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Strasbourg v Lorient (F1) | 2026-12-05 | total_corners | under 9.5 | 56.6% | 1.77 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aston Villa v Crystal Palace (E0) | 2026-12-05 | total_corners | under 10.5 | 56.6% | 1.77 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Osasuna v Elche (SP1) | 2026-12-06 | total_corners | under 9.5 | 56.6% | 1.77 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Willem II v Feyenoord (N1) | 2026-12-05 | total_corners | under 10.5 | 56.5% | 1.77 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Strasbourg v Lorient (F1) | 2026-12-05 | total_corners | over 8.5 | 56.2% | 1.78 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Osasuna v Elche (SP1) | 2026-12-06 | total_corners | over 8.5 | 56.1% | 1.78 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| For Sittard v Zwolle (N1) | 2026-12-05 | total_corners | over 9.5 | 56.0% | 1.78 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ath Madrid v Betis (SP1) | 2026-12-06 | total_corners | under 10.5 | 56.0% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ajax v Utrecht (N1) | 2026-12-06 | total_corners | under 10.5 | 56.0% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ajax v Utrecht (N1) | 2026-12-06 | total_corners | over 9.5 | 55.9% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Lisbon v Maritimo (P1) | 2026-12-04 | total_corners | over 8.5 | 55.8% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| For Sittard v Zwolle (N1) | 2026-12-05 | total_corners | under 10.5 | 55.8% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Toulouse v Paris SG (F1) | 2026-12-04 | total_corners | under 9.5 | 55.7% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Willem II v Feyenoord (N1) | 2026-12-05 | total_corners | over 9.5 | 55.6% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Estrela v Gil Vicente (P1) | 2026-12-06 | total_corners | over 8.5 | 55.4% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ath Madrid v Betis (SP1) | 2026-12-06 | total_corners | over 9.5 | 55.4% | 1.81 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nacional v Benfica (P1) | 2026-12-05 | total_corners | under 10.5 | 55.1% | 1.81 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aston Villa v Crystal Palace (E0) | 2026-12-05 | total_corners | over 9.5 | 55.1% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Genoa v Torino (I1) | 2026-12-06 | total_corners | over 8.5 | 55.1% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Stoke v QPR (E1) | 2026-12-05 | total_corners | over 9.5 | 55.0% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monza v Como (I1) | 2026-12-05 | total_corners | over 8.5 | 54.9% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sparta Rotterdam v Nijmegen (N1) | 2026-12-05 | total_corners | under 10.5 | 54.9% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Freiburg v Hoffenheim (D1) | 2026-12-05 | total_corners | under 9.5 | 54.9% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Getafe v Valencia (SP1) | 2026-12-06 | total_corners | under 9.5 | 54.9% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Heerenveen v Cambuur (N1) | 2026-12-06 | total_corners | over 9.5 | 54.8% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Braga v Arouca (P1) | 2026-12-05 | total_corners | under 9.5 | 54.8% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| AZ Alkmaar v PSV Eindhoven (N1) | 2026-12-05 | total_corners | under 10.5 | 54.7% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Juventus v Udinese (I1) | 2026-12-06 | total_corners | over 9.5 | 54.6% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Portsmouth v West Brom (E1) | 2026-12-05 | total_corners | under 10.5 | 54.6% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Newcastle v Sunderland (E0) | 2026-12-06 | total_corners | under 9.5 | 54.6% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Augsburg v FC Koln (D1) | 2026-12-05 | total_corners | over 9.5 | 54.5% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Villarreal v Sociedad (SP1) | 2026-12-05 | total_corners | under 10.5 | 54.5% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bayern Munich v Paderborn (D1) | 2026-12-04 | total_corners | under 10.5 | 54.4% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Man City (E0) | 2026-12-05 | total_corners | over 9.5 | 54.4% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Estoril v Guimaraes (P1) | 2026-12-06 | total_corners | under 9.5 | 54.3% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Schalke 04 v Dortmund (D1) | 2026-12-06 | total_corners | under 9.5 | 54.3% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bristol City v Swansea (E1) | 2026-12-05 | total_corners | under 10.5 | 54.2% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bologna v Roma (I1) | 2026-12-04 | total_corners | under 9.5 | 54.2% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ein Frankfurt v Werder Bremen (D1) | 2026-12-05 | total_corners | under 10.5 | 54.1% | 1.85 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Watford v Millwall (E1) | 2026-12-05 | total_corners | under 10.5 | 53.8% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Paris FC v Le Mans (F1) | 2026-12-05 | total_corners | over 8.5 | 53.8% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Cardiff v Lincoln (E1) | 2026-12-05 | total_corners | under 11.5 | 53.7% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Mirren v Hearts (SC0) | 2026-12-05 | total_corners | over 9.5 | 53.7% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lens v Le Havre (F1) | 2026-12-05 | total_corners | over 9.5 | 53.6% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Telstar v Groningen (N1) | 2026-12-04 | total_corners | under 10.5 | 53.5% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lazio v Atalanta (I1) | 2026-12-06 | total_corners | under 9.5 | 53.4% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Liverpool (E0) | 2026-12-05 | total_corners | over 9.5 | 53.4% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santander v La Coruna (SP1) | 2026-12-05 | total_corners | under 10.5 | 53.4% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nott'm Forest v Brighton (E0) | 2026-12-05 | total_corners | under 9.5 | 53.3% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Elversberg v Stuttgart (D1) | 2026-12-06 | total_corners | under 10.5 | 53.3% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santa Clara v Porto (P1) | 2026-12-05 | total_corners | under 9.5 | 53.1% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Frosinone v Inter (I1) | 2026-12-05 | total_corners | over 9.5 | 53.1% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Troyes v Lyon (F1) | 2026-12-06 | total_corners | over 9.5 | 52.9% | 1.89 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lille v Auxerre (F1) | 2026-12-05 | total_corners | under 9.5 | 52.9% | 1.89 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sheffield United v West Ham (E1) | 2026-12-04 | total_corners | under 10.5 | 52.8% | 1.89 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Go Ahead Eagles v Twente (N1) | 2026-12-06 | total_corners | under 10.5 | 52.7% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Charlton v Birmingham (E1) | 2026-12-05 | total_corners | under 10.5 | 52.7% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Marseille v Nice (F1) | 2026-12-06 | total_corners | under 9.5 | 52.6% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Falkirk (SC0) | 2026-12-05 | total_corners | under 10.5 | 52.6% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| RB Leipzig v Mainz (D1) | 2026-12-05 | total_corners | over 9.5 | 52.6% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Union Berlin v Hamburg (D1) | 2026-12-05 | total_corners | over 9.5 | 52.4% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rio Ave v Casa Pia (P1) | 2026-12-06 | total_corners | over 9.5 | 52.4% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Motherwell v Kilmarnock (SC0) | 2026-12-05 | total_corners | under 10.5 | 52.4% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Hull (E0) | 2026-12-05 | total_corners | over 9.5 | 52.1% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Everton v Fulham (E0) | 2026-12-06 | total_corners | over 9.5 | 52.1% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Tottenham v Arsenal (E0) | 2026-12-06 | total_corners | over 9.5 | 52.0% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Aberdeen v Dundee United (SC0) | 2026-12-05 | total_corners | over 10.5 | 52.0% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Vallecano v Levante (SP1) | 2026-12-05 | total_corners | over 9.5 | 51.9% | 1.93 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Ath Bilbao v Real Madrid (SP1) | 2026-12-06 | total_corners | over 9.5 | 51.8% | 1.93 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Napoli v Lecce (I1) | 2026-12-05 | total_corners | under 9.5 | 51.8% | 1.93 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Barcelona v Celta (SP1) | 2026-12-05 | total_corners | over 9.5 | 51.6% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Famalicao v Academico Viseu (P1) | 2026-12-06 | total_corners | over 9.5 | 51.6% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Milan v Parma (I1) | 2026-12-06 | total_corners | over 8.5 | 51.5% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monaco v Angers (F1) | 2026-12-05 | total_corners | under 9.5 | 51.5% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rennes v Brest (F1) | 2026-12-06 | total_corners | under 10.5 | 51.4% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leeds v Ipswich (E0) | 2026-12-05 | total_corners | under 9.5 | 51.3% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Alaves v Espanol (SP1) | 2026-12-04 | total_corners | over 9.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leverkusen v M'gladbach (D1) | 2026-12-05 | total_corners | under 10.5 | 51.0% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Wolves v Southampton (E1) | 2026-12-05 | total_corners | over 10.5 | 51.0% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Norwich v Wrexham (E1) | 2026-12-05 | total_corners | over 9.5 | 51.0% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bolton v Blackburn (E1) | 2026-12-05 | total_corners | under 10.5 | 51.0% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Middlesbrough v Derby (E1) | 2026-12-05 | total_corners | over 10.5 | 51.0% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Celtic v St Johnstone (SC0) | 2026-12-05 | total_corners | under 11.5 | 50.9% | 1.97 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Den Haag v Excelsior (N1) | 2026-12-06 | total_corners | under 9.5 | 50.5% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man United v Coventry (E0) | 2026-12-05 | total_corners | under 9.5 | 50.4% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Burnley v Preston (E1) | 2026-12-06 | total_corners | under 10.5 | 50.3% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
