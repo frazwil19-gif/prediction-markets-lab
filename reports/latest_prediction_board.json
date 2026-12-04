@@ -1,7 +1,7 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-04T15:14:28.190298+00:00",
+ "generated_at": "2026-12-04T16:16:36.647897+00:00",
  "date": "2026-12-04",
  "summary": {
   "upcoming_events": 62,
@@ -31,11 +31,11 @@
   },
   "settled_yesterday": 128,
   "system": "HEALTHY",
-  "api_credits_last_observed": 425
+  "api_credits_last_observed": 424
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-04T15:14:28.190298+00:00",
+  "generated_at": "2026-12-04T16:16:36.647897+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
@@ -43,31 +43,31 @@
     "last": "2026-12-04T07:16:35.109112+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 8.0
+    "age_hours": 9.0
    },
    "settlement": {
     "last": "2026-12-04T10:38:19.371237+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 4.6
+    "age_hours": 5.6
    },
    "tennis_board": {
-    "last": "2026-12-04T15:14:24.284098+00:00",
+    "last": "2026-12-04T16:16:34.800963+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    },
    "ci_tests": {
-    "last": "2026-12-04T15:14:24.818655+00:00",
+    "last": "2026-12-04T16:16:35.336003+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 425,
-   "observed_at": "2026-12-04T15:14:26.070872+00:00",
-   "source": "nba_credit_log.csv",
+   "remaining": 424,
+   "observed_at": "2026-12-04T16:16:34.800889+00:00",
+   "source": "credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
   "warnings": [],
