@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-05T15:53Z · events scanned 82 · valid predictions 304 · high-P (≥70%) 97 · priced 135 · PAPER_BET 0 · MULTI-research 1 · WATCH 0 · REJECT 303 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-05T16:16Z · events scanned 81 · valid predictions 298 · high-P (≥70%) 95 · priced 132 · PAPER_BET 0 · MULTI-research 1 · WATCH 0 · REJECT 297 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 265 · PRICE_STALE 138 · P_BELOW_FLOOR 131 · NO_EXECUTABLE_PRICE 129 · NET_EV_NOT_POSITIVE 106 · COMMISSION_UNKNOWN 40
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 259 · PRICE_STALE 135 · P_BELOW_FLOOR 128 · NO_EXECUTABLE_PRICE 126 · NET_EV_NOT_POSITIVE 105 · COMMISSION_UNKNOWN 40
 
 ## Candidates (latest run, best price per prediction)
 
@@ -22,7 +22,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 265 · PRICE_STALE 138 · P_
 | Santa Clara v FC Porto | 2026-12-05T18:00 | X2 | 87.4% | 1.14 | — | — | — | REJECT |
 | Ajax v FC Utrecht | 2026-12-06T13:30 | 1X | 87.1% | 1.15 | — | — | — | REJECT |
 | Juventus v Udinese | 2026-12-06T17:00 | 1X | 87.0% | 1.15 | — | — | — | REJECT |
-| Lille v Auxerre | 2026-12-05T16:15 | 1X | 85.4% | 1.17 | — | — | — | REJECT |
 | Paris FC v Le Mans FC | 2026-12-05T19:45 | 1X | 85.3% | 1.17 | — | — | — | REJECT |
 | AC Milan v Parma | 2026-12-06T19:45 | 12 | 85.1% | 1.17 | — | — | — | REJECT |
 | AS Monaco v Angers | 2026-12-05T19:45 | 12 | 84.1% | 1.19 | — | — | — | REJECT |
@@ -49,9 +48,10 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 265 · PRICE_STALE 138 · P_
 | Atlético Madrid v Real Betis | 2026-12-06T20:00 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | Buffalo Bills | 78.7% | 1.27 | 1.25 (matchbook) | — | — | REJECT |
 | Newcastle United v Sunderland | 2026-12-06T14:00 | 1X | 78.7% | 1.27 | — | — | — | REJECT |
-| Lille v Auxerre | 2026-12-05T16:15 | 12 | 78.6% | 1.27 | — | — | — | REJECT |
 | Santa Clara v FC Porto | 2026-12-05T18:00 | 12 | 78.1% | 1.28 | — | — | — | REJECT |
 | St Mirren v Hearts | 2026-12-05T17:30 | X2 | 78.0% | 1.28 | — | — | — | REJECT |
+| Villarreal v Real Sociedad | 2026-12-05T17:30 | 12 | 77.9% | 1.28 | — | — | — | REJECT |
+| Elversberg v VfB Stuttgart | 2026-12-06T16:30 | 12 | 77.8% | 1.28 | — | — | — | REJECT |
 
 ## Paper results (all time)
 

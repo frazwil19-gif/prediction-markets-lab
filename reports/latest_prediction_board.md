@@ -2,9 +2,9 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 82 · Valid predictions: 304 · Sports: americanfootball, basketball, football, icehockey
-Counts: >=70: 97 · >=75: 58 · >=80: 27 · >=85: 13 · >=90: 4 · >=95: 0
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 402
+Upcoming events: 81 · Valid predictions: 298 · Sports: americanfootball, basketball, football, icehockey
+Counts: >=70: 95 · >=75: 56 · >=80: 26 · >=85: 12 · >=90: 4 · >=95: 0
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 400
 
 ## Top predictions (P ≥ 80%)
 
@@ -20,7 +20,6 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 402
 | football | Santa Clara v FC Porto | 2026-12-05T18:00 | double_chance | X2 | 87.4% | 1.14 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Ajax v FC Utrecht | 2026-12-06T13:30 | double_chance | 1X | 87.1% | 1.15 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.10 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Juventus v Udinese | 2026-12-06T17:00 | double_chance | 1X | 87.0% | 1.15 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.13 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Lille v Auxerre | 2026-12-05T16:15 | double_chance | 1X | 85.4% | 1.17 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.14 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Paris FC v Le Mans FC | 2026-12-05T19:45 | double_chance | 1X | 85.3% | 1.17 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.13 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | AC Milan v Parma | 2026-12-06T19:45 | double_chance | 12 | 85.1% | 1.17 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | AS Monaco v Angers | 2026-12-05T19:45 | double_chance | 12 | 84.1% | 1.19 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
@@ -56,8 +55,8 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 402
 
 - daily_scan: OK (last 2026-12-05T07:16:28.915578+00:00)
 - settlement: OK (last 2026-12-05T02:52:40.575859+00:00)
-- tennis_board: OK (last 2026-12-05T15:53:19.720100+00:00)
-- ci_tests: OK (last 2026-12-05T15:53:20.477388+00:00)
+- tennis_board: OK (last 2026-12-05T16:16:24.852454+00:00)
+- ci_tests: OK (last 2026-12-05T16:16:25.468354+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
