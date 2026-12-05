@@ -1,15 +1,15 @@
 {
- "americanfootball_nfl_last_odds_date": "2026-12-03",
+ "americanfootball_nfl_last_odds_date": "2026-12-05",
  "americanfootball_nfl_last_scores_date": "2026-12-05",
- "icehockey_nhl_last_odds_date": "2026-12-04",
+ "icehockey_nhl_last_odds_date": "2026-12-05",
  "icehockey_nhl_last_scores_date": "2026-12-05",
- "last_ci_pass": "2026-12-05T07:16:29.389738+00:00",
+ "last_ci_pass": "2026-12-05T15:53:20.477388+00:00",
  "last_runs": {
   "americanfootball_nfl": {
-   "added": 0,
-   "already_recorded": 1,
-   "at": "2026-12-03T08:03:24.391774+00:00",
-   "candidates": 1
+   "added": 12,
+   "already_recorded": 0,
+   "at": "2026-12-05T15:53:23.690948+00:00",
+   "candidates": 12
   },
   "football": {
    "added": 158,
@@ -18,16 +18,16 @@
    "candidates": 451
   },
   "icehockey_nhl": {
-   "added": 4,
+   "added": 18,
    "already_recorded": 0,
-   "at": "2026-12-04T15:14:28.080401+00:00",
-   "candidates": 4
+   "at": "2026-12-05T15:53:23.279656+00:00",
+   "candidates": 18
   },
   "nba": {
-   "added": 4,
+   "added": 7,
    "already_recorded": 0,
-   "at": "2026-12-04T15:14:26.492634+00:00",
-   "candidates": 4
+   "at": "2026-12-05T15:53:22.017405+00:00",
+   "candidates": 7
   },
   "settle": {
    "added": 19,
@@ -37,12 +37,12 @@
   "tennis": {
    "added": 0,
    "already_recorded": 522,
-   "at": "2026-12-05T03:44:18.636689+00:00",
+   "at": "2026-12-05T15:53:20.647243+00:00",
    "candidates": 522
   }
  },
- "last_tennis_ingest": "2026-12-05T03:44:18.636736+00:00",
- "nba_last_odds_date": "2026-12-04",
+ "last_tennis_ingest": "2026-12-05T15:53:20.647292+00:00",
+ "nba_last_odds_date": "2026-12-05",
  "nba_last_scores_date": "2026-12-05",
  "pending_review": [
   {
@@ -10497,13 +10497,15 @@
  ],
  "skips": {
   "americanfootball_nfl": {
-   "nfl_moneyline.market: OUTSIDE_36H_WINDOW": 28
+   "nfl_moneyline.market: OUTSIDE_36H_WINDOW": 15
   },
   "football": {
    "football: OUTSIDE_48H_WINDOW": 75
   },
   "icehockey_nhl": {},
-  "nba": {},
+  "nba": {
+   "nba_moneyline.market: ALREADY_PREDICTED_FIRST_SNAPSHOT_CANONICAL": 2
+  },
   "tennis": {}
  }
 }

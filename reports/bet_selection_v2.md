@@ -4,54 +4,54 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-05T07:16Z · events scanned 74 · valid predictions 456 · high-P (≥70%) 137 · priced 197 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 456 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-05T15:53Z · events scanned 82 · valid predictions 304 · high-P (≥70%) 97 · priced 135 · PAPER_BET 0 · MULTI-research 1 · WATCH 0 · REJECT 303 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 454 · P_BELOW_FLOOR 220 · NO_EXECUTABLE_PRICE 216 · NET_EV_NOT_POSITIVE 149 · COMMISSION_UNKNOWN 43 · PRICE_STALE 12
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 265 · PRICE_STALE 138 · P_BELOW_FLOOR 131 · NO_EXECUTABLE_PRICE 129 · NET_EV_NOT_POSITIVE 106 · COMMISSION_UNKNOWN 40
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| Nacional v Benfica | 2026-12-05T15:30 | X2 | 93.5% | 1.07 | — | — | — | REJECT |
 | AC Milan v Parma | 2026-12-06T19:45 | 1X | 92.3% | 1.08 | — | — | — | REJECT |
 | Barcelona v Celta Vigo | 2026-12-05T20:00 | 1X | 92.3% | 1.08 | — | — | — | REJECT |
-| Willem II v Feyenoord | 2026-12-05T15:30 | X2 | 91.7% | 1.09 | — | — | — | REJECT |
-| Celtic v St Johnstone | 2026-12-05T15:00 | 1X | 91.6% | 1.09 | — | — | — | REJECT |
-| Middlesbrough v Derby County | 2026-12-05T12:30 | 1X | 90.8% | 1.10 | — | — | — | REJECT |
+| Miami Dolphins @ Denver Broncos | 2026-12-06T21:05 | Denver Broncos | 90.7% | 1.10 | 1.08 (matchbook) | — | — | REJECT |
 | AS Monaco v Angers | 2026-12-05T19:45 | 1X | 90.4% | 1.11 | — | — | — | REJECT |
 | Barcelona v Celta Vigo | 2026-12-05T20:00 | 12 | 88.8% | 1.13 | — | — | — | REJECT |
-| Bayer Leverkusen v Borussia Monchengladbach | 2026-12-05T14:30 | 1X | 88.8% | 1.13 | — | — | — | REJECT |
 | Napoli v Lecce | 2026-12-05T19:45 | 1X | 88.7% | 1.13 | — | — | — | REJECT |
-| Nacional v Benfica | 2026-12-05T15:30 | 12 | 88.3% | 1.13 | — | — | — | REJECT |
 | RC Lens v Le Havre | 2026-12-05T19:45 | 1X | 87.8% | 1.14 | — | — | — | REJECT |
-| Bournemouth v Hull City | 2026-12-05T15:00 | 1X | 87.5% | 1.14 | — | — | — | REJECT |
 | Santa Clara v FC Porto | 2026-12-05T18:00 | X2 | 87.4% | 1.14 | — | — | — | REJECT |
-| Willem II v Feyenoord | 2026-12-05T15:30 | 12 | 87.2% | 1.15 | — | — | — | REJECT |
 | Ajax v FC Utrecht | 2026-12-06T13:30 | 1X | 87.1% | 1.15 | — | — | — | REJECT |
 | Juventus v Udinese | 2026-12-06T17:00 | 1X | 87.0% | 1.15 | — | — | — | REJECT |
-| Celtic v St Johnstone | 2026-12-05T15:00 | 12 | 87.0% | 1.15 | — | — | — | REJECT |
-| Monza v Como | 2026-12-05T14:00 | X2 | 86.6% | 1.15 | — | — | — | REJECT |
-| Leeds United v Ipswich Town | 2026-12-05T15:00 | 1X | 85.5% | 1.17 | — | — | — | REJECT |
 | Lille v Auxerre | 2026-12-05T16:15 | 1X | 85.4% | 1.17 | — | — | — | REJECT |
 | Paris FC v Le Mans FC | 2026-12-05T19:45 | 1X | 85.3% | 1.17 | — | — | — | REJECT |
 | AC Milan v Parma | 2026-12-06T19:45 | 12 | 85.1% | 1.17 | — | — | — | REJECT |
-| Bayer Leverkusen v Borussia Monchengladbach | 2026-12-05T14:30 | 12 | 85.0% | 1.18 | — | — | — | REJECT |
-| Middlesbrough v Derby County | 2026-12-05T12:30 | 12 | 85.0% | 1.18 | — | — | — | REJECT |
 | AS Monaco v Angers | 2026-12-05T19:45 | 12 | 84.1% | 1.19 | — | — | — | REJECT |
+| Sacramento Kings @ Denver Nuggets | 2026-12-07T02:10 | Denver Nuggets | 83.7% | 1.20 | 1.16 (smarkets) | 86.4% | -3.2% | MULTI_RESEARCH_ELIGIBLE |
 | Ajax v FC Utrecht | 2026-12-06T13:30 | 12 | 83.7% | 1.20 | — | — | — | REJECT |
 | Braga v Arouca | 2026-12-05T20:30 | 1X | 83.3% | 1.20 | — | — | — | REJECT |
 | RC Lens v Le Havre | 2026-12-05T19:45 | 12 | 82.8% | 1.21 | — | — | — | REJECT |
-| Manchester United v Coventry City | 2026-12-05T15:00 | 1X | 82.6% | 1.21 | — | — | — | REJECT |
 | Napoli v Lecce | 2026-12-05T19:45 | 12 | 82.2% | 1.22 | — | — | — | REJECT |
 | Frosinone v Inter Milan | 2026-12-05T17:00 | X2 | 82.1% | 1.22 | — | — | — | REJECT |
 | Frosinone v Inter Milan | 2026-12-05T17:00 | 12 | 81.9% | 1.22 | — | — | — | REJECT |
-| RB Leipzig v FSV Mainz 05 | 2026-12-05T14:30 | 1X | 81.5% | 1.23 | — | — | — | REJECT |
 | Athletic Bilbao v Real Madrid | 2026-12-06T15:15 | X2 | 81.5% | 1.23 | — | — | — | REJECT |
-| Nacional v Benfica | 2026-12-05T15:30 | away | 81.5% | 1.23 | 1.19 (smarkets) | 84.3% | -3.4% | REJECT |
-| Bournemouth v Hull City | 2026-12-05T15:00 | 12 | 80.9% | 1.24 | — | — | — | REJECT |
 | FC Schalke 04 v Borussia Dortmund | 2026-12-06T14:30 | X2 | 80.5% | 1.24 | — | — | — | REJECT |
-| Monza v Como | 2026-12-05T14:00 | 12 | 80.5% | 1.24 | — | — | — | REJECT |
-| RB Leipzig v FSV Mainz 05 | 2026-12-05T14:30 | 12 | 80.4% | 1.24 | — | — | — | REJECT |
+| Heerenveen v SC Cambuur | 2026-12-06T11:15 | 1X | 80.4% | 1.24 | — | — | — | REJECT |
+| Go Ahead Eagles v FC Twente Enschede | 2026-12-06T13:30 | X2 | 80.3% | 1.25 | — | — | — | REJECT |
+| Atlético Madrid v Real Betis | 2026-12-06T20:00 | 1X | 80.2% | 1.25 | — | — | — | REJECT |
+| Barcelona v Celta Vigo | 2026-12-05T20:00 | home | 80.0% | 1.25 | 1.20 (coral) | 83.3% | -4.0% | REJECT |
+| Washington Wizards @ New York Knicks | 2026-12-06T23:10 | New York Knicks | 79.8% | 1.25 | 1.21 (smarkets) | 82.9% | -3.8% | REJECT |
+| Paris FC v Le Mans FC | 2026-12-05T19:45 | 12 | 79.7% | 1.26 | — | — | — | REJECT |
+| Heerenveen v SC Cambuur | 2026-12-06T11:15 | 12 | 79.5% | 1.26 | — | — | — | REJECT |
+| Athletic Bilbao v Real Madrid | 2026-12-06T15:15 | 12 | 79.4% | 1.26 | — | — | — | REJECT |
+| Burnley v Preston North End | 2026-12-06T12:00 | 1X | 79.3% | 1.26 | — | — | — | REJECT |
+| Juventus v Udinese | 2026-12-06T17:00 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
+| Go Ahead Eagles v FC Twente Enschede | 2026-12-06T13:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
+| Atlético Madrid v Real Betis | 2026-12-06T20:00 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
+| Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | Buffalo Bills | 78.7% | 1.27 | 1.25 (matchbook) | — | — | REJECT |
+| Newcastle United v Sunderland | 2026-12-06T14:00 | 1X | 78.7% | 1.27 | — | — | — | REJECT |
+| Lille v Auxerre | 2026-12-05T16:15 | 12 | 78.6% | 1.27 | — | — | — | REJECT |
+| Santa Clara v FC Porto | 2026-12-05T18:00 | 12 | 78.1% | 1.28 | — | — | — | REJECT |
+| St Mirren v Hearts | 2026-12-05T17:30 | X2 | 78.0% | 1.28 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
