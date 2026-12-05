@@ -1,30 +1,26 @@
-# DAILY PREDICTION BOARD — 2026-12-04
+# DAILY PREDICTION BOARD — 2026-12-05
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 62 · Valid predictions: 348 · Sports: basketball, football, icehockey
-Counts: >=70: 107 · >=75: 78 · >=80: 42 · >=85: 25 · >=90: 8 · >=95: 0
-Settled yesterday: 128 · System: **HEALTHY** · API credits (last observed): 424
+Upcoming events: 50 · Valid predictions: 299 · Sports: basketball, football, icehockey
+Counts: >=70: 91 · >=75: 67 · >=80: 34 · >=85: 21 · >=90: 6 · >=95: 0
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 424
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | Sporting Lisbon v CS Maritimo | 2026-12-04T20:15 | double_chance | 1X | 93.7% | 1.07 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.06 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Nacional v Benfica | 2026-12-05T15:30 | double_chance | X2 | 93.5% | 1.07 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.04 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Barcelona v Celta Vigo | 2026-12-05T20:00 | double_chance | 1X | 92.3% | 1.08 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.06 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Bayern Munich v SC Paderborn | 2026-12-04T19:30 | double_chance | 1X | 91.9% | 1.09 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.06 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Willem II v Feyenoord | 2026-12-05T15:30 | double_chance | X2 | 91.7% | 1.09 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.06 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Celtic v St Johnstone | 2026-12-05T15:00 | double_chance | 1X | 91.6% | 1.09 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.06 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Middlesbrough v Derby County | 2026-12-05T12:30 | double_chance | 1X | 90.8% | 1.10 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.07 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | AS Monaco v Angers | 2026-12-05T19:45 | double_chance | 1X | 90.4% | 1.11 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.08 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Bayern Munich v SC Paderborn | 2026-12-04T19:30 | double_chance | 12 | 88.9% | 1.13 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Barcelona v Celta Vigo | 2026-12-05T20:00 | double_chance | 12 | 88.8% | 1.13 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Bayer Leverkusen v Borussia Monchengladbach | 2026-12-05T14:30 | double_chance | 1X | 88.8% | 1.13 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Napoli v Lecce | 2026-12-05T19:45 | double_chance | 1X | 88.7% | 1.13 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Nacional v Benfica | 2026-12-05T15:30 | double_chance | 12 | 88.3% | 1.13 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.10 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | RC Lens v Le Havre | 2026-12-05T19:45 | double_chance | 1X | 87.8% | 1.14 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Sporting Lisbon v CS Maritimo | 2026-12-04T20:15 | double_chance | 12 | 87.7% | 1.14 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.13 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Bournemouth v Hull City | 2026-12-05T15:00 | double_chance | 1X | 87.5% | 1.14 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Santa Clara v FC Porto | 2026-12-05T18:00 | double_chance | X2 | 87.4% | 1.14 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Willem II v Feyenoord | 2026-12-05T15:30 | double_chance | 12 | 87.2% | 1.15 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
@@ -36,7 +32,6 @@ Settled yesterday: 128 · System: **HEALTHY** · API credits (last observed): 42
 | football | Bayer Leverkusen v Borussia Monchengladbach | 2026-12-05T14:30 | double_chance | 12 | 85.0% | 1.18 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Middlesbrough v Derby County | 2026-12-05T12:30 | double_chance | 12 | 85.0% | 1.18 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.15 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | AS Monaco v Angers | 2026-12-05T19:45 | double_chance | 12 | 84.1% | 1.19 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Toulouse v Paris Saint Germain | 2026-12-04T19:45 | double_chance | X2 | 83.4% | 1.20 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Braga v Arouca | 2026-12-05T20:30 | double_chance | 1X | 83.3% | 1.20 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | RC Lens v Le Havre | 2026-12-05T19:45 | double_chance | 12 | 82.8% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.18 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Manchester United v Coventry City | 2026-12-05T15:00 | double_chance | 1X | 82.6% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.20 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
@@ -49,16 +44,13 @@ Settled yesterday: 128 · System: **HEALTHY** · API credits (last observed): 42
 | football | Bournemouth v Hull City | 2026-12-05T15:00 | double_chance | 12 | 80.9% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Monza v Como | 2026-12-05T14:00 | double_chance | 12 | 80.5% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.23 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | RB Leipzig v FSV Mainz 05 | 2026-12-05T14:30 | double_chance | 12 | 80.4% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Sporting Lisbon v CS Maritimo | 2026-12-04T20:15 | 1x2 | home | 80.4% | 1.24 | 80-84.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.20 (odds_api:Coral) | no | yes |
-| football | Bayern Munich v SC Paderborn | 2026-12-04T19:30 | 1x2 | home | 80.4% | 1.24 | 80-84.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (odds_api:Smarkets) | no | yes |
-| football | Toulouse v Paris Saint Germain | 2026-12-04T19:45 | double_chance | 12 | 80.3% | 1.25 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.23 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 
 ## Prospective evidence
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 1956 | 780 | EARLY | 4 | 81.1% → 100.0% |
-| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 278 | 261 | EARLY | 0 | — → — |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 1956 | 783 | EARLY | 4 | 81.1% → 100.0% |
+| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 278 | 262 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
@@ -72,7 +64,7 @@ Settled yesterday: 128 · System: **HEALTHY** · API credits (last observed): 42
 - daily_scan: OK (last 2026-12-04T07:16:35.109112+00:00)
 - settlement: OK (last 2026-12-04T10:38:19.371237+00:00)
 - tennis_board: OK (last 2026-12-04T16:16:34.800963+00:00)
-- ci_tests: OK (last 2026-12-04T16:16:35.336003+00:00)
+- ci_tests: OK (last 2026-12-05T02:52:21.143733+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
