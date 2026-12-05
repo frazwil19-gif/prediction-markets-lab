@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2026-12-05T02:52Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-05T03:44Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 299 · strong (P ≥ 70%): 91 on 47 events · strong by price status: PRICE_QUALITY_FAIL 9 · PRICE_UNAVAILABLE 82
+Predictions: 298 · strong (P ≥ 70%): 91 on 47 events · strong by price status: PRICE_QUALITY_FAIL 9 · PRICE_UNAVAILABLE 82
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
