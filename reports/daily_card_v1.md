@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-06T16:14Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-06T16:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 94 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 34 · research predictions: 60
+Predictions in the next window: 88 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 32 · research predictions: 56
 
 ## 1. Best predictions today
 
@@ -29,27 +29,27 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 17 | football | Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | double_chance | X2 | 75.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
 | 18 | football | Marseille v Nice | 2026-12-06T19:45 | double_chance | 12 | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
 | 19 | americanfootball | Cincinnati Bengals @ Cleveland Browns | 2026-12-06T18:00 | moneyline | Cincinnati Bengals | 74.6% | 70%+ | — | VALIDATED | 1.34 | price not usable (stale/wide/unknown commission) | no |
-| 20 | football | Rennes v Brest | 2026-12-06T16:15 | double_chance | 12 | 74.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 21 | football | Elversberg v VfB Stuttgart | 2026-12-06T16:30 | double_chance | X2 | 73.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 22 | football | Estoril v Vitória SC | 2026-12-06T18:00 | double_chance | 12 | 73.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 23 | americanfootball | Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | moneyline | Minnesota Vikings | 72.9% | 70%+ | — | VALIDATED | 1.37 | price not usable (stale/wide/unknown commission) | no |
-| 24 | football | Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | double_chance | 12 | 72.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 25 | americanfootball | Detroit Lions @ Atlanta Falcons | 2026-12-06T18:00 | moneyline | Detroit Lions | 72.7% | 70%+ | — | VALIDATED | 1.38 | price not usable (stale/wide/unknown commission) | no |
-| 26 | americanfootball | Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | moneyline | Seattle Seahawks | 72.6% | 70%+ | — | VALIDATED | 1.38 | price not usable (stale/wide/unknown commission) | no |
-| 27 | football | Rennes v Brest | 2026-12-06T16:15 | double_chance | 1X | 72.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
-| 28 | football | Marseille v Nice | 2026-12-06T19:45 | double_chance | 1X | 72.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
-| 29 | football | Estoril v Vitória SC | 2026-12-06T18:00 | double_chance | X2 | 72.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
-| 30 | football | Famalicão v Académico de Viseu | 2026-12-06T20:30 | double_chance | 12 | 71.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
-| 31 | americanfootball | San Francisco 49ers @ New York Giants | 2026-12-06T18:00 | moneyline | San Francisco 49ers | 71.3% | 70%+ | — | VALIDATED | 1.40 | price not usable (stale/wide/unknown commission) | no |
-| 32 | basketball | Los Angeles Clippers @ Minnesota Timberwolves | 2026-12-07T00:10 | moneyline | Minnesota Timberwolves | 70.8% | 70%+ | 1.4% | VALIDATED | 1.41 | price not usable (stale/wide/unknown commission) | no |
-| 33 | americanfootball | Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | moneyline | Tampa Bay Buccaneers | 70.6% | 70%+ | — | VALIDATED | 1.42 | price not usable (stale/wide/unknown commission) | no |
-| 34 | americanfootball | Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | moneyline | Green Bay Packers | 70.2% | 70%+ | — | VALIDATED | 1.43 | price not usable (stale/wide/unknown commission) | no |
-| 35 | football | Getafe v Valencia | 2026-12-06T17:30 | double_chance | 1X | 68.8% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
-| 36 | football | Getafe v Valencia | 2026-12-06T17:30 | double_chance | 12 | 67.5% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.48 | no price | no |
-| 37 | football | Juventus v Udinese | 2026-12-06T17:00 | 1x2 | home | 66.1% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.51 | price not usable (stale/wide/unknown commission) | no |
-| 38 | americanfootball | Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | moneyline | Washington Commanders | 64.8% | 60%+ | — | VALIDATED | 1.54 | price not usable (stale/wide/unknown commission) | no |
-| 39 | americanfootball | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | moneyline | Philadelphia Eagles | 64.3% | 60%+ | — | VALIDATED | 1.56 | price not usable (stale/wide/unknown commission) | no |
-| 40 | football | Getafe v Valencia | 2026-12-06T17:30 | double_chance | X2 | 63.7% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.57 | no price | no |
+| 20 | football | Elversberg v VfB Stuttgart | 2026-12-06T16:30 | double_chance | X2 | 73.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 21 | football | Estoril v Vitória SC | 2026-12-06T18:00 | double_chance | 12 | 73.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 22 | americanfootball | Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | moneyline | Minnesota Vikings | 72.9% | 70%+ | — | VALIDATED | 1.37 | price not usable (stale/wide/unknown commission) | no |
+| 23 | football | Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | double_chance | 12 | 72.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 24 | americanfootball | Detroit Lions @ Atlanta Falcons | 2026-12-06T18:00 | moneyline | Detroit Lions | 72.7% | 70%+ | — | VALIDATED | 1.38 | price not usable (stale/wide/unknown commission) | no |
+| 25 | americanfootball | Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | moneyline | Seattle Seahawks | 72.6% | 70%+ | — | VALIDATED | 1.38 | price not usable (stale/wide/unknown commission) | no |
+| 26 | football | Marseille v Nice | 2026-12-06T19:45 | double_chance | 1X | 72.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
+| 27 | football | Estoril v Vitória SC | 2026-12-06T18:00 | double_chance | X2 | 72.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
+| 28 | football | Famalicão v Académico de Viseu | 2026-12-06T20:30 | double_chance | 12 | 71.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
+| 29 | americanfootball | San Francisco 49ers @ New York Giants | 2026-12-06T18:00 | moneyline | San Francisco 49ers | 71.3% | 70%+ | — | VALIDATED | 1.40 | price not usable (stale/wide/unknown commission) | no |
+| 30 | basketball | Los Angeles Clippers @ Minnesota Timberwolves | 2026-12-07T00:10 | moneyline | Minnesota Timberwolves | 70.8% | 70%+ | 1.4% | VALIDATED | 1.41 | price not usable (stale/wide/unknown commission) | no |
+| 31 | americanfootball | Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | moneyline | Tampa Bay Buccaneers | 70.6% | 70%+ | — | VALIDATED | 1.42 | price not usable (stale/wide/unknown commission) | no |
+| 32 | americanfootball | Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | moneyline | Green Bay Packers | 70.2% | 70%+ | — | VALIDATED | 1.43 | price not usable (stale/wide/unknown commission) | no |
+| 33 | football | Getafe v Valencia | 2026-12-06T17:30 | double_chance | 1X | 68.8% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
+| 34 | football | Getafe v Valencia | 2026-12-06T17:30 | double_chance | 12 | 67.5% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.48 | no price | no |
+| 35 | football | Juventus v Udinese | 2026-12-06T17:00 | 1x2 | home | 66.1% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.51 | price not usable (stale/wide/unknown commission) | no |
+| 36 | americanfootball | Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | moneyline | Washington Commanders | 64.8% | 60%+ | — | VALIDATED | 1.54 | price not usable (stale/wide/unknown commission) | no |
+| 37 | americanfootball | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | moneyline | Philadelphia Eagles | 64.3% | 60%+ | — | VALIDATED | 1.56 | price not usable (stale/wide/unknown commission) | no |
+| 38 | football | Getafe v Valencia | 2026-12-06T17:30 | double_chance | X2 | 63.7% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.57 | no price | no |
+| 39 | icehockey | Edmonton Oilers @ Chicago Blackhawks | 2026-12-07T00:10 | moneyline | Edmonton Oilers | 63.7% | 60%+ | — | PROVISIONAL | 1.57 | price not usable (stale/wide/unknown commission) | no |
+| 40 | americanfootball | Jacksonville Jaguars @ Chicago Bears | 2026-12-06T18:00 | moneyline | Chicago Bears | 60.0% | 60%+ | — | VALIDATED | 1.67 | price not usable (stale/wide/unknown commission) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -84,14 +84,12 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Tottenham Hotspur v Arsenal (2026-12-06T16:30) | double_chance: X2 | 75.4% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Marseille v Nice (2026-12-06T19:45) | double_chance: 12 | 75.3% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Cincinnati Bengals @ Cleveland Browns (2026-12-06T18:00) | moneyline: Cincinnati Bengals | 74.6% | 1.34 | — | PRICE_STALE, COMMISSION_UNKNOWN |
-| Rennes v Brest (2026-12-06T16:15) | double_chance: 12 | 74.4% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Elversberg v VfB Stuttgart (2026-12-06T16:30) | double_chance: X2 | 73.2% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Estoril v Vitória SC (2026-12-06T18:00) | double_chance: 12 | 73.1% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Carolina Panthers @ Minnesota Vikings (2026-12-06T21:25) | moneyline: Minnesota Vikings | 72.9% | 1.37 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Tottenham Hotspur v Arsenal (2026-12-06T16:30) | double_chance: 12 | 72.7% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Detroit Lions @ Atlanta Falcons (2026-12-06T18:00) | moneyline: Detroit Lions | 72.7% | 1.38 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Dallas Cowboys @ Seattle Seahawks (2026-12-08T01:15) | moneyline: Seattle Seahawks | 72.6% | 1.38 | — | COMMISSION_UNKNOWN |
-| Rennes v Brest (2026-12-06T16:15) | double_chance: 1X | 72.5% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Marseille v Nice (2026-12-06T19:45) | double_chance: 1X | 72.3% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Estoril v Vitória SC (2026-12-06T18:00) | double_chance: X2 | 72.0% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Famalicão v Académico de Viseu (2026-12-06T20:30) | double_chance: 12 | 71.6% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -102,7 +100,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 68 · PRICE_STALE 44 · NET_EV_NOT_POSITIVE 37 · P_BELOW_FLOOR 34 · NO_EXECUTABLE_PRICE 33 · COMMISSION_UNKNOWN 13
+ENGINE_STATUS_INELIGIBLE 62 · PRICE_STALE 44 · NET_EV_NOT_POSITIVE 35 · P_BELOW_FLOOR 31 · NO_EXECUTABLE_PRICE 30 · COMMISSION_UNKNOWN 13
 
 ## 4. Research predictions — not money eligible
 
@@ -122,7 +120,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Sevilla v Malaga (SP1) | 2026-12-07 | total_corners | under 10.5 | 71.1% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Famalicao v Academico Viseu (P1) | 2026-12-06 | total_corners | under 11.5 | 70.7% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Hibernian v Rangers (SC0) | 2026-12-07 | total_corners | over 8.5 | 70.6% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Rennes v Brest (F1) | 2026-12-06 | total_corners | over 8.5 | 70.5% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Tottenham v Arsenal (E0) | 2026-12-06 | total_corners | under 11.5 | 70.2% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Elversberg v Stuttgart (D1) | 2026-12-06 | total_corners | over 8.5 | 69.6% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Juventus v Udinese (I1) | 2026-12-06 | total_corners | under 11.5 | 67.5% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -139,14 +136,12 @@ _Model probabilities from research engines. Shown for information and to build a
 | Alverca v Moreirense (P1) | 2026-12-07 | total_corners | under 10.5 | 63.5% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Famalicao v Academico Viseu (P1) | 2026-12-06 | total_corners | over 8.5 | 63.3% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Hibernian v Rangers (SC0) | 2026-12-07 | total_corners | under 11.5 | 63.3% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Rennes v Brest (F1) | 2026-12-06 | total_corners | under 11.5 | 62.1% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Milan v Parma (I1) | 2026-12-06 | total_corners | under 9.5 | 61.0% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sevilla v Malaga (SP1) | 2026-12-07 | total_corners | under 9.5 | 60.5% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Alverca v Moreirense (P1) | 2026-12-07 | total_corners | over 8.5 | 60.4% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Famalicao v Academico Viseu (P1) | 2026-12-06 | total_corners | under 10.5 | 60.1% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Tottenham v Arsenal (E0) | 2026-12-06 | total_corners | under 10.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Fiorentina v Cagliari (I1) | 2026-12-07 | total_corners | over 8.5 | 59.9% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Rennes v Brest (F1) | 2026-12-06 | total_corners | over 9.5 | 59.7% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Marseille v Nice (F1) | 2026-12-06 | total_corners | over 8.5 | 59.7% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Hibernian v Rangers (SC0) | 2026-12-07 | total_corners | over 9.5 | 59.3% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Elversberg v Stuttgart (D1) | 2026-12-06 | total_corners | over 9.5 | 58.2% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -169,4 +164,3 @@ _Model probabilities from research engines. Shown for information and to build a
 | Alverca v Moreirense (P1) | 2026-12-07 | total_corners | under 9.5 | 51.8% | 1.93 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Famalicao v Academico Viseu (P1) | 2026-12-06 | total_corners | over 9.5 | 51.6% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Milan v Parma (I1) | 2026-12-06 | total_corners | over 8.5 | 51.5% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Rennes v Brest (F1) | 2026-12-06 | total_corners | under 10.5 | 51.4% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |

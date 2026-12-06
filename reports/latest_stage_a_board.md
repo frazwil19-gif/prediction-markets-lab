@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2026-12-06T16:14Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-06T16:16Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 94 · strong (P ≥ 70%): 34 on 23 events · strong by price status: PRICE_QUALITY_FAIL 14 · PRICE_UNAVAILABLE 20
+Predictions: 88 · strong (P ≥ 70%): 32 on 22 events · strong by price status: PRICE_QUALITY_FAIL 14 · PRICE_UNAVAILABLE 18
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -25,21 +25,19 @@ Predictions: 94 · strong (P ≥ 70%): 34 on 23 events · strong by price status
 | 17 | football | Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | double_chance | X2 | 75.4% | 75.4% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 18 | football | Marseille v Nice | 2026-12-06T19:45 | double_chance | 12 | 75.3% | 75.3% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 19 | americanfootball | Cincinnati Bengals @ Cleveland Browns | 2026-12-06T18:00 | moneyline | Cincinnati Bengals | 74.6% | 74.6% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
-| 20 | football | Rennes v Brest | 2026-12-06T16:15 | double_chance | 12 | 74.4% | 74.4% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 21 | football | Elversberg v VfB Stuttgart | 2026-12-06T16:30 | double_chance | X2 | 73.2% | 73.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 22 | football | Estoril v Vitória SC | 2026-12-06T18:00 | double_chance | 12 | 73.1% | 73.1% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 23 | americanfootball | Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | moneyline | Minnesota Vikings | 72.9% | 72.9% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
-| 24 | football | Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | double_chance | 12 | 72.7% | 72.7% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 25 | americanfootball | Detroit Lions @ Atlanta Falcons | 2026-12-06T18:00 | moneyline | Detroit Lions | 72.7% | 72.7% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
-| 26 | americanfootball | Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | moneyline | Seattle Seahawks | 72.6% | 72.6% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN | — | — |
-| 27 | football | Rennes v Brest | 2026-12-06T16:15 | double_chance | 1X | 72.5% | 72.5% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 28 | football | Marseille v Nice | 2026-12-06T19:45 | double_chance | 1X | 72.3% | 72.3% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 29 | football | Estoril v Vitória SC | 2026-12-06T18:00 | double_chance | X2 | 72.0% | 72.0% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 30 | football | Famalicão v Académico de Viseu | 2026-12-06T20:30 | double_chance | 12 | 71.6% | 71.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 31 | americanfootball | San Francisco 49ers @ New York Giants | 2026-12-06T18:00 | moneyline | San Francisco 49ers | 71.3% | 71.3% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
-| 32 | basketball | Los Angeles Clippers @ Minnesota Timberwolves | 2026-12-07T00:10 | moneyline | Minnesota Timberwolves | 70.8% | 70.8% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
-| 33 | americanfootball | Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | moneyline | Tampa Bay Buccaneers | 70.6% | 70.6% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
-| 34 | americanfootball | Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | moneyline | Green Bay Packers | 70.2% | 70.2% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
+| 20 | football | Elversberg v VfB Stuttgart | 2026-12-06T16:30 | double_chance | X2 | 73.2% | 73.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 21 | football | Estoril v Vitória SC | 2026-12-06T18:00 | double_chance | 12 | 73.1% | 73.1% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 22 | americanfootball | Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | moneyline | Minnesota Vikings | 72.9% | 72.9% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
+| 23 | football | Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | double_chance | 12 | 72.7% | 72.7% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 24 | americanfootball | Detroit Lions @ Atlanta Falcons | 2026-12-06T18:00 | moneyline | Detroit Lions | 72.7% | 72.7% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
+| 25 | americanfootball | Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | moneyline | Seattle Seahawks | 72.6% | 72.6% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN | — | — |
+| 26 | football | Marseille v Nice | 2026-12-06T19:45 | double_chance | 1X | 72.3% | 72.3% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 27 | football | Estoril v Vitória SC | 2026-12-06T18:00 | double_chance | X2 | 72.0% | 72.0% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 28 | football | Famalicão v Académico de Viseu | 2026-12-06T20:30 | double_chance | 12 | 71.6% | 71.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 29 | americanfootball | San Francisco 49ers @ New York Giants | 2026-12-06T18:00 | moneyline | San Francisco 49ers | 71.3% | 71.3% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
+| 30 | basketball | Los Angeles Clippers @ Minnesota Timberwolves | 2026-12-07T00:10 | moneyline | Minnesota Timberwolves | 70.8% | 70.8% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
+| 31 | americanfootball | Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | moneyline | Tampa Bay Buccaneers | 70.6% | 70.6% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
+| 32 | americanfootball | Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | moneyline | Green Bay Packers | 70.2% | 70.2% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 
 P = P current scan when one exists, else P first snapshot (football 1X2: normalised H/D/A triplet; raw kept in the ledger). Ranking uses P only.
 ⟳ = start time rescheduled since first observation (est-1: the current provider start is used).
