@@ -2,11 +2,9 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-> **SYSTEM DEGRADED: daily_scan: FAILED (last 2026-12-06T07:16:38.478520+00:00).** Predictions below may be incomplete or stale.
-
-Upcoming events: 36 · Valid predictions: 87 · Sports: americanfootball, basketball, football, icehockey
-Counts: >=70: 32 · >=75: 16 · >=80: 6 · >=85: 4 · >=90: 2 · >=95: 0
-Settled yesterday: 26 · System: **DEGRADED** · API credits (last observed): 381
+Upcoming events: 37 · Valid predictions: 94 · Sports: americanfootball, basketball, football, icehockey
+Counts: >=70: 34 · >=75: 18 · >=80: 7 · >=85: 4 · >=90: 2 · >=95: 0
+Settled yesterday: 26 · System: **HEALTHY** · API credits (last observed): 381
 
 ## Top predictions (P ≥ 80%)
 
@@ -17,29 +15,29 @@ Settled yesterday: 26 · System: **DEGRADED** · API credits (last observed): 38
 | football | Juventus v Udinese | 2026-12-06T17:00 | double_chance | 1X | 87.0% | 1.15 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.13 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | AC Milan v Parma | 2026-12-06T19:45 | double_chance | 12 | 85.1% | 1.17 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | basketball | Sacramento Kings @ Denver Nuggets | 2026-12-07T02:10 | moneyline | Denver Nuggets | 83.7% | 1.20 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.16 (odds_api:smarkets) | no | yes |
+| football | Hibernian v Rangers | 2026-12-07T20:00 | double_chance | X2 | 80.3% | 1.25 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.21 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Atlético Madrid v Real Betis | 2026-12-06T20:00 | double_chance | 1X | 80.2% | 1.25 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 
 ## Prospective evidence
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2031 | 783 | EARLY | 4 | 81.1% → 100.0% |
-| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 286 | 262 | EARLY | 0 | — → — |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2034 | 783 | EARLY | 4 | 81.1% → 100.0% |
+| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 287 | 262 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
 | nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 261 | 234 | EARLY | 33 | 84.0% → 90.9% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 205 | 148 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 70 | 42 | COLLECTING | 3 | 82.3% → 100.0% |
-| football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2031 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
+| football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2034 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
 ## System health
 
-- daily_scan: FAILED (last 2026-12-06T07:16:38.478520+00:00)
+- daily_scan: OK (last 2026-12-06T16:14:08.231365+00:00)
 - settlement: OK (last 2026-12-06T02:15:25.675737+00:00)
 - tennis_board: OK (last 2026-12-06T15:53:50.966904+00:00)
-- ci_tests: OK (last 2026-12-06T15:53:51.892933+00:00)
-- Warnings: daily_scan: FAILED (last 2026-12-06T07:16:38.478520+00:00)
+- ci_tests: OK (last 2026-12-06T16:14:09.075382+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 

@@ -1,4 +1,4 @@
-# Paper Performance Dashboard — 2026-12-06T15:53Z
+# Paper Performance Dashboard — 2026-12-06T16:14Z
 
 Paper only. Descriptive; no projections.
 

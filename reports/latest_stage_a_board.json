@@ -2,30 +2,32 @@
  "board_version": "stage-a-2",
  "product": "STAGE A PREDICTION BOARD (probability first; NOT a betting card)",
  "principle": "STRONG PREDICTION != VALID BET. Stage B (bet-selection) alone decides bets.",
- "generated_at": "2026-12-06T15:53:55.605297+00:00",
+ "generated_at": "2026-12-06T16:14:09.199484+00:00",
  "strong_prediction_min_probability": 0.7,
  "summary": {
-  "predictions": 87,
-  "strong_predictions": 32,
-  "strong_unique_events": 22,
+  "predictions": 94,
+  "strong_predictions": 34,
+  "strong_unique_events": 23,
   "strong_by_price_status": {
    "PRICE_QUALITY_FAIL": 14,
-   "PRICE_UNAVAILABLE": 18
+   "PRICE_UNAVAILABLE": 20
   },
   "all_by_price_status": {
-   "PRICE_QUALITY_FAIL": 57,
-   "PRICE_UNAVAILABLE": 30
+   "POOR_PAYOUT": 9,
+   "PRICE_QUALITY_FAIL": 48,
+   "PRICE_UNAVAILABLE": 33,
+   "PRICE_VALID": 4
   },
   "duplicate_prediction_rows_collapsed": 0,
   "strong_by_sport": {
    "americanfootball": 9,
    "basketball": 4,
-   "football": 19
+   "football": 21
   },
   "all_by_sport": {
    "americanfootball": 13,
    "basketball": 7,
-   "football": 61,
+   "football": 68,
    "icehockey": 6
   }
  },
@@ -261,6 +263,52 @@
    "rank": 5
   },
   {
+   "prediction_id": "f9d47749f75039ac",
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "event_key": "football|Scottish Premiership|Hibernian v Rangers|2026-12-07T20:00:00+00:00",
+   "event_name": "Hibernian v Rangers",
+   "event_start": "2026-12-07T20:00:00+00:00",
+   "event_start_original": "2026-12-07T20:00:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "double_chance",
+   "selection": "X2",
+   "probability": 0.802648,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "p_first_snapshot": 0.802648,
+   "p_current_scan": null,
+   "ledger_probability": 0.802648088413788,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1666.0",
+   "sigma": 0.006363,
+   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
+   "sigma_calibration": 0.006363,
+   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "80-84.9%",
+   "engine_id": "football_double_chance.derived_1x2",
+   "engine_version": "1",
+   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
+   "prediction_timestamp": "2026-12-06T16:14:02.829975+00:00",
+   "historical_support": "hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "PRICE_UNAVAILABLE",
+   "stage_a_label": "STRONG_PREDICTION_PRICE_UNAVAILABLE",
+   "financially_assessable": false,
+   "price_status_reasons": "NO_EXECUTABLE_PRICE",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 0,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 6
+  },
+  {
    "prediction_id": "fc553f4c9150857f",
    "sport": "football",
    "competition": "La Liga",
@@ -304,7 +352,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 6
+   "rank": 7
   },
   {
    "prediction_id": "0cc188059327eecb",
@@ -350,7 +398,7 @@
    "price_observed_at": "2026-12-05T15:53:21.413988+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 7
+   "rank": 8
   },
   {
    "prediction_id": "cada7142055a99a6",
@@ -396,7 +444,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 8
+   "rank": 9
   },
   {
    "prediction_id": "20b5b50b6ada789b",
@@ -442,7 +490,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 9
+   "rank": 10
   },
   {
    "prediction_id": "e7c50addac8254fb",
@@ -488,7 +536,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 10
+   "rank": 11
   },
   {
    "prediction_id": "122ae5d024042f91",
@@ -534,7 +582,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 11
+   "rank": 12
   },
   {
    "prediction_id": "0fa07b5c12a57896",
@@ -575,12 +623,58 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 12
+   "rank": 13
+  },
+  {
+   "prediction_id": "217a1783487cfc42",
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "event_key": "football|Scottish Premiership|Hibernian v Rangers|2026-12-07T20:00:00+00:00",
+   "event_name": "Hibernian v Rangers",
+   "event_start": "2026-12-07T20:00:00+00:00",
+   "event_start_original": "2026-12-07T20:00:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "double_chance",
+   "selection": "12",
+   "probability": 0.773043,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "p_first_snapshot": 0.773043,
+   "p_current_scan": null,
+   "ledger_probability": 0.7730426610468117,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1666.0",
+   "sigma": 0.003828,
+   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
+   "sigma_calibration": 0.003828,
+   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "75-79.9%",
+   "engine_id": "football_double_chance.derived_1x2",
+   "engine_version": "1",
+   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
+   "prediction_timestamp": "2026-12-06T16:14:02.829975+00:00",
+   "historical_support": "hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "PRICE_UNAVAILABLE",
+   "stage_a_label": "STRONG_PREDICTION_PRICE_UNAVAILABLE",
+   "financially_assessable": false,
+   "price_status_reasons": "NO_EXECUTABLE_PRICE",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 0,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 14
   },
   {
    "prediction_id": "aa5ae27293a1e591",
@@ -626,7 +720,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 13
+   "rank": 15
   },
   {
    "prediction_id": "0cbe326550ade73b",
@@ -672,7 +766,7 @@
    "price_observed_at": "2026-12-05T15:53:21.413988+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 14
+   "rank": 16
   },
   {
    "prediction_id": "4fb06909e9d051d1",
@@ -718,7 +812,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 15
+   "rank": 17
   },
   {
    "prediction_id": "aad7dda1afbff482",
@@ -764,7 +858,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 16
+   "rank": 18
   },
   {
    "prediction_id": "1ff813e34dd41b85",
@@ -810,7 +904,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 17
+   "rank": 19
   },
   {
    "prediction_id": "5b07960e72d603e4",
@@ -856,7 +950,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 18
+   "rank": 20
   },
   {
    "prediction_id": "356594947070a64d",
@@ -902,7 +996,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 19
+   "rank": 21
   },
   {
    "prediction_id": "e175f15e93af593e",
@@ -948,7 +1042,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 20
+   "rank": 22
   },
   {
    "prediction_id": "b3b53b152624e555",
@@ -994,7 +1088,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 21
+   "rank": 23
   },
   {
    "prediction_id": "de5041570fcc8169",
@@ -1040,7 +1134,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 22
+   "rank": 24
   },
   {
    "prediction_id": "d136f28b34ecf4a4",
@@ -1086,7 +1180,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 23
+   "rank": 25
   },
   {
    "prediction_id": "34ca7e0757d67c66",
@@ -1132,7 +1226,7 @@
    "price_observed_at": "2026-12-06T15:53:54.064567+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 24
+   "rank": 26
   },
   {
    "prediction_id": "da4a19bbf876cd39",
@@ -1178,7 +1272,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 25
+   "rank": 27
   },
   {
    "prediction_id": "8fef5403ca0be045",
@@ -1224,7 +1318,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 26
+   "rank": 28
   },
   {
    "prediction_id": "13bc8aee5b0e0a0f",
@@ -1270,7 +1364,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 27
+   "rank": 29
   },
   {
    "prediction_id": "f5d2c4239403ae13",
@@ -1316,7 +1410,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 28
+   "rank": 30
   },
   {
    "prediction_id": "7492b56d6653ae48",
@@ -1362,7 +1456,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 29
+   "rank": 31
   },
   {
    "prediction_id": "bd28d9e0de933b0d",
@@ -1408,7 +1502,7 @@
    "price_observed_at": "2026-12-05T15:53:21.413988+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 30
+   "rank": 32
   },
   {
    "prediction_id": "98dd5d1f7dc17f2a",
@@ -1454,7 +1548,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 31
+   "rank": 33
   },
   {
    "prediction_id": "9cb8f620de60c22b",
@@ -1500,7 +1594,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 32
+   "rank": 34
   },
   {
    "prediction_id": "4ad51df3cf81435b",
@@ -1546,7 +1640,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 33
+   "rank": 35
   },
   {
    "prediction_id": "2fda1cec59175dc4",
@@ -1592,7 +1686,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 34
+   "rank": 36
   },
   {
    "prediction_id": "9df2eaf7b80af2d9",
@@ -1633,12 +1727,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 35
+   "rank": 37
   },
   {
    "prediction_id": "ea41fcd9ad0bb3db",
@@ -1684,7 +1778,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 36
+   "rank": 38
   },
   {
    "prediction_id": "366f8e92f48ee691",
@@ -1730,7 +1824,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 37
+   "rank": 39
   },
   {
    "prediction_id": "65cfd009b13b338f",
@@ -1776,7 +1870,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 38
+   "rank": 40
   },
   {
    "prediction_id": "1c6918472e7dc34b",
@@ -1822,7 +1916,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 39
+   "rank": 41
   },
   {
    "prediction_id": "322eaedca10b7eea",
@@ -1868,7 +1962,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 40
+   "rank": 42
   },
   {
    "prediction_id": "2646c66111b9d101",
@@ -1909,12 +2003,58 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 41
+   "rank": 43
+  },
+  {
+   "prediction_id": "5205ce140c91c763",
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "event_key": "football|Scottish Premiership|Hibernian v Rangers|2026-12-07T20:00:00+00:00",
+   "event_name": "Hibernian v Rangers",
+   "event_start": "2026-12-07T20:00:00+00:00",
+   "event_start_original": "2026-12-07T20:00:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "over_under_2_5",
+   "selection": "over",
+   "probability": 0.589744,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "p_first_snapshot": 0.589744,
+   "p_current_scan": null,
+   "ledger_probability": 0.5897435897435896,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1666.0",
+   "sigma": null,
+   "sigma_method": "NOT_ESTIMATED",
+   "sigma_calibration": null,
+   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=4640; holdout DONE; >=80% coverage 0.001; good | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "55-59.9%",
+   "engine_id": "football_ou25.market",
+   "engine_version": "1",
+   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
+   "prediction_timestamp": "2026-12-06T16:14:02.829975+00:00",
+   "historical_support": "hist n=4640; holdout DONE; >=80% coverage 0.001; good | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "PRICE_QUALITY_FAIL",
+   "stage_a_label": "PRICE_QUALITY_FAIL",
+   "financially_assessable": false,
+   "price_status_reasons": "COMMISSION_UNKNOWN",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 2,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 44
   },
   {
    "prediction_id": "772a23b6c0225e00",
@@ -1960,7 +2100,53 @@
    "price_observed_at": "2026-12-05T15:53:21.413988+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 42
+   "rank": 45
+  },
+  {
+   "prediction_id": "ca66b6c4e11e8118",
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "event_key": "football|Scottish Premiership|Hibernian v Rangers|2026-12-07T20:00:00+00:00",
+   "event_name": "Hibernian v Rangers",
+   "event_start": "2026-12-07T20:00:00+00:00",
+   "event_start_original": "2026-12-07T20:00:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "1x2",
+   "selection": "away",
+   "probability": 0.575691,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "p_first_snapshot": 0.575691,
+   "p_current_scan": null,
+   "ledger_probability": 0.5742349829996222,
+   "normalisation": "TRIPLET_NORMALISED",
+   "minutes_to_event_at_prediction": "1666.0",
+   "sigma": 0.012567,
+   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
+   "sigma_calibration": 0.012567,
+   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "55-59.9%",
+   "engine_id": "football_1x2.market_consensus",
+   "engine_version": "1",
+   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
+   "prediction_timestamp": "2026-12-06T16:14:02.829975+00:00",
+   "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "coral",
+   "best_clean_odds": 1.67,
+   "best_clean_net_ev": -0.041028,
+   "n_quotes_latest": 2,
+   "n_clean_quotes_latest": 2,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 46
   },
   {
    "prediction_id": "5f7bc4a2a6b8e2b8",
@@ -2006,7 +2192,7 @@
    "price_observed_at": "2026-12-05T15:53:21.413988+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 43
+   "rank": 47
   },
   {
    "prediction_id": "9c351eda85fc5f8a",
@@ -2052,7 +2238,7 @@
    "price_observed_at": "2026-12-05T15:53:21.413988+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 44
+   "rank": 48
   },
   {
    "prediction_id": "a9c8012016867ddb",
@@ -2098,7 +2284,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 45
+   "rank": 49
   },
   {
    "prediction_id": "2f4eb6c8d0e69dac",
@@ -2144,7 +2330,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 46
+   "rank": 50
   },
   {
    "prediction_id": "c67595f2c5dd0325",
@@ -2190,7 +2376,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 47
+   "rank": 51
   },
   {
    "prediction_id": "839cf359eff4a77a",
@@ -2236,7 +2422,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 48
+   "rank": 52
   },
   {
    "prediction_id": "b57c67f770a2aa58",
@@ -2282,7 +2468,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 49
+   "rank": 53
   },
   {
    "prediction_id": "a8cd03c6eaa72fc3",
@@ -2328,7 +2514,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 50
+   "rank": 54
   },
   {
    "prediction_id": "8b8161fe23a115f2",
@@ -2374,7 +2560,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 51
+   "rank": 55
   },
   {
    "prediction_id": "465ef645b0ccc559",
@@ -2420,7 +2606,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 52
+   "rank": 56
   },
   {
    "prediction_id": "aa9965405ff55536",
@@ -2466,7 +2652,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 53
+   "rank": 57
   },
   {
    "prediction_id": "50c184d561ed419c",
@@ -2512,7 +2698,7 @@
    "price_observed_at": "2026-12-05T15:53:22.841606+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 54
+   "rank": 58
   },
   {
    "prediction_id": "6133e160f0998001",
@@ -2558,7 +2744,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 55
+   "rank": 59
   },
   {
    "prediction_id": "a842a23efc3854b9",
@@ -2592,19 +2778,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS D1 (Tier 1; recorded as shadow until verified): V2-18 EXPAND NOW; V2-19 approved; paper after first-row PASS",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "betfair",
+   "best_clean_odds": 2.18,
+   "best_clean_net_ev": -0.030148,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 56
+   "rank": 60
   },
   {
    "prediction_id": "70e0601fdc7d5c33",
@@ -2638,19 +2824,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=4640; holdout DONE; >=80% coverage 0.001; good | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "grosvenor",
+   "best_clean_odds": 1.85,
+   "best_clean_net_ev": -0.045635,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 57
+   "rank": 61
   },
   {
    "prediction_id": "6dafc65af2584ea0",
@@ -2696,7 +2882,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 58
+   "rank": 62
   },
   {
    "prediction_id": "3f11849124348ec9",
@@ -2733,16 +2919,16 @@
    "price_status": "PRICE_QUALITY_FAIL",
    "stage_a_label": "PRICE_QUALITY_FAIL",
    "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
+   "price_status_reasons": "COMMISSION_UNKNOWN",
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 59
+   "rank": 63
   },
   {
    "prediction_id": "ec4ad3098cf1ecfa",
@@ -2776,19 +2962,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS F1 (Tier 1; recorded as shadow until verified): V2-18 grade A; was excluded only by the 425 planning cap. Paper APPROVED by Fraser 2026-10-01 (final football coverage approval) pending its own first-row PASS",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "betfair",
+   "best_clean_odds": 2.12,
+   "best_clean_net_ev": -0.03946,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 60
+   "rank": 64
   },
   {
    "prediction_id": "6309d2fd57f64078",
@@ -2829,12 +3015,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 61
+   "rank": 65
   },
   {
    "prediction_id": "5de964c01592e48b",
@@ -2868,19 +3054,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS F1 (Tier 1; recorded as shadow until verified): V2-18 grade A; was excluded only by the 425 planning cap. Paper APPROVED by Fraser 2026-10-01 (final football coverage approval) pending its own first-row PASS",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.97,
+   "best_clean_net_ev": -0.046481,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 62
+   "rank": 66
   },
   {
    "prediction_id": "7423ebef57fd071c",
@@ -2921,12 +3107,58 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 63
+   "rank": 67
+  },
+  {
+   "prediction_id": "12cad9e75e301ec7",
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "event_key": "football|Scottish Premiership|Hibernian v Rangers|2026-12-07T20:00:00+00:00",
+   "event_name": "Hibernian v Rangers",
+   "event_start": "2026-12-07T20:00:00+00:00",
+   "event_start_original": "2026-12-07T20:00:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "double_chance",
+   "selection": "1X",
+   "probability": 0.424309,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "p_first_snapshot": 0.424309,
+   "p_current_scan": null,
+   "ledger_probability": 0.4243092505394001,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1666.0",
+   "sigma": 0.010008,
+   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
+   "sigma_calibration": 0.010008,
+   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "<50%",
+   "engine_id": "football_double_chance.derived_1x2",
+   "engine_version": "1",
+   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
+   "prediction_timestamp": "2026-12-06T16:14:02.829975+00:00",
+   "historical_support": "hist n=5897; holdout SEALED, NOT OPENED (2026/27 Aug-Dec; opens >= 2027-01-03); >=80% coverage 0.315; slope 1.09 val / 0.95 conf (CIs incl. 1); >=80% 86.3->87.1; >=90% 92.8->95.0 (under-confident at top, reported not corrected); live estimator football_double_chance.derived_1x2@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "PRICE_UNAVAILABLE",
+   "stage_a_label": "PRICE_UNAVAILABLE",
+   "financially_assessable": false,
+   "price_status_reasons": "NO_EXECUTABLE_PRICE",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 0,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 68
   },
   {
    "prediction_id": "12b05274401f651b",
@@ -2972,7 +3204,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 64
+   "rank": 69
   },
   {
    "prediction_id": "c2da67859d271427",
@@ -3013,12 +3245,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 65
+   "rank": 70
   },
   {
    "prediction_id": "79112972e7c54ebf",
@@ -3064,7 +3296,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 66
+   "rank": 71
   },
   {
    "prediction_id": "ee5a9698949b7b88",
@@ -3105,12 +3337,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 67
+   "rank": 72
   },
   {
    "prediction_id": "ee8426cc4d2dc148",
@@ -3151,12 +3383,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 68
+   "rank": 73
   },
   {
    "prediction_id": "0951c429f988659e",
@@ -3197,12 +3429,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 69
+   "rank": 74
   },
   {
    "prediction_id": "9aca9138556ba8fb",
@@ -3243,12 +3475,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 70
+   "rank": 75
   },
   {
    "prediction_id": "4909a96492ef57c1",
@@ -3282,19 +3514,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS F1 (Tier 1; recorded as shadow until verified): V2-18 grade A; was excluded only by the 425 planning cap. Paper APPROVED by Fraser 2026-10-01 (final football coverage approval) pending its own first-row PASS",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "PRICE_VALID",
+   "stage_a_label": "PRICE_VALID",
+   "financially_assessable": true,
+   "price_status_reasons": "",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 3.7,
+   "best_clean_net_ev": 0.002866,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 71
+   "rank": 76
   },
   {
    "prediction_id": "0c08d5171c6a2bca",
@@ -3328,19 +3560,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS F1 (Tier 1; recorded as shadow until verified): V2-18 grade A; was excluded only by the 425 planning cap. Paper APPROVED by Fraser 2026-10-01 (final football coverage approval) pending its own first-row PASS",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "PRICE_VALID",
+   "stage_a_label": "PRICE_VALID",
+   "financially_assessable": true,
+   "price_status_reasons": "",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 4.0,
+   "best_clean_net_ev": 0.014205,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 72
+   "rank": 77
   },
   {
    "prediction_id": "20465f3a8c4f518b",
@@ -3377,16 +3609,16 @@
    "price_status": "PRICE_QUALITY_FAIL",
    "stage_a_label": "PRICE_QUALITY_FAIL",
    "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
+   "price_status_reasons": "COMMISSION_UNKNOWN",
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 73
+   "rank": 78
   },
   {
    "prediction_id": "7c487c8cbb1bf6e2",
@@ -3427,12 +3659,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 74
+   "rank": 79
   },
   {
    "prediction_id": "e004edd529030c6c",
@@ -3469,16 +3701,16 @@
    "price_status": "PRICE_QUALITY_FAIL",
    "stage_a_label": "PRICE_QUALITY_FAIL",
    "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
+   "price_status_reasons": "COMMISSION_UNKNOWN",
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 75
+   "rank": 80
   },
   {
    "prediction_id": "93b6477d98259edb",
@@ -3512,19 +3744,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS F1 (Tier 1; recorded as shadow until verified): V2-18 grade A; was excluded only by the 425 planning cap. Paper APPROVED by Fraser 2026-10-01 (final football coverage approval) pending its own first-row PASS",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "betfair",
+   "best_clean_odds": 3.95,
+   "best_clean_net_ev": -0.038485,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 76
+   "rank": 81
   },
   {
    "prediction_id": "14bedf3e1dbbadf1",
@@ -3558,19 +3790,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS F1 (Tier 1; recorded as shadow until verified): V2-18 grade A; was excluded only by the 425 planning cap. Paper APPROVED by Fraser 2026-10-01 (final football coverage approval) pending its own first-row PASS",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "betfair",
+   "best_clean_odds": 3.8,
+   "best_clean_net_ev": -0.04403,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 77
+   "rank": 82
   },
   {
    "prediction_id": "a64717f40f120fb9",
@@ -3604,19 +3836,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS E0 (Tier 1; recorded as shadow until verified): Gate1 + V2-18 reference",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "PRICE_VALID",
+   "stage_a_label": "PRICE_VALID",
+   "financially_assessable": true,
+   "price_status_reasons": "",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 4.5,
+   "best_clean_net_ev": 0.020857,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 78
+   "rank": 83
   },
   {
    "prediction_id": "2c6a4e488c379c09",
@@ -3657,12 +3889,58 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 79
+   "rank": 84
+  },
+  {
+   "prediction_id": "b77b0fbc822af2b3",
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "event_key": "football|Scottish Premiership|Hibernian v Rangers|2026-12-07T20:00:00+00:00",
+   "event_name": "Hibernian v Rangers",
+   "event_start": "2026-12-07T20:00:00+00:00",
+   "event_start_original": "2026-12-07T20:00:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "1x2",
+   "selection": "draw",
+   "probability": 0.226957,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "p_first_snapshot": 0.226957,
+   "p_current_scan": null,
+   "ledger_probability": 0.2263834251245738,
+   "normalisation": "TRIPLET_NORMALISED",
+   "minutes_to_event_at_prediction": "1666.0",
+   "sigma": 0.001813,
+   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
+   "sigma_calibration": 0.001813,
+   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "<50%",
+   "engine_id": "football_1x2.market_consensus",
+   "engine_version": "1",
+   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
+   "prediction_timestamp": "2026-12-06T16:14:02.829975+00:00",
+   "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "betfair",
+   "best_clean_odds": 4.4,
+   "best_clean_net_ev": -0.042398,
+   "n_quotes_latest": 2,
+   "n_clean_quotes_latest": 2,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 85
   },
   {
    "prediction_id": "92be7e4d670cc766",
@@ -3708,7 +3986,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 80
+   "rank": 86
   },
   {
    "prediction_id": "fc1b93eb2b87efb1",
@@ -3742,19 +4020,19 @@
    "prediction_timestamp": "2026-12-05T07:16:23.201346+00:00",
    "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS D1 (Tier 1; recorded as shadow until verified): V2-18 EXPAND NOW; V2-19 approved; paper after first-row PASS",
    "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "betfair",
+   "best_clean_odds": 4.1,
+   "best_clean_net_ev": -0.051797,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 81
+   "rank": 87
   },
   {
    "prediction_id": "3476d9a499810322",
@@ -3795,12 +4073,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 82
+   "rank": 88
   },
   {
    "prediction_id": "cea24b0add72a6ad",
@@ -3841,12 +4119,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 83
+   "rank": 89
   },
   {
    "prediction_id": "1510ae5e3d64a947",
@@ -3887,12 +4165,58 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 84
+   "rank": 90
+  },
+  {
+   "prediction_id": "17693bd24860948d",
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "event_key": "football|Scottish Premiership|Hibernian v Rangers|2026-12-07T20:00:00+00:00",
+   "event_name": "Hibernian v Rangers",
+   "event_start": "2026-12-07T20:00:00+00:00",
+   "event_start_original": "2026-12-07T20:00:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "1x2",
+   "selection": "home",
+   "probability": 0.197352,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "p_first_snapshot": 0.197352,
+   "p_current_scan": null,
+   "ledger_probability": 0.19685286188953674,
+   "normalisation": "TRIPLET_NORMALISED",
+   "minutes_to_event_at_prediction": "1666.0",
+   "sigma": 0.001813,
+   "sigma_method": "HIST_BAND_CLUSTERED_SE (closing estimator; live-timing bias excluded)",
+   "sigma_calibration": 0.001813,
+   "calibration_status": "LEAGUE_SHADOW_NOT_TRANSFERRED (hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "<50%",
+   "engine_id": "football_1x2.market_consensus",
+   "engine_version": "1",
+   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
+   "prediction_timestamp": "2026-12-06T16:14:02.829975+00:00",
+   "historical_support": "hist n=5776; holdout DONE (2024/25); >=80% coverage 0.033; slope 1.06-1.09 (slightly flat); de-vig study verdict C; live estimator football_1x2.market_consensus@1-live (calibration transfer NOT_ASSUMED) | PENDING FIRST-ROW PASS SC0 (Tier 1; recorded as shadow until verified): V2-18 reference",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "PRICE_VALID",
+   "stage_a_label": "PRICE_VALID",
+   "financially_assessable": true,
+   "price_status_reasons": "",
+   "best_clean_source": "betfair",
+   "best_clean_odds": 5.4,
+   "best_clean_net_ev": 0.019698,
+   "n_quotes_latest": 2,
+   "n_clean_quotes_latest": 2,
+   "price_observed_at": "2026-12-06T16:14:02.829975+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 91
   },
   {
    "prediction_id": "4152a4f04a3374f5",
@@ -3933,12 +4257,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 85
+   "rank": 92
   },
   {
    "prediction_id": "d5d3a8245b2b52fb",
@@ -3979,12 +4303,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 86
+   "rank": 93
   },
   {
    "prediction_id": "ac46b5e4970a854e",
@@ -4025,12 +4349,12 @@
    "best_clean_source": "",
    "best_clean_odds": null,
    "best_clean_net_ev": null,
-   "n_quotes_latest": 2,
+   "n_quotes_latest": 1,
    "n_clean_quotes_latest": 0,
    "price_observed_at": "2026-12-05T07:16:23.201346+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 87
+   "rank": 94
   }
  ]
 }

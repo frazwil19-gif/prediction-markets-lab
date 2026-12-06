@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-06T15:53Z · events scanned 36 · valid predictions 87 · high-P (≥70%) 32 · priced 43 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 87 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-06T16:14Z · events scanned 37 · valid predictions 94 · high-P (≥70%) 34 · priced 48 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 94 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 61 · PRICE_STALE 56 · NET_EV_NOT_POSITIVE 36 · P_BELOW_FLOOR 30 · NO_EXECUTABLE_PRICE 30 · COMMISSION_UNKNOWN 14
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 68 · PRICE_STALE 44 · NET_EV_NOT_POSITIVE 37 · P_BELOW_FLOOR 34 · NO_EXECUTABLE_PRICE 33 · COMMISSION_UNKNOWN 13
 
 ## Candidates (latest run, best price per prediction)
 
@@ -17,6 +17,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 61 · PRICE_STALE 56 · NET_
 | Juventus v Udinese | 2026-12-06T17:00 | 1X | 87.0% | 1.15 | — | — | — | REJECT |
 | AC Milan v Parma | 2026-12-06T19:45 | 12 | 85.1% | 1.17 | — | — | — | REJECT |
 | Sacramento Kings @ Denver Nuggets | 2026-12-07T02:10 | Denver Nuggets | 83.7% | 1.20 | 1.16 (smarkets) | 86.4% | -3.2% | REJECT |
+| Hibernian v Rangers | 2026-12-07T20:00 | X2 | 80.3% | 1.25 | — | — | — | REJECT |
 | Atlético Madrid v Real Betis | 2026-12-06T20:00 | 1X | 80.2% | 1.25 | — | — | — | REJECT |
 | Washington Wizards @ New York Knicks | 2026-12-06T23:10 | New York Knicks | 79.8% | 1.25 | 1.21 (smarkets) | 82.9% | -3.8% | REJECT |
 | Juventus v Udinese | 2026-12-06T17:00 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
@@ -24,6 +25,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 61 · PRICE_STALE 56 · NET_
 | Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | Buffalo Bills | 78.7% | 1.27 | 1.25 (matchbook) | — | — | REJECT |
 | Elversberg v VfB Stuttgart | 2026-12-06T16:30 | 12 | 77.8% | 1.28 | — | — | — | REJECT |
 | AC Milan v Parma | 2026-12-06T19:45 | home | 77.5% | 1.29 | 1.26 (smarkets) | 79.7% | -2.8% | REJECT |
+| Hibernian v Rangers | 2026-12-07T20:00 | 12 | 77.3% | 1.29 | — | — | — | REJECT |
 | Famalicão v Académico de Viseu | 2026-12-06T20:30 | 1X | 75.8% | 1.32 | — | — | — | REJECT |
 | Phoenix Suns @ Houston Rockets | 2026-12-06T20:40 | Houston Rockets | 75.8% | 1.32 | 1.26 (smarkets) | 79.7% | -4.9% | REJECT |
 | Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | X2 | 75.4% | 1.33 | — | — | — | REJECT |
@@ -50,8 +52,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 61 · PRICE_STALE 56 · NET_
 | Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | Washington Commanders | 64.8% | 1.54 | 1.51 (matchbook) | — | — | REJECT |
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | Philadelphia Eagles | 64.3% | 1.56 | 1.53 (matchbook) | — | — | REJECT |
 | Getafe v Valencia | 2026-12-06T17:30 | X2 | 63.7% | 1.57 | — | — | — | REJECT |
-| Edmonton Oilers @ Chicago Blackhawks | 2026-12-07T00:10 | Edmonton Oilers | 63.7% | 1.57 | 1.50 (williamhill) | 66.7% | -4.5% | REJECT |
-| Jacksonville Jaguars @ Chicago Bears | 2026-12-06T18:00 | Chicago Bears | 60.0% | 1.67 | 1.62 (smarkets) | 62.2% | -3.5% | REJECT |
 
 ## Paper results (all time)
 
