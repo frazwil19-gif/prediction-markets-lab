@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-06T03:23Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-06T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -66,37 +66,37 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Event | Selection | P | Fair odds | Best clean price | Why no bet |
 |---|---|---|---|---|---|
 | AC Milan v Parma (2026-12-06T19:45) | double_chance: 1X | 92.3% | 1.08 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Miami Dolphins @ Denver Broncos (2026-12-06T21:05) | moneyline: Denver Broncos | 90.7% | 1.10 | — | COMMISSION_UNKNOWN |
+| Miami Dolphins @ Denver Broncos (2026-12-06T21:05) | moneyline: Denver Broncos | 90.7% | 1.10 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Ajax v FC Utrecht (2026-12-06T13:30) | double_chance: 1X | 87.1% | 1.15 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Juventus v Udinese (2026-12-06T17:00) | double_chance: 1X | 87.0% | 1.15 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | AC Milan v Parma (2026-12-06T19:45) | double_chance: 12 | 85.1% | 1.17 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Sacramento Kings @ Denver Nuggets (2026-12-07T02:10) | moneyline: Denver Nuggets | 83.7% | 1.20 | — | NET_EV_NOT_POSITIVE |
+| Sacramento Kings @ Denver Nuggets (2026-12-07T02:10) | moneyline: Denver Nuggets | 83.7% | 1.20 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 | Ajax v FC Utrecht (2026-12-06T13:30) | double_chance: 12 | 83.7% | 1.20 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Athletic Bilbao v Real Madrid (2026-12-06T15:15) | double_chance: X2 | 81.5% | 1.23 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | FC Schalke 04 v Borussia Dortmund (2026-12-06T14:30) | double_chance: X2 | 80.5% | 1.24 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Heerenveen v SC Cambuur (2026-12-06T11:15) | double_chance: 1X | 80.4% | 1.24 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Go Ahead Eagles v FC Twente Enschede (2026-12-06T13:30) | double_chance: X2 | 80.3% | 1.25 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Atlético Madrid v Real Betis (2026-12-06T20:00) | double_chance: 1X | 80.2% | 1.25 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Washington Wizards @ New York Knicks (2026-12-06T23:10) | moneyline: New York Knicks | 79.8% | 1.25 | — | NET_EV_NOT_POSITIVE |
+| Washington Wizards @ New York Knicks (2026-12-06T23:10) | moneyline: New York Knicks | 79.8% | 1.25 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 | Heerenveen v SC Cambuur (2026-12-06T11:15) | double_chance: 12 | 79.5% | 1.26 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Athletic Bilbao v Real Madrid (2026-12-06T15:15) | double_chance: 12 | 79.4% | 1.26 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Burnley v Preston North End (2026-12-06T12:00) | double_chance: 1X | 79.3% | 1.26 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Juventus v Udinese (2026-12-06T17:00) | double_chance: 12 | 79.0% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Go Ahead Eagles v FC Twente Enschede (2026-12-06T13:30) | double_chance: 12 | 78.9% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Atlético Madrid v Real Betis (2026-12-06T20:00) | double_chance: 12 | 78.9% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Buffalo Bills @ New England Patriots (2026-12-06T21:25) | moneyline: Buffalo Bills | 78.7% | 1.27 | — | COMMISSION_UNKNOWN |
+| Buffalo Bills @ New England Patriots (2026-12-06T21:25) | moneyline: Buffalo Bills | 78.7% | 1.27 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Newcastle United v Sunderland (2026-12-06T14:00) | double_chance: 1X | 78.7% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Elversberg v VfB Stuttgart (2026-12-06T16:30) | double_chance: 12 | 77.8% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | FC Schalke 04 v Borussia Dortmund (2026-12-06T14:30) | double_chance: 12 | 77.5% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | AC Milan v Parma (2026-12-06T19:45) | 1x2: home | 77.4% | 1.29 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | Burnley v Preston North End (2026-12-06T12:00) | double_chance: 12 | 76.7% | 1.30 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Famalicão v Académico de Viseu (2026-12-06T20:30) | double_chance: 1X | 75.8% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Phoenix Suns @ Houston Rockets (2026-12-06T20:40) | moneyline: Houston Rockets | 75.8% | 1.32 | — | NET_EV_NOT_POSITIVE |
+| Phoenix Suns @ Houston Rockets (2026-12-06T20:40) | moneyline: Houston Rockets | 75.8% | 1.32 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 | Lazio v Atalanta BC (2026-12-06T14:00) | double_chance: 12 | 75.5% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Tottenham Hotspur v Arsenal (2026-12-06T16:30) | double_chance: X2 | 75.4% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Marseille v Nice (2026-12-06T19:45) | double_chance: 12 | 75.3% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | CA Osasuna v Elche CF (2026-12-06T13:00) | double_chance: 1X | 74.8% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Cincinnati Bengals @ Cleveland Browns (2026-12-06T18:00) | moneyline: Cincinnati Bengals | 74.6% | 1.34 | — | COMMISSION_UNKNOWN |
+| Cincinnati Bengals @ Cleveland Browns (2026-12-06T18:00) | moneyline: Cincinnati Bengals | 74.6% | 1.34 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Troyes v Lyon (2026-12-06T14:00) | double_chance: X2 | 74.5% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Rennes v Brest (2026-12-06T16:15) | double_chance: 12 | 74.4% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Newcastle United v Sunderland (2026-12-06T14:00) | double_chance: 12 | 74.2% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -104,9 +104,9 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | ADO Den Haag v Excelsior (2026-12-06T15:45) | double_chance: 12 | 73.6% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Elversberg v VfB Stuttgart (2026-12-06T16:30) | double_chance: X2 | 73.2% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Estoril v Vitória SC (2026-12-06T18:00) | double_chance: 12 | 73.1% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Carolina Panthers @ Minnesota Vikings (2026-12-06T21:25) | moneyline: Minnesota Vikings | 72.9% | 1.37 | — | COMMISSION_UNKNOWN |
+| Carolina Panthers @ Minnesota Vikings (2026-12-06T21:25) | moneyline: Minnesota Vikings | 72.9% | 1.37 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Tottenham Hotspur v Arsenal (2026-12-06T16:30) | double_chance: 12 | 72.7% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Detroit Lions @ Atlanta Falcons (2026-12-06T18:00) | moneyline: Detroit Lions | 72.7% | 1.38 | — | COMMISSION_UNKNOWN |
+| Detroit Lions @ Atlanta Falcons (2026-12-06T18:00) | moneyline: Detroit Lions | 72.7% | 1.38 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Rennes v Brest (2026-12-06T16:15) | double_chance: 1X | 72.5% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | CA Osasuna v Elche CF (2026-12-06T13:00) | double_chance: 12 | 72.4% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Lazio v Atalanta BC (2026-12-06T14:00) | double_chance: 1X | 72.4% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -116,17 +116,17 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Everton v Fulham (2026-12-06T14:00) | double_chance: 12 | 71.8% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Famalicão v Académico de Viseu (2026-12-06T20:30) | double_chance: 12 | 71.6% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Rio Ave FC v Casa Pia (2026-12-06T15:30) | double_chance: 12 | 71.6% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| San Francisco 49ers @ New York Giants (2026-12-06T18:00) | moneyline: San Francisco 49ers | 71.3% | 1.40 | — | NET_EV_NOT_POSITIVE |
+| San Francisco 49ers @ New York Giants (2026-12-06T18:00) | moneyline: San Francisco 49ers | 71.3% | 1.40 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 | CF Estrela v Gil Vicente (2026-12-06T15:30) | double_chance: 12 | 70.8% | 1.41 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Ajax v FC Utrecht (2026-12-06T13:30) | 1x2: home | 70.8% | 1.41 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
-| Los Angeles Clippers @ Minnesota Timberwolves (2026-12-07T00:10) | moneyline: Minnesota Timberwolves | 70.8% | 1.41 | — | NET_EV_NOT_POSITIVE |
-| Los Angeles Chargers @ Tampa Bay Buccaneers (2026-12-06T18:00) | moneyline: Tampa Bay Buccaneers | 70.6% | 1.42 | — | COMMISSION_UNKNOWN |
+| Los Angeles Clippers @ Minnesota Timberwolves (2026-12-07T00:10) | moneyline: Minnesota Timberwolves | 70.8% | 1.41 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
+| Los Angeles Chargers @ Tampa Bay Buccaneers (2026-12-06T18:00) | moneyline: Tampa Bay Buccaneers | 70.6% | 1.42 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Rio Ave FC v Casa Pia (2026-12-06T15:30) | double_chance: 1X | 70.3% | 1.42 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Green Bay Packers @ New Orleans Saints (2026-12-06T18:00) | moneyline: Green Bay Packers | 70.2% | 1.43 | — | NET_EV_NOT_POSITIVE |
+| Green Bay Packers @ New Orleans Saints (2026-12-06T18:00) | moneyline: Green Bay Packers | 70.2% | 1.43 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 154 · PRICE_STALE 79 · NO_EXECUTABLE_PRICE 75 · P_BELOW_FLOOR 75 · NET_EV_NOT_POSITIVE 67 · COMMISSION_UNKNOWN 23
+ENGINE_STATUS_INELIGIBLE 154 · PRICE_STALE 104 · NO_EXECUTABLE_PRICE 75 · P_BELOW_FLOOR 75 · NET_EV_NOT_POSITIVE 67 · COMMISSION_UNKNOWN 23
 
 ## 4. Research predictions — not money eligible
 
