@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-06T07:16Z · events scanned 50 · valid predictions 179 · high-P (≥70%) 58 · priced 81 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 179 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-06T15:53Z · events scanned 36 · valid predictions 87 · high-P (≥70%) 32 · priced 43 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 87 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 154 · PRICE_STALE 104 · P_BELOW_FLOOR 75 · NO_EXECUTABLE_PRICE 75 · NET_EV_NOT_POSITIVE 67 · COMMISSION_UNKNOWN 23
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 61 · PRICE_STALE 56 · NET_EV_NOT_POSITIVE 36 · P_BELOW_FLOOR 30 · NO_EXECUTABLE_PRICE 30 · COMMISSION_UNKNOWN 14
 
 ## Candidates (latest run, best price per prediction)
 
@@ -14,44 +14,44 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 154 · PRICE_STALE 104 · P_
 |---|---|---|---|---|---|---|---|---|
 | AC Milan v Parma | 2026-12-06T19:45 | 1X | 92.3% | 1.08 | — | — | — | REJECT |
 | Miami Dolphins @ Denver Broncos | 2026-12-06T21:05 | Denver Broncos | 90.7% | 1.10 | 1.08 (matchbook) | — | — | REJECT |
-| Ajax v FC Utrecht | 2026-12-06T13:30 | 1X | 87.1% | 1.15 | — | — | — | REJECT |
 | Juventus v Udinese | 2026-12-06T17:00 | 1X | 87.0% | 1.15 | — | — | — | REJECT |
 | AC Milan v Parma | 2026-12-06T19:45 | 12 | 85.1% | 1.17 | — | — | — | REJECT |
 | Sacramento Kings @ Denver Nuggets | 2026-12-07T02:10 | Denver Nuggets | 83.7% | 1.20 | 1.16 (smarkets) | 86.4% | -3.2% | REJECT |
-| Ajax v FC Utrecht | 2026-12-06T13:30 | 12 | 83.7% | 1.20 | — | — | — | REJECT |
-| Athletic Bilbao v Real Madrid | 2026-12-06T15:15 | X2 | 81.5% | 1.23 | — | — | — | REJECT |
-| FC Schalke 04 v Borussia Dortmund | 2026-12-06T14:30 | X2 | 80.5% | 1.24 | — | — | — | REJECT |
-| Heerenveen v SC Cambuur | 2026-12-06T11:15 | 1X | 80.4% | 1.24 | — | — | — | REJECT |
-| Go Ahead Eagles v FC Twente Enschede | 2026-12-06T13:30 | X2 | 80.3% | 1.25 | — | — | — | REJECT |
 | Atlético Madrid v Real Betis | 2026-12-06T20:00 | 1X | 80.2% | 1.25 | — | — | — | REJECT |
 | Washington Wizards @ New York Knicks | 2026-12-06T23:10 | New York Knicks | 79.8% | 1.25 | 1.21 (smarkets) | 82.9% | -3.8% | REJECT |
-| Heerenveen v SC Cambuur | 2026-12-06T11:15 | 12 | 79.5% | 1.26 | — | — | — | REJECT |
-| Athletic Bilbao v Real Madrid | 2026-12-06T15:15 | 12 | 79.4% | 1.26 | — | — | — | REJECT |
-| Burnley v Preston North End | 2026-12-06T12:00 | 1X | 79.3% | 1.26 | — | — | — | REJECT |
 | Juventus v Udinese | 2026-12-06T17:00 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
-| Go Ahead Eagles v FC Twente Enschede | 2026-12-06T13:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | Atlético Madrid v Real Betis | 2026-12-06T20:00 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | Buffalo Bills | 78.7% | 1.27 | 1.25 (matchbook) | — | — | REJECT |
-| Newcastle United v Sunderland | 2026-12-06T14:00 | 1X | 78.7% | 1.27 | — | — | — | REJECT |
 | Elversberg v VfB Stuttgart | 2026-12-06T16:30 | 12 | 77.8% | 1.28 | — | — | — | REJECT |
-| FC Schalke 04 v Borussia Dortmund | 2026-12-06T14:30 | 12 | 77.5% | 1.29 | — | — | — | REJECT |
 | AC Milan v Parma | 2026-12-06T19:45 | home | 77.5% | 1.29 | 1.26 (smarkets) | 79.7% | -2.8% | REJECT |
-| Burnley v Preston North End | 2026-12-06T12:00 | 12 | 76.7% | 1.30 | — | — | — | REJECT |
 | Famalicão v Académico de Viseu | 2026-12-06T20:30 | 1X | 75.8% | 1.32 | — | — | — | REJECT |
 | Phoenix Suns @ Houston Rockets | 2026-12-06T20:40 | Houston Rockets | 75.8% | 1.32 | 1.26 (smarkets) | 79.7% | -4.9% | REJECT |
-| Lazio v Atalanta BC | 2026-12-06T14:00 | 12 | 75.5% | 1.32 | — | — | — | REJECT |
 | Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | X2 | 75.4% | 1.33 | — | — | — | REJECT |
 | Marseille v Nice | 2026-12-06T19:45 | 12 | 75.3% | 1.33 | — | — | — | REJECT |
-| CA Osasuna v Elche CF | 2026-12-06T13:00 | 1X | 74.8% | 1.34 | — | — | — | REJECT |
 | Cincinnati Bengals @ Cleveland Browns | 2026-12-06T18:00 | Cincinnati Bengals | 74.6% | 1.34 | 1.32 (matchbook) | — | — | REJECT |
-| Troyes v Lyon | 2026-12-06T14:00 | X2 | 74.5% | 1.34 | — | — | — | REJECT |
 | Rennes v Brest | 2026-12-06T16:15 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
-| Newcastle United v Sunderland | 2026-12-06T14:00 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
-| Troyes v Lyon | 2026-12-06T14:00 | 12 | 73.7% | 1.36 | — | — | — | REJECT |
-| ADO Den Haag v Excelsior | 2026-12-06T15:45 | 12 | 73.6% | 1.36 | — | — | — | REJECT |
 | Elversberg v VfB Stuttgart | 2026-12-06T16:30 | X2 | 73.2% | 1.37 | — | — | — | REJECT |
 | Estoril v Vitória SC | 2026-12-06T18:00 | 12 | 73.1% | 1.37 | — | — | — | REJECT |
 | Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | Minnesota Vikings | 72.9% | 1.37 | 1.36 (matchbook) | — | — | REJECT |
+| Tottenham Hotspur v Arsenal | 2026-12-06T16:30 | 12 | 72.7% | 1.37 | — | — | — | REJECT |
+| Detroit Lions @ Atlanta Falcons | 2026-12-06T18:00 | Detroit Lions | 72.7% | 1.38 | 1.34 (matchbook) | — | — | REJECT |
+| Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | Seattle Seahawks | 72.6% | 1.38 | 1.35 (matchbook) | — | — | REJECT |
+| Rennes v Brest | 2026-12-06T16:15 | 1X | 72.5% | 1.38 | — | — | — | REJECT |
+| Marseille v Nice | 2026-12-06T19:45 | 1X | 72.3% | 1.38 | — | — | — | REJECT |
+| Estoril v Vitória SC | 2026-12-06T18:00 | X2 | 72.0% | 1.39 | — | — | — | REJECT |
+| Famalicão v Académico de Viseu | 2026-12-06T20:30 | 12 | 71.6% | 1.40 | — | — | — | REJECT |
+| San Francisco 49ers @ New York Giants | 2026-12-06T18:00 | San Francisco 49ers | 71.3% | 1.40 | 1.36 (smarkets) | 73.9% | -3.5% | REJECT |
+| Los Angeles Clippers @ Minnesota Timberwolves | 2026-12-07T00:10 | Minnesota Timberwolves | 70.8% | 1.41 | 1.35 (smarkets) | 74.5% | -5.0% | REJECT |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | Tampa Bay Buccaneers | 70.6% | 1.42 | 1.39 (matchbook) | — | — | REJECT |
+| Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | Green Bay Packers | 70.2% | 1.43 | 1.38 (smarkets) | 72.9% | -3.7% | REJECT |
+| Getafe v Valencia | 2026-12-06T17:30 | 1X | 68.8% | 1.45 | — | — | — | REJECT |
+| Getafe v Valencia | 2026-12-06T17:30 | 12 | 67.5% | 1.48 | — | — | — | REJECT |
+| Juventus v Udinese | 2026-12-06T17:00 | home | 66.0% | 1.52 | 1.48 (smarkets) | 68.0% | -3.0% | REJECT |
+| Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | Washington Commanders | 64.8% | 1.54 | 1.51 (matchbook) | — | — | REJECT |
+| Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | Philadelphia Eagles | 64.3% | 1.56 | 1.53 (matchbook) | — | — | REJECT |
+| Getafe v Valencia | 2026-12-06T17:30 | X2 | 63.7% | 1.57 | — | — | — | REJECT |
+| Edmonton Oilers @ Chicago Blackhawks | 2026-12-07T00:10 | Edmonton Oilers | 63.7% | 1.57 | 1.50 (williamhill) | 66.7% | -4.5% | REJECT |
+| Jacksonville Jaguars @ Chicago Bears | 2026-12-06T18:00 | Chicago Bears | 60.0% | 1.67 | 1.62 (smarkets) | 62.2% | -3.5% | REJECT |
 
 ## Paper results (all time)
 
