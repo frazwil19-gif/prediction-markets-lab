@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-07T03:42Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-07T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -14,7 +14,7 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 2 | football | Hibernian v Rangers | 2026-12-07T20:00 | double_chance | 12 | 77.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
 | 3 | americanfootball | Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | moneyline | Seattle Seahawks | 72.6% | 70%+ | — | VALIDATED | 1.38 | price not usable (stale/wide/unknown commission) | no |
 | 4 | football | Hibernian v Rangers | 2026-12-07T20:00 | over_under_2_5 | over | 59.0% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.70 | price not usable (stale/wide/unknown commission) | no |
-| 5 | football | Hibernian v Rangers | 2026-12-07T20:00 | 1x2 | away | 57.6% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.74 | price not usable (stale/wide/unknown commission) | no |
+| 5 | football | Hibernian v Rangers | 2026-12-07T20:00 | 1x2 | away | 57.6% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.74 | 1.61 (smarkets) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -32,11 +32,11 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 |---|---|---|---|---|---|
 | Hibernian v Rangers (2026-12-07T20:00) | double_chance: X2 | 80.3% | 1.25 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Hibernian v Rangers (2026-12-07T20:00) | double_chance: 12 | 77.3% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Dallas Cowboys @ Seattle Seahawks (2026-12-08T01:15) | moneyline: Seattle Seahawks | 72.6% | 1.38 | — | COMMISSION_UNKNOWN |
+| Dallas Cowboys @ Seattle Seahawks (2026-12-08T01:15) | moneyline: Seattle Seahawks | 72.6% | 1.38 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 7 · NO_EXECUTABLE_PRICE 3 · P_BELOW_FLOOR 3 · COMMISSION_UNKNOWN 2 · NET_EV_NOT_POSITIVE 2
+ENGINE_STATUS_INELIGIBLE 7 · NO_EXECUTABLE_PRICE 3 · P_BELOW_FLOOR 3 · COMMISSION_UNKNOWN 2 · NET_EV_NOT_POSITIVE 2 · PRICE_STALE 1
 
 ## 4. Research predictions — not money eligible
 
