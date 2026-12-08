@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-08T07:16Z · events scanned 24 · valid predictions 96 · high-P (≥70%) 21 · priced 43 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 96 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-08T16:16Z · events scanned 24 · valid predictions 96 · high-P (≥70%) 21 · priced 43 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 96 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 84 · NET_EV_NOT_POSITIVE 37 · P_BELOW_FLOOR 37 · NO_EXECUTABLE_PRICE 36 · COMMISSION_UNKNOWN 17 · PRICE_STALE 3
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 84 · PRICE_STALE 60 · NET_EV_NOT_POSITIVE 37 · P_BELOW_FLOOR 37 · NO_EXECUTABLE_PRICE 36 · COMMISSION_UNKNOWN 17
 
 ## Candidates (latest run, best price per prediction)
 

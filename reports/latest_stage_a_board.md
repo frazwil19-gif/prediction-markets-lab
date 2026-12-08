@@ -1,4 +1,4 @@
-# STAGE A PREDICTION BOARD — 2026-12-08T07:49Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-08T16:16Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
@@ -18,7 +18,7 @@ Predictions: 96 · strong (P ≥ 70%): 21 on 14 events · strong by price status
 | 10 | football | West Ham United v Middlesbrough | 2026-12-08T20:00 | double_chance | 12 | 74.6% | 74.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 11 | football | Wrexham AFC v Charlton Athletic | 2026-12-08T19:45 | double_chance | 12 | 73.9% | 73.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 12 | football | Blackburn Rovers v Norwich City | 2026-12-08T19:45 | double_chance | 12 | 73.9% | 73.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 13 | icehockey | New York Rangers @ Carolina Hurricanes | 2026-12-09T00:00 | moneyline | Carolina Hurricanes | 73.1% | 73.1% | — | — | nhl_moneyline.market | GATE_B | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN | — | — |
+| 13 | icehockey | New York Rangers @ Carolina Hurricanes | 2026-12-09T00:00 | moneyline | Carolina Hurricanes | 73.1% | 73.1% | — | — | nhl_moneyline.market | GATE_B | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
 | 14 | basketball | San Antonio Spurs @ Memphis Grizzlies | 2026-12-09T02:40 | moneyline | San Antonio Spurs | 72.6% | 72.6% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 | 15 | football | Queens Park Rangers v Wolverhampton Wanderers | 2026-12-08T19:45 | double_chance | 12 | 72.5% | 72.5% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 16 | football | Millwall v Sheffield United | 2026-12-08T19:45 | double_chance | 12 | 72.3% | 72.3% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |

@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-08T07:49:35.914289+00:00",
+ "generated_at": "2026-12-08T16:16:37.590407+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 214,
+  "runs": 215,
   "totals_over_runs": {
-   "events_scanned": 6886,
-   "valid_predictions": 26838,
-   "high_p_candidates": 7683,
-   "priced_candidates": 13505,
+   "events_scanned": 6910,
+   "valid_predictions": 26934,
+   "high_p_candidates": 7704,
+   "priced_candidates": 13548,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 248,
    "WATCH": 80,
-   "REJECT": 26891,
+   "REJECT": 26987,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
@@ -97,7 +97,7 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-08T07:16:26.266194+00:00",
+  "run_at": "2026-12-08T16:16:37.590407+00:00",
   "trigger": "workflow_dispatch",
   "rule_version": "bsv2-4",
   "events_scanned": "24",
@@ -109,7 +109,7 @@
   "WATCH": "0",
   "REJECT": "96",
   "paper_bets_added": "0",
-  "snapshots_added": "48",
+  "snapshots_added": "0",
   "money_card_qualified": "0",
   "football_fixtures_on_card": "24"
  },
@@ -119,11 +119,11 @@
   },
   "reason_counts": {
    "ENGINE_STATUS_INELIGIBLE": 84,
+   "PRICE_STALE": 60,
    "NET_EV_NOT_POSITIVE": 37,
    "P_BELOW_FLOOR": 37,
    "NO_EXECUTABLE_PRICE": 36,
-   "COMMISSION_UNKNOWN": 17,
-   "PRICE_STALE": 3
+   "COMMISSION_UNKNOWN": 17
   },
   "by_sport": {
    "basketball": {
