@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-08T16:16Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-08T19:24Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -39,12 +39,12 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 27 | icehockey | Chicago Blackhawks @ Pittsburgh Penguins | 2026-12-09T00:30 | moneyline | Pittsburgh Penguins | 64.6% | 60%+ | — | PROVISIONAL | 1.55 | price not usable (stale/wide/unknown commission) | no |
 | 28 | football | Derby County v Bristol City | 2026-12-09T19:45 | double_chance | X2 | 63.4% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.58 | no price | no |
 | 29 | icehockey | Anaheim Ducks @ Ottawa Senators | 2026-12-09T00:00 | moneyline | Ottawa Senators | 63.1% | 60%+ | — | PROVISIONAL | 1.59 | price not usable (stale/wide/unknown commission) | no |
-| 30 | football | Birmingham City v Watford | 2026-12-08T20:00 | 1x2 | home | 62.2% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.61 | price not usable (stale/wide/unknown commission) | no |
+| 30 | football | Birmingham City v Watford | 2026-12-08T20:00 | 1x2 | home | 62.2% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.61 | 1.52 (smarkets) | no |
 | 31 | football | Preston North End v Portsmouth | 2026-12-09T19:45 | double_chance | 1X | 61.4% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.63 | no price | no |
 | 32 | football | Millwall v Sheffield United | 2026-12-08T19:45 | double_chance | X2 | 61.2% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.64 | no price | no |
 | 33 | basketball | Boston Celtics @ Atlanta Hawks | 2026-12-09T00:10 | moneyline | Boston Celtics | 60.1% | 60%+ | 1.5% | VALIDATED | 1.66 | price not usable (stale/wide/unknown commission) | no |
 | 34 | football | Southampton v Burnley | 2026-12-09T20:00 | over_under_2_5 | over | 60.1% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.67 | price not usable (stale/wide/unknown commission) | no |
-| 35 | football | West Ham United v Middlesbrough | 2026-12-08T20:00 | over_under_2_5 | over | 59.8% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.67 | price not usable (stale/wide/unknown commission) | no |
+| 35 | football | West Ham United v Middlesbrough | 2026-12-08T20:00 | over_under_2_5 | over | 59.8% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.67 | 1.65 (grosvenor) | no |
 | 36 | football | Lincoln City v Stoke City | 2026-12-09T19:45 | double_chance | 1X | 59.2% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.69 | no price | no |
 | 37 | icehockey | Edmonton Oilers @ Minnesota Wild | 2026-12-09T01:00 | moneyline | Minnesota Wild | 58.9% | 50%+ | — | PROVISIONAL | 1.70 | price not usable (stale/wide/unknown commission) | no |
 | 38 | football | West Ham United v Middlesbrough | 2026-12-08T20:00 | double_chance | X2 | 58.9% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.70 | no price | no |
@@ -89,7 +89,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 84 · PRICE_STALE 60 · NET_EV_NOT_POSITIVE 37 · P_BELOW_FLOOR 37 · NO_EXECUTABLE_PRICE 36 · COMMISSION_UNKNOWN 17
+ENGINE_STATUS_INELIGIBLE 84 · NET_EV_NOT_POSITIVE 39 · P_BELOW_FLOOR 37 · NO_EXECUTABLE_PRICE 36 · PRICE_STALE 16 · COMMISSION_UNKNOWN 15
 
 ## 4. Research predictions — not money eligible
 
