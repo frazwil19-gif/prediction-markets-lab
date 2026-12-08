@@ -1,12 +1,12 @@
-# BET-SELECTION V2 — PAPER RESEARCH (2026-12-07)
+# BET-SELECTION V2 — PAPER RESEARCH (2026-12-08)
 
 _Paper only. Real money disabled. Not a betting card; the Money Card is separate and unchanged._
 
 ## Latest run funnel
 
-Run 2026-12-07T20:37Z · events scanned 22 · valid predictions 94 · high-P (≥70%) 22 · priced 45 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 94 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-08T04:36Z · events scanned 24 · valid predictions 96 · high-P (≥70%) 21 · priced 42 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 96 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 84 · NET_EV_NOT_POSITIVE 39 · P_BELOW_FLOOR 37 · NO_EXECUTABLE_PRICE 36 · COMMISSION_UNKNOWN 13 · PRICE_STALE 10
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 84 · PRICE_STALE 50 · P_BELOW_FLOOR 37 · NET_EV_NOT_POSITIVE 36 · NO_EXECUTABLE_PRICE 36 · COMMISSION_UNKNOWN 18
 
 ## Candidates (latest run, best price per prediction)
 
@@ -24,40 +24,40 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 84 · NET_EV_NOT_POSITIVE 39
 | West Ham United v Middlesbrough | 2026-12-08T20:00 | 12 | 74.6% | 1.34 | — | — | — | REJECT |
 | Wrexham AFC v Charlton Athletic | 2026-12-08T19:45 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
 | Blackburn Rovers v Norwich City | 2026-12-08T19:45 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
-| Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | Seattle Seahawks | 72.6% | 1.38 | 1.35 (matchbook) | — | — | REJECT |
+| New York Rangers @ Carolina Hurricanes | 2026-12-09T00:00 | Carolina Hurricanes | 73.1% | 1.37 | 1.31 (matchbook) | — | — | REJECT |
 | San Antonio Spurs @ Memphis Grizzlies | 2026-12-09T02:40 | San Antonio Spurs | 72.6% | 1.38 | 1.34 (livescorebet) | 74.6% | -2.8% | REJECT |
 | Queens Park Rangers v Wolverhampton Wanderers | 2026-12-08T19:45 | 12 | 72.5% | 1.38 | — | — | — | REJECT |
 | Millwall v Sheffield United | 2026-12-08T19:45 | 12 | 72.3% | 1.38 | — | — | — | REJECT |
 | Derby County v Bristol City | 2026-12-09T19:45 | 12 | 71.7% | 1.39 | — | — | — | REJECT |
 | Lincoln City v Stoke City | 2026-12-09T19:45 | 12 | 71.2% | 1.40 | — | — | — | REJECT |
-| Washington Capitals @ Vancouver Canucks | 2026-12-08T02:10 | Washington Capitals | 70.9% | 1.41 | 1.37 (matchbook) | — | — | REJECT |
 | Blackburn Rovers v Norwich City | 2026-12-08T19:45 | X2 | 70.8% | 1.41 | — | — | — | REJECT |
 | Preston North End v Portsmouth | 2026-12-09T19:45 | 12 | 70.8% | 1.41 | — | — | — | REJECT |
 | Queens Park Rangers v Wolverhampton Wanderers | 2026-12-08T19:45 | X2 | 70.4% | 1.42 | — | — | — | REJECT |
 | Lincoln City v Stoke City | 2026-12-09T19:45 | X2 | 69.6% | 1.44 | — | — | — | REJECT |
 | Preston North End v Portsmouth | 2026-12-09T19:45 | X2 | 67.8% | 1.47 | — | — | — | REJECT |
-| Charlotte Hornets @ Toronto Raptors | 2026-12-08T00:40 | Toronto Raptors | 67.5% | 1.48 | 1.44 (smarkets) | 69.9% | -3.5% | REJECT |
 | Millwall v Sheffield United | 2026-12-08T19:45 | 1X | 66.6% | 1.50 | — | — | — | REJECT |
 | West Ham United v Middlesbrough | 2026-12-08T20:00 | 1X | 66.5% | 1.50 | — | — | — | REJECT |
 | Derby County v Bristol City | 2026-12-09T19:45 | 1X | 64.9% | 1.54 | — | — | — | REJECT |
+| Chicago Blackhawks @ Pittsburgh Penguins | 2026-12-09T00:30 | Pittsburgh Penguins | 64.6% | 1.55 | 1.51 (matchbook) | — | — | REJECT |
 | Birmingham City v Watford | 2026-12-08T20:00 | home | 63.8% | 1.57 | 1.51 (betfair) | 67.4% | -5.3% | REJECT |
 | Derby County v Bristol City | 2026-12-09T19:45 | X2 | 63.4% | 1.58 | — | — | — | REJECT |
+| Anaheim Ducks @ Ottawa Senators | 2026-12-09T00:00 | Ottawa Senators | 63.1% | 1.59 | 1.55 (matchbook) | — | — | REJECT |
 | Preston North End v Portsmouth | 2026-12-09T19:45 | 1X | 61.4% | 1.63 | — | — | — | REJECT |
 | Millwall v Sheffield United | 2026-12-08T19:45 | X2 | 61.2% | 1.64 | — | — | — | REJECT |
 | Boston Celtics @ Atlanta Hawks | 2026-12-09T00:10 | Boston Celtics | 60.1% | 1.66 | 1.61 (smarkets) | 62.6% | -4.0% | REJECT |
 | Southampton v Burnley | 2026-12-09T20:00 | over | 60.1% | 1.67 | 1.55 (grosvenor) | 64.5% | -6.9% | REJECT |
 | West Ham United v Middlesbrough | 2026-12-08T20:00 | over | 59.8% | 1.67 | 1.58 (leovegas) | 63.3% | -5.5% | REJECT |
 | Lincoln City v Stoke City | 2026-12-09T19:45 | 1X | 59.2% | 1.69 | — | — | — | REJECT |
+| Edmonton Oilers @ Minnesota Wild | 2026-12-09T01:00 | Minnesota Wild | 58.9% | 1.70 | 1.66 (matchbook) | — | — | REJECT |
 | West Ham United v Middlesbrough | 2026-12-08T20:00 | X2 | 58.9% | 1.70 | — | — | — | REJECT |
-| Brooklyn Nets @ Chicago Bulls | 2026-12-08T01:10 | Chicago Bulls | 58.8% | 1.70 | 1.68 (smarkets) | 60.0% | -2.0% | REJECT |
 | Swansea City v Bolton Wanderers | 2026-12-08T19:45 | over | 58.4% | 1.71 | 1.61 (grosvenor) | 62.1% | -6.0% | REJECT |
-| Golden State Warriors @ New Orleans Pelicans | 2026-12-08T01:10 | Golden State Warriors | 57.6% | 1.74 | 1.72 (matchbook) | — | — | REJECT |
+| Boston Bruins @ Florida Panthers | 2026-12-09T00:00 | Florida Panthers | 57.4% | 1.74 | 1.71 (matchbook) | — | — | REJECT |
 
 ## Paper results (all time)
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 70 · no-bet days 66 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07)
+Days evaluated 71 · no-bet days 67 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 
