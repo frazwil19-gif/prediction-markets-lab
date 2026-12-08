@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-08T04:36Z · events scanned 24 · valid predictions 96 · high-P (≥70%) 21 · priced 42 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 96 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-08T07:16Z · events scanned 24 · valid predictions 96 · high-P (≥70%) 21 · priced 43 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 96 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 84 · PRICE_STALE 50 · P_BELOW_FLOOR 37 · NET_EV_NOT_POSITIVE 36 · NO_EXECUTABLE_PRICE 36 · COMMISSION_UNKNOWN 18
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 84 · NET_EV_NOT_POSITIVE 37 · P_BELOW_FLOOR 37 · NO_EXECUTABLE_PRICE 36 · COMMISSION_UNKNOWN 17 · PRICE_STALE 3
 
 ## Candidates (latest run, best price per prediction)
 
@@ -39,19 +39,19 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 84 · PRICE_STALE 50 · P_BE
 | West Ham United v Middlesbrough | 2026-12-08T20:00 | 1X | 66.5% | 1.50 | — | — | — | REJECT |
 | Derby County v Bristol City | 2026-12-09T19:45 | 1X | 64.9% | 1.54 | — | — | — | REJECT |
 | Chicago Blackhawks @ Pittsburgh Penguins | 2026-12-09T00:30 | Pittsburgh Penguins | 64.6% | 1.55 | 1.51 (matchbook) | — | — | REJECT |
-| Birmingham City v Watford | 2026-12-08T20:00 | home | 63.8% | 1.57 | 1.51 (betfair) | 67.4% | -5.3% | REJECT |
+| Birmingham City v Watford | 2026-12-08T20:00 | home | 64.2% | 1.56 | 1.49 (smarkets) | 67.6% | -5.0% | REJECT |
 | Derby County v Bristol City | 2026-12-09T19:45 | X2 | 63.4% | 1.58 | — | — | — | REJECT |
 | Anaheim Ducks @ Ottawa Senators | 2026-12-09T00:00 | Ottawa Senators | 63.1% | 1.59 | 1.55 (matchbook) | — | — | REJECT |
 | Preston North End v Portsmouth | 2026-12-09T19:45 | 1X | 61.4% | 1.63 | — | — | — | REJECT |
 | Millwall v Sheffield United | 2026-12-08T19:45 | X2 | 61.2% | 1.64 | — | — | — | REJECT |
 | Boston Celtics @ Atlanta Hawks | 2026-12-09T00:10 | Boston Celtics | 60.1% | 1.66 | 1.61 (smarkets) | 62.6% | -4.0% | REJECT |
 | Southampton v Burnley | 2026-12-09T20:00 | over | 60.1% | 1.67 | 1.55 (grosvenor) | 64.5% | -6.9% | REJECT |
-| West Ham United v Middlesbrough | 2026-12-08T20:00 | over | 59.8% | 1.67 | 1.58 (leovegas) | 63.3% | -5.5% | REJECT |
 | Lincoln City v Stoke City | 2026-12-09T19:45 | 1X | 59.2% | 1.69 | — | — | — | REJECT |
+| West Ham United v Middlesbrough | 2026-12-08T20:00 | over | 59.0% | 1.70 | 1.60 (leovegas) | 62.5% | -5.6% | REJECT |
 | Edmonton Oilers @ Minnesota Wild | 2026-12-09T01:00 | Minnesota Wild | 58.9% | 1.70 | 1.66 (matchbook) | — | — | REJECT |
 | West Ham United v Middlesbrough | 2026-12-08T20:00 | X2 | 58.9% | 1.70 | — | — | — | REJECT |
-| Swansea City v Bolton Wanderers | 2026-12-08T19:45 | over | 58.4% | 1.71 | 1.61 (grosvenor) | 62.1% | -6.0% | REJECT |
-| Boston Bruins @ Florida Panthers | 2026-12-09T00:00 | Florida Panthers | 57.4% | 1.74 | 1.71 (matchbook) | — | — | REJECT |
+| West Bromwich Albion v Cardiff City | 2026-12-08T19:45 | home | 58.0% | 1.73 | 1.67 (smarkets) | 60.4% | -4.0% | REJECT |
+| Swansea City v Bolton Wanderers | 2026-12-08T19:45 | home | 57.8% | 1.73 | 1.66 (smarkets) | 60.7% | -4.8% | REJECT |
 
 ## Paper results (all time)
 

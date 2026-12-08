@@ -2,11 +2,9 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-> **SYSTEM DEGRADED: settlement: OUTAGE (last 2026-12-06T02:15:25.675737+00:00).** Predictions below may be incomplete or stale.
-
 Upcoming events: 24 · Valid predictions: 96 · Sports: basketball, football, icehockey
 Counts: >=70: 21 · >=75: 9 · >=80: 1 · >=85: 0 · >=90: 0 · >=95: 0
-Settled yesterday: 40 · System: **DEGRADED** · API credits (last observed): 352
+Settled yesterday: 40 · System: **HEALTHY** · API credits (last observed): 352
 
 ## Top predictions (P ≥ 80%)
 
@@ -30,11 +28,10 @@ Settled yesterday: 40 · System: **DEGRADED** · API credits (last observed): 35
 
 ## System health
 
-- daily_scan: OK (last 2026-12-07T20:37:56.036892+00:00)
-- settlement: OUTAGE (last 2026-12-06T02:15:25.675737+00:00)
+- daily_scan: OK (last 2026-12-08T07:16:25.074684+00:00)
+- settlement: OK (last 2026-12-08T07:04:41.154456+00:00)
 - tennis_board: OK (last 2026-12-08T04:36:00.067777+00:00)
-- ci_tests: OK (last 2026-12-08T07:04:25.753960+00:00)
-- Warnings: settlement: OUTAGE (last 2026-12-06T02:15:25.675737+00:00)
+- ci_tests: OK (last 2026-12-08T07:16:25.620160+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
