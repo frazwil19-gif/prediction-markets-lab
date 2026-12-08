@@ -18,8 +18,8 @@ Settled yesterday: 40 · System: **DEGRADED** · API credits (last observed): 35
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2070 | 783 | EARLY | 4 | 81.1% → 100.0% |
-| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 299 | 262 | EARLY | 0 | — → — |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2070 | 867 | EARLY | 4 | 81.1% → 100.0% |
+| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 299 | 287 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
@@ -33,7 +33,7 @@ Settled yesterday: 40 · System: **DEGRADED** · API credits (last observed): 35
 - daily_scan: OK (last 2026-12-07T20:37:56.036892+00:00)
 - settlement: OUTAGE (last 2026-12-06T02:15:25.675737+00:00)
 - tennis_board: OK (last 2026-12-08T04:36:00.067777+00:00)
-- ci_tests: OK (last 2026-12-08T04:36:00.801938+00:00)
+- ci_tests: OK (last 2026-12-08T07:04:25.753960+00:00)
 - Warnings: settlement: OUTAGE (last 2026-12-06T02:15:25.675737+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
