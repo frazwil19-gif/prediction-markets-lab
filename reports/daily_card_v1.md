@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-09T06:56Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-09T07:18Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -52,7 +52,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 28 · NET_EV_NOT_POSITIVE 16 · PRICE_STALE 16 · NO_EXECUTABLE_PRICE 12 · P_BELOW_FLOOR 12 · COMMISSION_UNKNOWN 2
+ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 19 · NET_EV_NOT_POSITIVE 16 · NO_EXECUTABLE_PRICE 12 · P_BELOW_FLOOR 12 · COMMISSION_UNKNOWN 2
 
 ## 4. Research predictions — not money eligible
 

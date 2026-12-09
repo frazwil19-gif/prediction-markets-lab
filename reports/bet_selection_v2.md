@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-09T01:27Z · events scanned 9 · valid predictions 33 · high-P (≥70%) 6 · priced 18 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 33 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-09T07:18Z · events scanned 7 · valid predictions 31 · high-P (≥70%) 5 · priced 17 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 31 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 18 · NET_EV_NOT_POSITIVE 17 · P_BELOW_FLOOR 12 · NO_EXECUTABLE_PRICE 12 · COMMISSION_UNKNOWN 3
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 19 · NET_EV_NOT_POSITIVE 16 · P_BELOW_FLOOR 12 · NO_EXECUTABLE_PRICE 12 · COMMISSION_UNKNOWN 2
 
 ## Candidates (latest run, best price per prediction)
 
@@ -14,7 +14,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 18 · NET_
 |---|---|---|---|---|---|---|---|---|
 | Southampton v Burnley | 2026-12-09T20:00 | 1X | 79.0% | 1.27 | — | — | — | REJECT |
 | Southampton v Burnley | 2026-12-09T20:00 | 12 | 77.9% | 1.28 | — | — | — | REJECT |
-| San Antonio Spurs @ Memphis Grizzlies | 2026-12-09T02:40 | San Antonio Spurs | 72.6% | 1.38 | 1.34 (livescorebet) | 74.6% | -2.8% | REJECT |
 | Derby County v Bristol City | 2026-12-09T19:45 | 12 | 71.7% | 1.39 | — | — | — | REJECT |
 | Lincoln City v Stoke City | 2026-12-09T19:45 | 12 | 71.2% | 1.40 | — | — | — | REJECT |
 | Preston North End v Portsmouth | 2026-12-09T19:45 | 12 | 70.8% | 1.41 | — | — | — | REJECT |
@@ -31,7 +30,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 18 · NET_
 | Southampton v Burnley | 2026-12-09T20:00 | home | 57.7% | 1.73 | 1.65 (virgin bet) | 60.6% | -4.8% | REJECT |
 | Preston North End v Portsmouth | 2026-12-09T19:45 | under | 55.3% | 1.81 | 1.76 (grosvenor) | 56.8% | -2.7% | REJECT |
 | Lincoln City v Stoke City | 2026-12-09T19:45 | under | 54.6% | 1.83 | 1.81 (matchbook) | — | — | REJECT |
-| Seattle Kraken @ San Jose Sharks | 2026-12-09T03:00 | San Jose Sharks | 53.9% | 1.86 | 1.81 (matchbook) | — | — | REJECT |
 | Derby County v Bristol City | 2026-12-09T19:45 | under | 52.1% | 1.92 | 1.90 (matchbook) | — | — | REJECT |
 | Southampton v Burnley | 2026-12-09T20:00 | X2 | 43.0% | 2.32 | — | — | — | REJECT |
 | Preston North End v Portsmouth | 2026-12-09T19:45 | away | 40.8% | 2.45 | 2.42 (betfair) | 42.6% | -4.1% | REJECT |
