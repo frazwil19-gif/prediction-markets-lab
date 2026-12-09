@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-09T07:18Z · events scanned 7 · valid predictions 31 · high-P (≥70%) 5 · priced 17 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 31 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-09T16:16Z · events scanned 8 · valid predictions 32 · high-P (≥70%) 5 · priced 17 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 32 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 19 · NET_EV_NOT_POSITIVE 16 · P_BELOW_FLOOR 12 · NO_EXECUTABLE_PRICE 12 · COMMISSION_UNKNOWN 2
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 19 · NET_EV_NOT_POSITIVE 16 · P_BELOW_FLOOR 12 · NO_EXECUTABLE_PRICE 12 · COMMISSION_UNKNOWN 3
 
 ## Candidates (latest run, best price per prediction)
 
@@ -19,6 +19,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 19 · NET_
 | Preston North End v Portsmouth | 2026-12-09T19:45 | 12 | 70.8% | 1.41 | — | — | — | REJECT |
 | Lincoln City v Stoke City | 2026-12-09T19:45 | X2 | 69.6% | 1.44 | — | — | — | REJECT |
 | Preston North End v Portsmouth | 2026-12-09T19:45 | X2 | 67.8% | 1.47 | — | — | — | REJECT |
+| Minnesota Vikings @ New England Patriots | 2026-12-11T01:15 | Minnesota Vikings | 67.3% | 1.49 | 1.45 (matchbook) | — | — | REJECT |
 | Derby County v Bristol City | 2026-12-09T19:45 | 1X | 64.9% | 1.54 | — | — | — | REJECT |
 | Detroit Red Wings @ New Jersey Devils | 2026-12-10T00:10 | New Jersey Devils | 64.7% | 1.55 | 1.50 (williamhill) | 66.7% | -2.9% | REJECT |
 | San Jose Sharks @ Los Angeles Kings | 2026-12-10T02:40 | Los Angeles Kings | 64.2% | 1.56 | 1.50 (williamhill) | 66.7% | -3.7% | REJECT |

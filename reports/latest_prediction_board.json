@@ -1,12 +1,13 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-09T07:18:14.052495+00:00",
+ "generated_at": "2026-12-09T16:16:32.773731+00:00",
  "date": "2026-12-09",
  "summary": {
-  "upcoming_events": 7,
-  "valid_predictions": 31,
+  "upcoming_events": 8,
+  "valid_predictions": 32,
   "sports_active": [
+   "americanfootball",
    "football",
    "icehockey"
   ],
@@ -29,35 +30,35 @@
    ">=95": 0
   },
   "settled_yesterday": 193,
-  "system": "HEALTHY",
+  "system": "DEGRADED",
   "api_credits_last_observed": 331
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-09T07:18:14.052495+00:00",
-  "overall": "HEALTHY",
+  "generated_at": "2026-12-09T16:16:32.773731+00:00",
+  "overall": "DEGRADED",
   "outage_flag": false,
   "components": {
    "daily_scan": {
     "last": "2026-12-08T19:24:31.833955+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 11.9
+    "age_hours": 20.9
    },
    "settlement": {
     "last": "2026-12-08T07:04:41.154456+00:00",
     "status": "success",
-    "flag": "OK",
-    "age_hours": 24.2
+    "flag": "STALE",
+    "age_hours": 33.2
    },
    "tennis_board": {
-    "last": "2026-12-09T07:18:11.469761+00:00",
+    "last": "2026-12-09T16:16:30.035878+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    },
    "ci_tests": {
-    "last": "2026-12-09T07:18:12.387038+00:00",
+    "last": "2026-12-09T16:16:30.883803+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
@@ -65,12 +66,14 @@
   },
   "api_credits": {
    "remaining": 331,
-   "observed_at": "2026-12-09T07:18:11.469682+00:00",
+   "observed_at": "2026-12-09T16:16:30.035804+00:00",
    "source": "credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
-  "warnings": [],
-  "stale_data_warning": false
+  "warnings": [
+   "settlement: STALE (last 2026-12-08T07:04:41.154456+00:00)"
+  ],
+  "stale_data_warning": true
  },
  "prospective_evidence": {
   "football_1x2.market_consensus": {
@@ -161,7 +164,7 @@
    "status": "VALIDATED_HISTORICAL",
    "prospective_status": "COLLECTING",
    "money_eligible": true,
-   "predictions": 70,
+   "predictions": 71,
    "settled_rows": 55,
    "maturity": "EARLY",
    "ge80_settled": 4,
@@ -184,7 +187,7 @@
  },
  "skipped_last_run": {
   "americanfootball_nfl": {
-   "nfl_moneyline.market: OUTSIDE_36H_WINDOW": 15
+   "nfl_moneyline.market: OUTSIDE_36H_WINDOW": 30
   },
   "football": {
    "football: OUTSIDE_48H_WINDOW": 12
@@ -200,14 +203,14 @@
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 31,
+   "ELIGIBLE": 32,
    "EXCLUDED": 5489
   },
   "exclusion_reason": {
    "EVENT_STARTED": 5489
   },
   "start_time_status": {
-   "LEDGER_ONLY": 5012,
+   "LEDGER_ONLY": 5013,
    "RESCHEDULED": 276,
    "UNCHANGED": 232
   },
@@ -506,6 +509,48 @@
    "correct": "",
    "settlement_timestamp": "",
    "event_start_original": "2026-12-09T19:45:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "start_time_source": "unified_ledger.event_start"
+  },
+  {
+   "prediction_id": "fd0f6b6ae2b3370d",
+   "engine_id": "nfl_moneyline.market",
+   "engine_version": "1",
+   "sport": "americanfootball",
+   "competition": "NFL",
+   "event_id": "01548e41e7ba5318bb25c9bc2a32f73d",
+   "event_key": "nfl|01548e41e7ba5318bb25c9bc2a32f73d",
+   "event_name": "Minnesota Vikings @ New England Patriots",
+   "event_start": "2026-12-11T01:15:00+00:00",
+   "market": "moneyline",
+   "selection": "Minnesota Vikings",
+   "estimated_probability": "0.6731912425692331",
+   "fair_odds": "1.4854619857850524",
+   "probability_band": "65-69.9%",
+   "probability_source": "Odds API americanfootball_nfl h2h: mean decimal odds per side over >=3 books, proportional",
+   "historical_support": "hist n=2932; holdout DONE (2020-21, n=550; gate A); >=80% coverage None; holdout slope 1.0217 CI [0.8053, 1.2738]; live estimator nfl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "data_quality": "OK",
+   "current_context_status": "NOT_MODELLED",
+   "configured_scan_time": "MANUAL:workflow_dispatch",
+   "actual_workflow_start": "2026-12-09T16:15:21Z",
+   "prediction_timestamp": "2026-12-09T16:16:31.991025+00:00",
+   "minutes_to_event": "1978.5",
+   "live_price": "1.45",
+   "live_price_source": "odds_api:matchbook",
+   "paper_status": "PAPER",
+   "prediction_valid": "True",
+   "single_eligible": "True",
+   "single_ineligible_reason": "",
+   "multi_research_eligible": "False",
+   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
+   "origin": "odds_api:americanfootball_nfl",
+   "origin_prediction_id": "",
+   "settlement_status": "",
+   "result": "",
+   "correct": "",
+   "settlement_timestamp": "",
+   "event_start_original": "2026-12-11T01:15:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   },
