@@ -4,46 +4,37 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-09T16:16Z · events scanned 8 · valid predictions 32 · high-P (≥70%) 5 · priced 17 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 32 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-09T22:12Z · events scanned 7 · valid predictions 23 · high-P (≥70%) 4 · priced 11 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 23 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 28 · PRICE_STALE 19 · NET_EV_NOT_POSITIVE 16 · P_BELOW_FLOOR 12 · NO_EXECUTABLE_PRICE 12 · COMMISSION_UNKNOWN 3
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 10 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9 · PRICE_STALE 4 · COMMISSION_UNKNOWN 3
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| Southampton v Burnley | 2026-12-09T20:00 | 1X | 79.0% | 1.27 | — | — | — | REJECT |
-| Southampton v Burnley | 2026-12-09T20:00 | 12 | 77.9% | 1.28 | — | — | — | REJECT |
-| Derby County v Bristol City | 2026-12-09T19:45 | 12 | 71.7% | 1.39 | — | — | — | REJECT |
-| Lincoln City v Stoke City | 2026-12-09T19:45 | 12 | 71.2% | 1.40 | — | — | — | REJECT |
-| Preston North End v Portsmouth | 2026-12-09T19:45 | 12 | 70.8% | 1.41 | — | — | — | REJECT |
-| Lincoln City v Stoke City | 2026-12-09T19:45 | X2 | 69.6% | 1.44 | — | — | — | REJECT |
-| Preston North End v Portsmouth | 2026-12-09T19:45 | X2 | 67.8% | 1.47 | — | — | — | REJECT |
+| Auxerre v Toulouse | 2026-12-11T19:45 | X2 | 76.5% | 1.31 | — | — | — | REJECT |
+| Auxerre v Toulouse | 2026-12-11T19:45 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
+| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | 12 | 73.1% | 1.37 | — | — | — | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | 12 | 72.4% | 1.38 | — | — | — | REJECT |
+| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | 1X | 68.4% | 1.46 | — | — | — | REJECT |
 | Minnesota Vikings @ New England Patriots | 2026-12-11T01:15 | Minnesota Vikings | 67.3% | 1.49 | 1.45 (matchbook) | — | — | REJECT |
-| Derby County v Bristol City | 2026-12-09T19:45 | 1X | 64.9% | 1.54 | — | — | — | REJECT |
 | Detroit Red Wings @ New Jersey Devils | 2026-12-10T00:10 | New Jersey Devils | 64.7% | 1.55 | 1.50 (williamhill) | 66.7% | -2.9% | REJECT |
 | San Jose Sharks @ Los Angeles Kings | 2026-12-10T02:40 | Los Angeles Kings | 64.2% | 1.56 | 1.50 (williamhill) | 66.7% | -3.7% | REJECT |
-| Derby County v Bristol City | 2026-12-09T19:45 | X2 | 63.4% | 1.58 | — | — | — | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | X2 | 64.0% | 1.56 | — | — | — | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | 1X | 63.6% | 1.57 | — | — | — | REJECT |
 | Toronto Maple Leafs @ Dallas Stars | 2026-12-10T00:40 | Dallas Stars | 61.7% | 1.62 | 1.57 (ladbrokes_uk) | 63.7% | -3.1% | REJECT |
-| Preston North End v Portsmouth | 2026-12-09T19:45 | 1X | 61.4% | 1.63 | — | — | — | REJECT |
-| Southampton v Burnley | 2026-12-09T20:00 | over | 60.1% | 1.67 | 1.55 (grosvenor) | 64.5% | -6.9% | REJECT |
-| Lincoln City v Stoke City | 2026-12-09T19:45 | 1X | 59.2% | 1.69 | — | — | — | REJECT |
-| Southampton v Burnley | 2026-12-09T20:00 | home | 57.7% | 1.73 | 1.65 (virgin bet) | 60.6% | -4.8% | REJECT |
-| Preston North End v Portsmouth | 2026-12-09T19:45 | under | 55.3% | 1.81 | 1.76 (grosvenor) | 56.8% | -2.7% | REJECT |
-| Lincoln City v Stoke City | 2026-12-09T19:45 | under | 54.6% | 1.83 | 1.81 (matchbook) | — | — | REJECT |
-| Derby County v Bristol City | 2026-12-09T19:45 | under | 52.1% | 1.92 | 1.90 (matchbook) | — | — | REJECT |
-| Southampton v Burnley | 2026-12-09T20:00 | X2 | 43.0% | 2.32 | — | — | — | REJECT |
-| Preston North End v Portsmouth | 2026-12-09T19:45 | away | 40.8% | 2.45 | 2.42 (betfair) | 42.6% | -4.1% | REJECT |
-| Lincoln City v Stoke City | 2026-12-09T19:45 | away | 40.8% | 2.45 | 2.38 (betfair) | 43.3% | -5.7% | REJECT |
-| Derby County v Bristol City | 2026-12-09T19:45 | home | 36.6% | 2.73 | 2.76 (betfair) | 37.4% | -2.2% | REJECT |
-| Derby County v Bristol City | 2026-12-09T19:45 | away | 35.5% | 2.81 | 2.80 (betfair) | 36.9% | -3.7% | REJECT |
-| Lincoln City v Stoke City | 2026-12-09T19:45 | home | 30.4% | 3.29 | 3.40 (betfair) | 30.5% | -0.3% | REJECT |
-| Preston North End v Portsmouth | 2026-12-09T19:45 | home | 29.5% | 3.39 | 3.50 (betfair) | 29.6% | -0.6% | REJECT |
-| Preston North End v Portsmouth | 2026-12-09T19:45 | draw | 29.2% | 3.42 | 3.25 (virgin bet) | 30.8% | -5.0% | REJECT |
-| Lincoln City v Stoke City | 2026-12-09T19:45 | draw | 29.0% | 3.44 | 3.45 (betfair) | 30.1% | -3.4% | REJECT |
-| Derby County v Bristol City | 2026-12-09T19:45 | draw | 28.3% | 3.54 | 3.50 (betfair) | 29.6% | -4.6% | REJECT |
-| Southampton v Burnley | 2026-12-09T20:00 | draw | 22.1% | 4.52 | 4.60 (betfair) | 22.6% | -2.1% | REJECT |
-| Southampton v Burnley | 2026-12-09T20:00 | away | 19.9% | 5.04 | 5.50 (betfair) | 19.0% | 4.7% | REJECT |
+| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | X2 | 58.5% | 1.71 | — | — | — | REJECT |
+| Auxerre v Toulouse | 2026-12-11T19:45 | away | 51.0% | 1.96 | 1.91 (betfair) | 53.6% | -4.9% | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | over | 50.7% | 1.97 | 1.92 (matchbook) | — | — | REJECT |
+| Auxerre v Toulouse | 2026-12-11T19:45 | 1X | 49.1% | 2.04 | — | — | — | REJECT |
+| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | home | 41.5% | 2.41 | 2.40 (smarkets) | 42.2% | -1.7% | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | away | 36.6% | 2.74 | 2.74 (matchbook) | — | — | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | home | 36.1% | 2.77 | 2.74 (betfair) | 37.7% | -4.2% | REJECT |
+| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | away | 31.6% | 3.17 | 3.15 (smarkets) | 32.2% | -1.9% | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | draw | 27.7% | 3.62 | 3.55 (betfair) | 29.2% | -5.3% | REJECT |
+| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | draw | 26.9% | 3.72 | 3.65 (smarkets) | 27.8% | -3.3% | REJECT |
+| Auxerre v Toulouse | 2026-12-11T19:45 | draw | 25.7% | 3.89 | 3.85 (betfair) | 27.0% | -4.7% | REJECT |
+| Auxerre v Toulouse | 2026-12-11T19:45 | home | 23.5% | 4.25 | 4.50 (smarkets) | 22.6% | 4.3% | REJECT |
 
 ## Paper results (all time)
 
