@@ -1,13 +1,12 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-09T01:27:02.546393+00:00",
+ "generated_at": "2026-12-09T06:56:18.763626+00:00",
  "date": "2026-12-09",
  "summary": {
-  "upcoming_events": 9,
-  "valid_predictions": 33,
+  "upcoming_events": 7,
+  "valid_predictions": 31,
   "sports_active": [
-   "basketball",
    "football",
    "icehockey"
   ],
@@ -22,7 +21,7 @@
    "football_double_chance.derived_1x2"
   ],
   "threshold_counts": {
-   ">=70": 6,
+   ">=70": 5,
    ">=75": 2,
    ">=80": 0,
    ">=85": 0,
@@ -31,11 +30,11 @@
   },
   "settled_yesterday": 193,
   "system": "HEALTHY",
-  "api_credits_last_observed": 342
+  "api_credits_last_observed": 337
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-09T01:27:02.546393+00:00",
+  "generated_at": "2026-12-09T06:56:18.763626+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
@@ -43,30 +42,30 @@
     "last": "2026-12-08T19:24:31.833955+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 6.0
+    "age_hours": 11.5
    },
    "settlement": {
     "last": "2026-12-08T07:04:41.154456+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 18.4
+    "age_hours": 23.9
    },
    "tennis_board": {
     "last": "2026-12-09T01:26:58.749191+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 0.0
+    "age_hours": 5.5
    },
    "ci_tests": {
-    "last": "2026-12-09T01:26:59.668180+00:00",
+    "last": "2026-12-09T06:55:41.427855+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 342,
-   "observed_at": "2026-12-09T01:27:00.786828+00:00",
+   "remaining": 337,
+   "observed_at": "2026-12-09T06:56:18.190956+00:00",
    "source": "nba_credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
@@ -139,11 +138,11 @@
    "prospective_status": "AWAITING_SEASON",
    "money_eligible": true,
    "predictions": 267,
-   "settled_rows": 243,
+   "settled_rows": 250,
    "maturity": "EARLY",
-   "ge80_settled": 33,
-   "ge80_mean_pred": 0.8402317686264326,
-   "ge80_actual": 0.9090909090909091,
+   "ge80_settled": 34,
+   "ge80_mean_pred": 0.8401264651926901,
+   "ge80_actual": 0.9117647058823529,
    "alarm_review_required": false
   },
   "nhl_moneyline.market": {
@@ -151,7 +150,7 @@
    "prospective_status": "COLLECTING",
    "money_eligible": false,
    "predictions": 222,
-   "settled_rows": 168,
+   "settled_rows": 182,
    "maturity": "EARLY",
    "ge80_settled": 0,
    "ge80_mean_pred": null,
@@ -163,7 +162,7 @@
    "prospective_status": "COLLECTING",
    "money_eligible": true,
    "predictions": 70,
-   "settled_rows": 53,
+   "settled_rows": 55,
    "maturity": "EARLY",
    "ge80_settled": 4,
    "ge80_mean_pred": 0.843724527656591,
@@ -201,11 +200,11 @@
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 33,
-   "EXCLUDED": 5487
+   "ELIGIBLE": 31,
+   "EXCLUDED": 5489
   },
   "exclusion_reason": {
-   "EVENT_STARTED": 5487
+   "EVENT_STARTED": 5489
   },
   "start_time_status": {
    "LEDGER_ONLY": 5012,
@@ -297,48 +296,6 @@
    "correct": "",
    "settlement_timestamp": "",
    "event_start_original": "2026-12-09T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
-   "prediction_id": "aab52978e22f3fef",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "c3b57d1696c9a70238a581ec77f73205",
-   "event_key": "nba|c3b57d1696c9a70238a581ec77f73205",
-   "event_name": "San Antonio Spurs @ Memphis Grizzlies",
-   "event_start": "2026-12-09T02:40:00+00:00",
-   "market": "moneyline",
-   "selection": "San Antonio Spurs",
-   "estimated_probability": "0.7256250826828945",
-   "fair_odds": "1.3781221513217867",
-   "probability_band": "70-74.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "MANUAL:workflow_dispatch",
-   "actual_workflow_start": "2026-12-07T16:15:20Z",
-   "prediction_timestamp": "2026-12-07T16:16:32.950938+00:00",
-   "minutes_to_event": "2063.5",
-   "live_price": "1.34",
-   "live_price_source": "odds_api:livescorebet",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "True",
-   "single_ineligible_reason": "",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-09T02:40:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   },
@@ -1011,48 +968,6 @@
    "correct": "",
    "settlement_timestamp": "",
    "event_start_original": "2026-12-09T19:45:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
-   "prediction_id": "62997cd78d12e066",
-   "engine_id": "nhl_moneyline.market",
-   "engine_version": "1",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_id": "5a63a7925601135e1eca6f91ec27cda6",
-   "event_key": "nhl|5a63a7925601135e1eca6f91ec27cda6",
-   "event_name": "Seattle Kraken @ San Jose Sharks",
-   "event_start": "2026-12-09T03:00:00+00:00",
-   "market": "moneyline",
-   "selection": "San Jose Sharks",
-   "estimated_probability": "0.5388830897703549",
-   "fair_odds": "1.8556900726392251",
-   "probability_band": "50-54.9%",
-   "probability_source": "Odds API icehockey_nhl h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "PROVISIONAL_PROSPECTIVE",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-08T15:30:00+00:00",
-   "actual_workflow_start": "2026-12-08T04:34:46Z",
-   "prediction_timestamp": "2026-12-08T04:36:02.933904+00:00",
-   "minutes_to_event": "1344.0",
-   "live_price": "1.81",
-   "live_price_source": "odds_api:matchbook",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "False",
-   "single_ineligible_reason": "engine not money-eligible",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:icehockey_nhl",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-09T03:00:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   },
