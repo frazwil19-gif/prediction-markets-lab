@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-10T05:55Z · events scanned 28 · valid predictions 44 · high-P (≥70%) 7 · priced 18 · PAPER_BET 0 · MULTI-research 0 · WATCH 1 · REJECT 43 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-10T07:16Z · events scanned 28 · valid predictions 44 · high-P (≥70%) 7 · priced 19 · PAPER_BET 0 · MULTI-research 0 · WATCH 1 · REJECT 43 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · COMMISSION_UNKNOWN 17 · NET_EV_NOT_POSITIVE 16 · PRICE_STALE 11 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9 · NET_EV_BELOW_PAPER_GATE 1
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 17 · COMMISSION_UNKNOWN 16 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9 · PRICE_STALE 1 · NET_EV_BELOW_PAPER_GATE 1
 
 ## Candidates (latest run, best price per prediction)
 
@@ -48,10 +48,10 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · COMMISSION_UNKNOWN 17 
 | New Orleans Pelicans @ Brooklyn Nets | 2026-12-11T00:40 | Brooklyn Nets | 51.0% | 1.96 | 1.94 (smarkets) | 52.1% | -2.1% | REJECT |
 | Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | over | 50.7% | 1.97 | 1.92 (matchbook) | — | — | REJECT |
 | Auxerre v Toulouse | 2026-12-11T19:45 | 1X | 49.1% | 2.04 | — | — | — | REJECT |
-| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | home | 41.5% | 2.41 | 2.40 (smarkets) | 42.2% | -1.7% | REJECT |
-| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | away | 36.6% | 2.74 | 2.74 (matchbook) | — | — | REJECT |
-| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | home | 36.1% | 2.77 | 2.74 (betfair) | 37.7% | -4.2% | REJECT |
-| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | away | 31.6% | 3.17 | 3.15 (smarkets) | 32.2% | -1.9% | REJECT |
+| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | home | 41.5% | 2.41 | 2.38 (smarkets) | 42.5% | -2.3% | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | home | 36.3% | 2.76 | 2.74 (betfair) | 37.7% | -3.8% | REJECT |
+| Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | away | 36.2% | 2.76 | 2.74 (betfair) | 37.7% | -4.0% | REJECT |
+| Hamburger SV v FC Schalke 04 | 2026-12-11T19:30 | away | 31.6% | 3.16 | 3.20 (smarkets) | 31.7% | -0.2% | REJECT |
 
 ## Paper results (all time)
 
