@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-10T16:16Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-10T23:51Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 44 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 7 · research predictions: 0
+Predictions in the next window: 45 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 7 · research predictions: 0
 
 ## 1. Best predictions today
 
@@ -42,9 +42,10 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 30 | icehockey | Edmonton Oilers @ Buffalo Sabres | 2026-12-11T00:10 | moneyline | Edmonton Oilers | 52.1% | 50%+ | — | PROVISIONAL | 1.92 | price not usable (stale/wide/unknown commission) | no |
 | 31 | basketball | Portland Trail Blazers @ Dallas Mavericks | 2026-12-11T01:10 | moneyline | Dallas Mavericks | 51.9% | 50%+ | 1.5% | VALIDATED | 1.93 | price not usable (stale/wide/unknown commission) | no |
 | 32 | basketball | Denver Nuggets @ Golden State Warriors | 2026-12-11T03:10 | moneyline | Denver Nuggets | 51.6% | 50%+ | 1.5% | VALIDATED | 1.94 | price not usable (stale/wide/unknown commission) | no |
-| 33 | basketball | New Orleans Pelicans @ Brooklyn Nets | 2026-12-11T00:40 | moneyline | Brooklyn Nets | 51.0% | 50%+ | 1.5% | VALIDATED | 1.96 | price not usable (stale/wide/unknown commission) | no |
-| 34 | football | Auxerre v Toulouse | 2026-12-11T19:45 | 1x2 | away | 50.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.97 | price not usable (stale/wide/unknown commission) | no |
-| 35 | football | Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | over_under_2_5 | over | 50.7% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.97 | price not usable (stale/wide/unknown commission) | no |
+| 33 | football | Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | over_under_2_5 | under | 51.2% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.95 | 1.92 (grosvenor) | no |
+| 34 | basketball | New Orleans Pelicans @ Brooklyn Nets | 2026-12-11T00:40 | moneyline | Brooklyn Nets | 51.0% | 50%+ | 1.5% | VALIDATED | 1.96 | price not usable (stale/wide/unknown commission) | no |
+| 35 | football | Auxerre v Toulouse | 2026-12-11T19:45 | 1x2 | away | 50.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.97 | 1.92 (smarkets) | no |
+| 36 | football | Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | over_under_2_5 | over | 50.7% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.97 | price not usable (stale/wide/unknown commission) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -70,7 +71,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-PRICE_STALE 35 · ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 17 · COMMISSION_UNKNOWN 16 · NO_EXECUTABLE_PRICE 9 · P_BELOW_FLOOR 9
+PRICE_STALE 25 · ENGINE_STATUS_INELIGIBLE 20 · NET_EV_NOT_POSITIVE 18 · COMMISSION_UNKNOWN 16 · P_BELOW_FLOOR 10 · NO_EXECUTABLE_PRICE 9
 
 ## 4. Research predictions — not money eligible
 
