@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-10T10:36Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-10T16:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -43,7 +43,7 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 31 | basketball | Portland Trail Blazers @ Dallas Mavericks | 2026-12-11T01:10 | moneyline | Dallas Mavericks | 51.9% | 50%+ | 1.5% | VALIDATED | 1.93 | price not usable (stale/wide/unknown commission) | no |
 | 32 | basketball | Denver Nuggets @ Golden State Warriors | 2026-12-11T03:10 | moneyline | Denver Nuggets | 51.6% | 50%+ | 1.5% | VALIDATED | 1.94 | price not usable (stale/wide/unknown commission) | no |
 | 33 | basketball | New Orleans Pelicans @ Brooklyn Nets | 2026-12-11T00:40 | moneyline | Brooklyn Nets | 51.0% | 50%+ | 1.5% | VALIDATED | 1.96 | price not usable (stale/wide/unknown commission) | no |
-| 34 | football | Auxerre v Toulouse | 2026-12-11T19:45 | 1x2 | away | 50.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.97 | 1.91 (betfair) | no |
+| 34 | football | Auxerre v Toulouse | 2026-12-11T19:45 | 1x2 | away | 50.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.97 | price not usable (stale/wide/unknown commission) | no |
 | 35 | football | Bolton Wanderers v Wrexham AFC | 2026-12-11T20:00 | over_under_2_5 | over | 50.7% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.97 | price not usable (stale/wide/unknown commission) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
@@ -60,17 +60,17 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 | Event | Selection | P | Fair odds | Best clean price | Why no bet |
 |---|---|---|---|---|---|
-| Minnesota Timberwolves @ Sacramento Kings (2026-12-11T03:10) | moneyline: Minnesota Timberwolves | 76.6% | 1.31 | — | COMMISSION_UNKNOWN |
+| Minnesota Timberwolves @ Sacramento Kings (2026-12-11T03:10) | moneyline: Minnesota Timberwolves | 76.6% | 1.31 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Auxerre v Toulouse (2026-12-11T19:45) | double_chance: X2 | 76.5% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Houston Rockets @ Los Angeles Clippers (2026-12-11T03:40) | moneyline: Houston Rockets | 76.0% | 1.31 | — | COMMISSION_UNKNOWN |
+| Houston Rockets @ Los Angeles Clippers (2026-12-11T03:40) | moneyline: Houston Rockets | 76.0% | 1.31 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Auxerre v Toulouse (2026-12-11T19:45) | double_chance: 12 | 74.4% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Chicago Bulls @ Orlando Magic (2026-12-11T00:10) | moneyline: Orlando Magic | 73.1% | 1.37 | — | NET_EV_NOT_POSITIVE |
+| Chicago Bulls @ Orlando Magic (2026-12-11T00:10) | moneyline: Orlando Magic | 73.1% | 1.37 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 | Hamburger SV v FC Schalke 04 (2026-12-11T19:30) | double_chance: 12 | 73.1% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Bolton Wanderers v Wrexham AFC (2026-12-11T20:00) | double_chance: 12 | 72.4% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 17 · COMMISSION_UNKNOWN 16 · NO_EXECUTABLE_PRICE 9 · P_BELOW_FLOOR 9 · PRICE_STALE 1 · NET_EV_BELOW_PAPER_GATE 1
+PRICE_STALE 35 · ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 17 · COMMISSION_UNKNOWN 16 · NO_EXECUTABLE_PRICE 9 · P_BELOW_FLOOR 9
 
 ## 4. Research predictions — not money eligible
 

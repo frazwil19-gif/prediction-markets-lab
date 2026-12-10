@@ -1,18 +1,14 @@
-# Daily Paper Bet Card — 2026-12-10T10:36Z
+# Daily Paper Bet Card — 2026-12-10T16:16Z
 
 **PAPER ONLY. Not a real-money card. No bet here may be placed with real money without a MONEY_ELIGIBILITY_REVIEW and Fraser's explicit approval.**
 
 Rule `pcard-1` on top of bsv2-4. bsv2-4 decides; grades rank confidence in value; STRONG PREDICTION != VALID BET.
-Candidates evaluated at 2026-12-10T07:16:41.404284+00:00.
+Candidates evaluated at 2026-12-10T16:16:46.496249+00:00.
 
-Grades: A+ 0, A 0, B 0, C 1, REJECT 43
+Grades: A+ 0, A 0, B 0, C 0, REJECT 44
 
 **NO PAPER BETS TODAY.** No candidate passed every bsv2-4 gate. That is a valid outcome.
 
-## Grade C (WATCH / multi research — information only, no stake)
-
-- basketball · Cleveland Cavaliers @ Miami Heat · Miami Heat · P 0.528 · odds 1.90 · NET_EV_BELOW_PAPER_GATE
-
-Rejected candidates: 43 (see reports/bet_selection_v2.md for reasons).
+Rejected candidates: 44 (see reports/bet_selection_v2.md for reasons).
 
 Stakes are hypothetical, at the nominal bankroll, singles only, ≤5% per bet and ≤10% per day; no martingale/chasing.

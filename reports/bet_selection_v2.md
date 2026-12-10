@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-10T07:16Z · events scanned 28 · valid predictions 44 · high-P (≥70%) 7 · priced 19 · PAPER_BET 0 · MULTI-research 0 · WATCH 1 · REJECT 43 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-10T16:16Z · events scanned 28 · valid predictions 44 · high-P (≥70%) 7 · priced 19 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 44 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 17 · COMMISSION_UNKNOWN 16 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9 · PRICE_STALE 1 · NET_EV_BELOW_PAPER_GATE 1
+Reason codes (latest run): PRICE_STALE 35 · ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 17 · COMMISSION_UNKNOWN 16 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9
 
 ## Candidates (latest run, best price per prediction)
 
@@ -40,7 +40,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 17
 | Boston Bruins @ Tampa Bay Lightning | 2026-12-11T00:10 | Tampa Bay Lightning | 57.4% | 1.74 | 1.70 (matchbook) | — | — | REJECT |
 | St Louis Blues @ Utah Mammoth | 2026-12-11T02:10 | Utah Mammoth | 53.9% | 1.86 | 1.80 (williamhill) | 55.6% | -3.0% | REJECT |
 | Vegas Golden Knights @ Ottawa Senators | 2026-12-11T00:10 | Ottawa Senators | 53.2% | 1.88 | 1.84 (matchbook) | — | — | REJECT |
-| Cleveland Cavaliers @ Miami Heat | 2026-12-11T00:40 | Miami Heat | 52.8% | 1.89 | 1.90 (paddypower) | 52.6% | 0.3% | WATCH |
+| Cleveland Cavaliers @ Miami Heat | 2026-12-11T00:40 | Miami Heat | 52.8% | 1.89 | 1.90 (paddypower) | 52.6% | 0.3% | REJECT |
 | Edmonton Oilers @ Buffalo Sabres | 2026-12-11T00:10 | Edmonton Oilers | 52.1% | 1.92 | 1.90 (matchbook) | — | — | REJECT |
 | Portland Trail Blazers @ Dallas Mavericks | 2026-12-11T01:10 | Dallas Mavericks | 51.9% | 1.93 | 1.92 (matchbook) | — | — | REJECT |
 | Denver Nuggets @ Golden State Warriors | 2026-12-11T03:10 | Denver Nuggets | 51.6% | 1.94 | 1.94 (smarkets) | 52.1% | -0.8% | REJECT |

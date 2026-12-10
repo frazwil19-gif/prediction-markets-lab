@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-10T10:36:19.823828+00:00",
+ "generated_at": "2026-12-10T16:16:46.496249+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 222,
+  "runs": 223,
   "totals_over_runs": {
-   "events_scanned": 7021,
-   "valid_predictions": 27237,
-   "high_p_candidates": 7759,
-   "priced_candidates": 13693,
+   "events_scanned": 7049,
+   "valid_predictions": 27281,
+   "high_p_candidates": 7766,
+   "priced_candidates": 13712,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 248,
    "WATCH": 82,
-   "REJECT": 27288,
+   "REJECT": 27332,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
@@ -99,7 +99,7 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-10T07:16:41.404284+00:00",
+  "run_at": "2026-12-10T16:16:46.496249+00:00",
   "trigger": "workflow_dispatch",
   "rule_version": "bsv2-4",
   "events_scanned": "28",
@@ -108,34 +108,31 @@
   "priced_candidates": "19",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
-  "WATCH": "1",
-  "REJECT": "43",
+  "WATCH": "0",
+  "REJECT": "44",
   "paper_bets_added": "0",
-  "snapshots_added": "10",
+  "snapshots_added": "0",
   "money_card_qualified": "0",
   "football_fixtures_on_card": "48"
  },
  "latest_decisions": {
   "decisions": {
-   "REJECT": 43,
-   "WATCH": 1
+   "REJECT": 44
   },
   "reason_counts": {
+   "PRICE_STALE": 35,
    "ENGINE_STATUS_INELIGIBLE": 19,
    "NET_EV_NOT_POSITIVE": 17,
    "COMMISSION_UNKNOWN": 16,
    "P_BELOW_FLOOR": 9,
-   "NO_EXECUTABLE_PRICE": 9,
-   "PRICE_STALE": 1,
-   "NET_EV_BELOW_PAPER_GATE": 1
+   "NO_EXECUTABLE_PRICE": 9
   },
   "by_sport": {
    "americanfootball": {
     "REJECT": 1
    },
    "basketball": {
-    "REJECT": 12,
-    "WATCH": 1
+    "REJECT": 13
    },
    "football": {
     "REJECT": 19
@@ -155,8 +152,7 @@
     "REJECT": 1
    },
    "nba_moneyline.market": {
-    "REJECT": 12,
-    "WATCH": 1
+    "REJECT": 13
    },
    "nfl_moneyline.market": {
     "REJECT": 1
