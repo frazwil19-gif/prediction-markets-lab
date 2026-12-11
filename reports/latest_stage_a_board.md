@@ -1,4 +1,4 @@
-# STAGE A PREDICTION BOARD — 2026-12-11T11:40Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-11T16:16Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
@@ -29,7 +29,7 @@ Predictions: 219 · strong (P ≥ 70%): 53 on 34 events · strong by price statu
 | 21 | football | Heerenveen v Go Ahead Eagles | 2026-12-12T17:45 | double_chance | 1X | 77.8% | 77.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 22 | football | Heerenveen v Go Ahead Eagles | 2026-12-12T17:45 | double_chance | 12 | 77.8% | 77.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 23 | football | Liverpool v Leeds United | 2026-12-12T15:00 | double_chance | 1X | 77.2% | 77.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 24 | icehockey | New York Islanders @ Carolina Hurricanes | 2026-12-12T00:10 | moneyline | Carolina Hurricanes | 77.1% | 77.1% | — | — | nhl_moneyline.market | GATE_B | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN | — | — |
+| 24 | icehockey | New York Islanders @ Carolina Hurricanes | 2026-12-12T00:10 | moneyline | Carolina Hurricanes | 77.1% | 77.1% | — | — | nhl_moneyline.market | GATE_B | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
 | 25 | football | 1. FC Köln v RB Leipzig | 2026-12-12T14:30 | double_chance | 12 | 77.0% | 77.0% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 26 | football | FC Utrecht v Fortuna Sittard | 2026-12-12T15:30 | double_chance | 12 | 76.6% | 76.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 27 | football | Auxerre v Toulouse | 2026-12-11T19:45 | double_chance | X2 | 76.5% | 76.5% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |

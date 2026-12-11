@@ -1,7 +1,7 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-11T11:40:59.715755+00:00",
+ "generated_at": "2026-12-11T16:16:39.130792+00:00",
  "date": "2026-12-11",
  "summary": {
   "upcoming_events": 38,
@@ -30,48 +30,50 @@
    ">=95": 0
   },
   "settled_yesterday": 84,
-  "system": "HEALTHY",
-  "api_credits_last_observed": 293
+  "system": "DEGRADED",
+  "api_credits_last_observed": 291
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-11T11:40:59.715755+00:00",
-  "overall": "HEALTHY",
+  "generated_at": "2026-12-11T16:16:39.130792+00:00",
+  "overall": "DEGRADED",
   "outage_flag": false,
   "components": {
    "daily_scan": {
     "last": "2026-12-11T07:16:45.862312+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 4.4
+    "age_hours": 9.0
    },
    "settlement": {
     "last": "2026-12-10T09:24:11.786559+00:00",
     "status": "success",
-    "flag": "OK",
-    "age_hours": 26.3
+    "flag": "STALE",
+    "age_hours": 30.9
    },
    "tennis_board": {
-    "last": "2026-12-11T07:46:47.333208+00:00",
+    "last": "2026-12-11T16:16:36.679951+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 3.9
+    "age_hours": 0.0
    },
    "ci_tests": {
-    "last": "2026-12-11T11:40:42.747267+00:00",
+    "last": "2026-12-11T16:16:37.351143+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 293,
-   "observed_at": "2026-12-11T11:40:59.362624+00:00",
-   "source": "nba_credit_log.csv",
+   "remaining": 291,
+   "observed_at": "2026-12-11T16:16:36.679869+00:00",
+   "source": "credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
-  "warnings": [],
-  "stale_data_warning": false
+  "warnings": [
+   "settlement: STALE (last 2026-12-10T09:24:11.786559+00:00)"
+  ],
+  "stale_data_warning": true
  },
  "prospective_evidence": {
   "football_1x2.market_consensus": {

@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-11T11:41Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-11T16:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -88,7 +88,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Heerenveen v Go Ahead Eagles (2026-12-12T17:45) | double_chance: 1X | 77.8% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Heerenveen v Go Ahead Eagles (2026-12-12T17:45) | double_chance: 12 | 77.8% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Liverpool v Leeds United (2026-12-12T15:00) | double_chance: 1X | 77.2% | 1.30 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| New York Islanders @ Carolina Hurricanes (2026-12-12T00:10) | moneyline: Carolina Hurricanes | 77.1% | 1.30 | — | COMMISSION_UNKNOWN |
+| New York Islanders @ Carolina Hurricanes (2026-12-12T00:10) | moneyline: Carolina Hurricanes | 77.1% | 1.30 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | 1. FC Köln v RB Leipzig (2026-12-12T14:30) | double_chance: 12 | 77.0% | 1.30 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | FC Utrecht v Fortuna Sittard (2026-12-12T15:30) | double_chance: 12 | 76.6% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Auxerre v Toulouse (2026-12-11T19:45) | double_chance: X2 | 76.5% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -121,7 +121,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 101 · NO_EXECUTABLE_PRICE 99 · NET_EV_NOT_POSITIVE 95 · COMMISSION_UNKNOWN 15 · PRICE_STALE 5
+ENGINE_STATUS_INELIGIBLE 214 · PRICE_STALE 120 · P_BELOW_FLOOR 101 · NO_EXECUTABLE_PRICE 99 · NET_EV_NOT_POSITIVE 95 · COMMISSION_UNKNOWN 15
 
 ## 4. Research predictions — not money eligible
 

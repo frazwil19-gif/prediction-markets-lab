@@ -2,9 +2,11 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
+> **SYSTEM DEGRADED: settlement: STALE (last 2026-12-10T09:24:11.786559+00:00).** Predictions below may be incomplete or stale.
+
 Upcoming events: 38 · Valid predictions: 219 · Sports: basketball, football, icehockey
 Counts: >=70: 53 · >=75: 32 · >=80: 11 · >=85: 2 · >=90: 0 · >=95: 0
-Settled yesterday: 84 · System: **HEALTHY** · API credits (last observed): 293
+Settled yesterday: 84 · System: **DEGRADED** · API credits (last observed): 291
 
 ## Top predictions (P ≥ 80%)
 
@@ -39,9 +41,10 @@ Settled yesterday: 84 · System: **HEALTHY** · API credits (last observed): 293
 ## System health
 
 - daily_scan: OK (last 2026-12-11T07:16:45.862312+00:00)
-- settlement: OK (last 2026-12-10T09:24:11.786559+00:00)
-- tennis_board: OK (last 2026-12-11T07:46:47.333208+00:00)
-- ci_tests: OK (last 2026-12-11T11:40:42.747267+00:00)
+- settlement: STALE (last 2026-12-10T09:24:11.786559+00:00)
+- tennis_board: OK (last 2026-12-11T16:16:36.679951+00:00)
+- ci_tests: OK (last 2026-12-11T16:16:37.351143+00:00)
+- Warnings: settlement: STALE (last 2026-12-10T09:24:11.786559+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
