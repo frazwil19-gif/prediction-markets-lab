@@ -4,7 +4,7 @@ _Paper research board: what is most likely to happen. Not a betting card (see th
 
 Upcoming events: 38 · Valid predictions: 219 · Sports: basketball, football, icehockey
 Counts: >=70: 53 · >=75: 32 · >=80: 11 · >=85: 2 · >=90: 0 · >=95: 0
-Settled yesterday: 84 · System: **HEALTHY** · API credits (last observed): 296
+Settled yesterday: 84 · System: **HEALTHY** · API credits (last observed): 293
 
 ## Top predictions (P ≥ 80%)
 
@@ -31,8 +31,8 @@ Settled yesterday: 84 · System: **HEALTHY** · API credits (last observed): 296
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 281 | 250 | EARLY | 34 | 84.0% → 91.2% |
-| nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 182 | EARLY | 0 | — → — |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 281 | 263 | EARLY | 34 | 84.0% → 91.2% |
+| nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 196 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2169 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
@@ -41,7 +41,7 @@ Settled yesterday: 84 · System: **HEALTHY** · API credits (last observed): 296
 - daily_scan: OK (last 2026-12-11T07:16:45.862312+00:00)
 - settlement: OK (last 2026-12-10T09:24:11.786559+00:00)
 - tennis_board: OK (last 2026-12-11T07:46:47.333208+00:00)
-- ci_tests: OK (last 2026-12-11T07:46:48.037223+00:00)
+- ci_tests: OK (last 2026-12-11T11:40:42.747267+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 

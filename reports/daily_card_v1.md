@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-11T07:46Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-11T11:41Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 213 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 52 · research predictions: 0
+Predictions in the next window: 219 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 53 · research predictions: 0
 
 ## 1. Best predictions today
 
@@ -108,6 +108,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Nice v RC Lens (2026-12-12T19:45) | double_chance: 12 | 73.8% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Ipswich Town v Newcastle United (2026-12-12T15:00) | double_chance: 12 | 73.6% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Hamburger SV v FC Schalke 04 (2026-12-11T19:30) | double_chance: 12 | 73.1% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| FC Zwolle v Excelsior (2026-12-12T20:00) | double_chance: 12 | 72.9% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Falkirk F.C. v Aberdeen (2026-12-12T15:00) | double_chance: 12 | 72.9% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Ipswich Town v Newcastle United (2026-12-12T15:00) | double_chance: X2 | 72.8% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Fulham v Brentford (2026-12-12T15:00) | double_chance: 12 | 72.6% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -120,7 +121,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 208 · P_BELOW_FLOOR 98 · NO_EXECUTABLE_PRICE 96 · NET_EV_NOT_POSITIVE 92 · COMMISSION_UNKNOWN 15 · PRICE_STALE 5
+ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 101 · NO_EXECUTABLE_PRICE 99 · NET_EV_NOT_POSITIVE 95 · COMMISSION_UNKNOWN 15 · PRICE_STALE 5
 
 ## 4. Research predictions — not money eligible
 
