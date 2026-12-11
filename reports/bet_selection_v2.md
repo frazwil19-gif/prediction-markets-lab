@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-11T07:16Z · events scanned 33 · valid predictions 214 · high-P (≥70%) 52 · priced 103 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 214 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-11T07:46Z · events scanned 38 · valid predictions 219 · high-P (≥70%) 53 · priced 105 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 219 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 101 · NO_EXECUTABLE_PRICE 99 · NET_EV_NOT_POSITIVE 93 · COMMISSION_UNKNOWN 12 · PRICE_STALE 5
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 101 · NO_EXECUTABLE_PRICE 99 · NET_EV_NOT_POSITIVE 95 · COMMISSION_UNKNOWN 15 · PRICE_STALE 5
 
 ## Candidates (latest run, best price per prediction)
 
@@ -35,6 +35,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 101 · 
 | Heerenveen v Go Ahead Eagles | 2026-12-12T17:45 | 1X | 77.8% | 1.29 | — | — | — | REJECT |
 | Heerenveen v Go Ahead Eagles | 2026-12-12T17:45 | 12 | 77.8% | 1.29 | — | — | — | REJECT |
 | Liverpool v Leeds United | 2026-12-12T15:00 | 1X | 77.2% | 1.30 | — | — | — | REJECT |
+| New York Islanders @ Carolina Hurricanes | 2026-12-12T00:10 | Carolina Hurricanes | 77.1% | 1.30 | 1.26 (matchbook) | — | — | REJECT |
 | 1. FC Köln v RB Leipzig | 2026-12-12T14:30 | 12 | 77.0% | 1.30 | — | — | — | REJECT |
 | FC Utrecht v Fortuna Sittard | 2026-12-12T15:30 | 12 | 76.6% | 1.31 | — | — | — | REJECT |
 | Auxerre v Toulouse | 2026-12-11T19:45 | X2 | 76.5% | 1.31 | — | — | — | REJECT |
@@ -51,7 +52,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 101 · 
 | Auxerre v Toulouse | 2026-12-11T19:45 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
 | Kilmarnock v Dundee FC | 2026-12-12T15:00 | 1X | 74.3% | 1.35 | — | — | — | REJECT |
 | 1. FC Köln v RB Leipzig | 2026-12-12T14:30 | X2 | 74.1% | 1.35 | — | — | — | REJECT |
-| Nice v RC Lens | 2026-12-12T19:45 | 12 | 73.8% | 1.36 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
