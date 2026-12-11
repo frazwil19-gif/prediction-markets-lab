@@ -1,12 +1,12 @@
-# BET-SELECTION V2 — PAPER RESEARCH (2026-12-10)
+# BET-SELECTION V2 — PAPER RESEARCH (2026-12-11)
 
 _Paper only. Real money disabled. Not a betting card; the Money Card is separate and unchanged._
 
 ## Latest run funnel
 
-Run 2026-12-10T23:51Z · events scanned 58 · valid predictions 239 · high-P (≥70%) 55 · priced 105 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 239 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-11T07:16Z · events scanned 33 · valid predictions 214 · high-P (≥70%) 52 · priced 103 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 214 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 100 · NO_EXECUTABLE_PRICE 99 · NET_EV_NOT_POSITIVE 90 · COMMISSION_UNKNOWN 35 · PRICE_STALE 25
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 101 · NO_EXECUTABLE_PRICE 99 · NET_EV_NOT_POSITIVE 93 · COMMISSION_UNKNOWN 12 · PRICE_STALE 5
 
 ## Candidates (latest run, best price per prediction)
 
@@ -36,11 +36,9 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 100 · 
 | Heerenveen v Go Ahead Eagles | 2026-12-12T17:45 | 12 | 77.8% | 1.29 | — | — | — | REJECT |
 | Liverpool v Leeds United | 2026-12-12T15:00 | 1X | 77.2% | 1.30 | — | — | — | REJECT |
 | 1. FC Köln v RB Leipzig | 2026-12-12T14:30 | 12 | 77.0% | 1.30 | — | — | — | REJECT |
-| Minnesota Timberwolves @ Sacramento Kings | 2026-12-11T03:10 | Minnesota Timberwolves | 76.6% | 1.31 | 1.27 (matchbook) | — | — | REJECT |
 | FC Utrecht v Fortuna Sittard | 2026-12-12T15:30 | 12 | 76.6% | 1.31 | — | — | — | REJECT |
 | Auxerre v Toulouse | 2026-12-11T19:45 | X2 | 76.5% | 1.31 | — | — | — | REJECT |
 | Sheffield United v Burnley | 2026-12-12T15:00 | 1X | 76.5% | 1.31 | — | — | — | REJECT |
-| Houston Rockets @ Los Angeles Clippers | 2026-12-11T03:40 | Houston Rockets | 76.0% | 1.31 | 1.27 (matchbook) | — | — | REJECT |
 | Cardiff City v Southampton | 2026-12-12T15:00 | 12 | 75.9% | 1.32 | — | — | — | REJECT |
 | Borussia Monchengladbach v Eintracht Frankfurt | 2026-12-12T17:30 | 12 | 75.7% | 1.32 | — | — | — | REJECT |
 | Brest v Troyes | 2026-12-12T19:45 | 12 | 75.1% | 1.33 | — | — | — | REJECT |
@@ -52,12 +50,14 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · P_BELOW_FLOOR 100 · 
 | Kilmarnock v Dundee FC | 2026-12-12T15:00 | 12 | 74.5% | 1.34 | — | — | — | REJECT |
 | Auxerre v Toulouse | 2026-12-11T19:45 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
 | Kilmarnock v Dundee FC | 2026-12-12T15:00 | 1X | 74.3% | 1.35 | — | — | — | REJECT |
+| 1. FC Köln v RB Leipzig | 2026-12-12T14:30 | X2 | 74.1% | 1.35 | — | — | — | REJECT |
+| Nice v RC Lens | 2026-12-12T19:45 | 12 | 73.8% | 1.36 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 73 · no-bet days 69 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10)
+Days evaluated 74 · no-bet days 70 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 
