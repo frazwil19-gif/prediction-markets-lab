@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2026-12-12T10:58Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-12T11:56Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 316 · strong (P ≥ 70%): 79 on 48 events · strong by price status: POOR_PAYOUT 2 · PRICE_UNAVAILABLE 77
+Predictions: 316 · strong (P ≥ 70%): 79 on 48 events · strong by price status: PRICE_QUALITY_FAIL 2 · PRICE_UNAVAILABLE 77
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Predictions: 316 · strong (P ≥ 70%): 79 on 48 events · strong by price statu
 | 6 | football | Paris Saint Germain v Paris FC | 2026-12-12T16:15 | double_chance | 1X | 84.8% | 84.8% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 7 | football | Wolverhampton Wanderers v Millwall | 2026-12-12T15:00 | double_chance | 1X | 84.8% | 84.8% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 8 | football | Preston North End v Middlesbrough | 2026-12-12T12:30 | double_chance | X2 | 84.7% | 84.7% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 9 | football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1x2 | home | 84.6% | 84.6% | — | 2.2% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.13 (coral) | -4.6% |
+| 9 | football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1x2 | home | 84.6% | 84.6% | — | 2.2% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 | 10 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | double_chance | 12 | 83.5% | 83.5% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 11 | football | Queens Park Rangers v Watford | 2026-12-12T12:30 | double_chance | 1X | 83.3% | 83.3% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 12 | football | Arsenal v Bournemouth | 2026-12-13T14:00 | double_chance | 1X | 82.0% | 82.0% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
@@ -50,7 +50,7 @@ Predictions: 316 · strong (P ≥ 70%): 79 on 48 events · strong by price statu
 | 42 | football | Brighton and Hove Albion v Everton | 2026-12-13T14:00 | double_chance | 12 | 75.9% | 75.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 43 | football | Cardiff City v Southampton | 2026-12-12T15:00 | double_chance | 12 | 75.9% | 75.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 44 | football | Borussia Monchengladbach v Eintracht Frankfurt | 2026-12-12T17:30 | double_chance | 12 | 75.7% | 75.7% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 45 | basketball | Milwaukee Bucks @ Memphis Grizzlies | 2026-12-12T22:10 | moneyline | Memphis Grizzlies | 75.7% | 75.7% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.29 (skybet) | -2.4% |
+| 45 | basketball | Milwaukee Bucks @ Memphis Grizzlies | 2026-12-12T22:10 | moneyline | Memphis Grizzlies | 75.7% | 75.7% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 | 46 | football | Brest v Troyes | 2026-12-12T19:45 | double_chance | 12 | 75.1% | 75.1% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 47 | football | Angers v Strasbourg | 2026-12-12T19:45 | double_chance | X2 | 75.0% | 75.0% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 48 | football | Liverpool v Leeds United | 2026-12-12T15:00 | double_chance | 12 | 75.0% | 75.0% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
