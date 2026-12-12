@@ -1,7 +1,7 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-12T07:49:51.120616+00:00",
+ "generated_at": "2026-12-12T10:58:53.707265+00:00",
  "date": "2026-12-12",
  "summary": {
   "upcoming_events": 56,
@@ -34,30 +34,30 @@
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-12T07:49:51.120616+00:00",
+  "generated_at": "2026-12-12T10:58:53.707265+00:00",
   "overall": "DEGRADED",
-  "outage_flag": false,
+  "outage_flag": true,
   "components": {
    "daily_scan": {
     "last": "2026-12-12T07:16:32.672432+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 0.6
+    "age_hours": 3.7
    },
    "settlement": {
     "last": "2026-12-10T09:24:11.786559+00:00",
     "status": "success",
-    "flag": "STALE",
-    "age_hours": 46.4
+    "flag": "OUTAGE",
+    "age_hours": 49.6
    },
    "tennis_board": {
     "last": "2026-12-12T07:49:47.622443+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 0.0
+    "age_hours": 3.2
    },
    "ci_tests": {
-    "last": "2026-12-12T07:49:48.192575+00:00",
+    "last": "2026-12-12T10:58:31.939440+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
@@ -70,7 +70,7 @@
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
   "warnings": [
-   "settlement: STALE (last 2026-12-10T09:24:11.786559+00:00)"
+   "settlement: OUTAGE (last 2026-12-10T09:24:11.786559+00:00)"
   ],
   "stale_data_warning": true
  },

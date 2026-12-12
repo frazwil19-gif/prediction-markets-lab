@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:24:11.456307+00:00",
+ "generated_at": "2026-12-12T10:58:55.556353+00:00",
  "mode": "PAPER \u2014 unattended prospective validation; stakes SIMULATED",
  "windows": {
   "weekly": {
@@ -48,17 +48,16 @@
      }
     }
    },
-   "candidates_evaluated": 680,
+   "candidates_evaluated": 530,
    "qualified_in_shadow": 0,
    "qualification_rate": 0.0,
    "rejections": {
-    "ENGINE_STATUS_INELIGIBLE": 586,
-    "P_BELOW_FLOOR": 287,
-    "NO_EXECUTABLE_PRICE": 264,
-    "NET_EV_NOT_POSITIVE": 241,
-    "COMMISSION_UNKNOWN": 107,
-    "PRICE_STALE": 1,
-    "NET_EV_BELOW_PAPER_GATE": 1
+    "ENGINE_STATUS_INELIGIBLE": 431,
+    "NET_EV_NOT_POSITIVE": 223,
+    "P_BELOW_FLOOR": 206,
+    "NO_EXECUTABLE_PRICE": 192,
+    "COMMISSION_UNKNOWN": 80,
+    "PRICE_STALE": 2
    },
    "by": {
     "sport": {},
@@ -97,35 +96,23 @@
   },
   "monthly": {
    "metrics": {
-    "orders": 1,
-    "settled": 1,
+    "orders": 0,
+    "settled": 0,
     "open": 0,
-    "expected_wins": 0.63,
-    "actual_wins": 1,
-    "expected_profit_gbp": 0.02,
-    "realised_paper_profit_gbp": 0.62,
-    "roi": 0.62,
+    "expected_wins": 0,
+    "actual_wins": 0,
+    "expected_profit_gbp": 0,
+    "realised_paper_profit_gbp": 0,
+    "roi": null,
     "max_drawdown_gbp": 0.0,
-    "brier": 0.1362,
-    "log_loss": 0.4605,
-    "calibration": {
-     "60-69%": {
-      "n": 1,
-      "mean_p": 0.631,
-      "win_rate": 1.0
-     }
-    },
+    "brier": null,
+    "log_loss": null,
+    "calibration": {},
     "avg_odds": {
-     "n": 1,
-     "mean": 1.62,
-     "median": 1.62,
-     "positive_rate": 1.0
+     "n": 0
     },
     "ev": {
-     "n": 1,
-     "mean": 0.0222,
-     "median": 0.0222,
-     "positive_rate": 1.0
+     "n": 0
     },
     "clv_fair": {
      "n": 0
@@ -133,293 +120,74 @@
     "clv_price": {
      "n": 0
     },
-    "close_coverage": 0.0,
-    "unique_events": 1,
+    "close_coverage": null,
+    "unique_events": 0,
     "hypothetical": {
      "\u00a31": {
-      "turnover": 1.0,
-      "expected_profit": 0.02,
-      "realised": 0.62
+      "turnover": 0,
+      "expected_profit": 0,
+      "realised": 0
      },
      "\u00a35": {
-      "turnover": 5.0,
-      "expected_profit": 0.11,
-      "realised": 3.1
+      "turnover": 0,
+      "expected_profit": 0,
+      "realised": 0
      },
      "\u00a310": {
-      "turnover": 10.0,
-      "expected_profit": 0.22,
-      "realised": 6.2
+      "turnover": 0,
+      "expected_profit": 0,
+      "realised": 0
      }
     }
    },
-   "candidates_evaluated": 2024,
-   "qualified_in_shadow": 1,
-   "qualification_rate": 0.0005,
+   "candidates_evaluated": 2319,
+   "qualified_in_shadow": 0,
+   "qualification_rate": 0.0,
    "rejections": {
-    "ENGINE_STATUS_INELIGIBLE": 1728,
-    "P_BELOW_FLOOR": 811,
-    "NO_EXECUTABLE_PRICE": 801,
-    "NET_EV_NOT_POSITIVE": 778,
-    "COMMISSION_UNKNOWN": 233,
-    "PRICE_STALE": 10,
-    "NET_EV_BELOW_PAPER_GATE": 5,
+    "ENGINE_STATUS_INELIGIBLE": 2037,
+    "P_BELOW_FLOOR": 957,
+    "NO_EXECUTABLE_PRICE": 945,
+    "NET_EV_NOT_POSITIVE": 896,
+    "COMMISSION_UNKNOWN": 245,
+    "PRICE_STALE": 11,
     "PREDICTION_NOT_VALID": 3,
+    "NET_EV_BELOW_PAPER_GATE": 3,
     "EXCHANGE_SPREAD_TOO_WIDE": 1
    },
    "by": {
-    "sport": {
-     "tennis": {
-      "orders": 1,
-      "settled": 1,
-      "open": 0,
-      "expected_wins": 0.63,
-      "actual_wins": 1,
-      "expected_profit_gbp": 0.02,
-      "realised_paper_profit_gbp": 0.62,
-      "roi": 0.62,
-      "max_drawdown_gbp": 0.0,
-      "brier": 0.1362,
-      "log_loss": 0.4605,
-      "calibration": {
-       "60-69%": {
-        "n": 1,
-        "mean_p": 0.631,
-        "win_rate": 1.0
-       }
-      },
-      "avg_odds": {
-       "n": 1,
-       "mean": 1.62,
-       "median": 1.62,
-       "positive_rate": 1.0
-      },
-      "ev": {
-       "n": 1,
-       "mean": 0.0222,
-       "median": 0.0222,
-       "positive_rate": 1.0
-      },
-      "clv_fair": {
-       "n": 0
-      },
-      "clv_price": {
-       "n": 0
-      },
-      "close_coverage": 0.0,
-      "unique_events": 1,
-      "hypothetical": {
-       "\u00a31": {
-        "turnover": 1.0,
-        "expected_profit": 0.02,
-        "realised": 0.62
-       }
-      }
-     }
-    },
-    "market": {
-     "match_winner": {
-      "orders": 1,
-      "settled": 1,
-      "open": 0,
-      "expected_wins": 0.63,
-      "actual_wins": 1,
-      "expected_profit_gbp": 0.02,
-      "realised_paper_profit_gbp": 0.62,
-      "roi": 0.62,
-      "max_drawdown_gbp": 0.0,
-      "brier": 0.1362,
-      "log_loss": 0.4605,
-      "calibration": {
-       "60-69%": {
-        "n": 1,
-        "mean_p": 0.631,
-        "win_rate": 1.0
-       }
-      },
-      "avg_odds": {
-       "n": 1,
-       "mean": 1.62,
-       "median": 1.62,
-       "positive_rate": 1.0
-      },
-      "ev": {
-       "n": 1,
-       "mean": 0.0222,
-       "median": 0.0222,
-       "positive_rate": 1.0
-      },
-      "clv_fair": {
-       "n": 0
-      },
-      "clv_price": {
-       "n": 0
-      },
-      "close_coverage": 0.0,
-      "unique_events": 1,
-      "hypothetical": {
-       "\u00a31": {
-        "turnover": 1.0,
-        "expected_profit": 0.02,
-        "realised": 0.62
-       }
-      }
-     }
-    },
-    "engine_id": {
-     "wta_match_winner.betfair_market": {
-      "orders": 1,
-      "settled": 1,
-      "open": 0,
-      "expected_wins": 0.63,
-      "actual_wins": 1,
-      "expected_profit_gbp": 0.02,
-      "realised_paper_profit_gbp": 0.62,
-      "roi": 0.62,
-      "max_drawdown_gbp": 0.0,
-      "brier": 0.1362,
-      "log_loss": 0.4605,
-      "calibration": {
-       "60-69%": {
-        "n": 1,
-        "mean_p": 0.631,
-        "win_rate": 1.0
-       }
-      },
-      "avg_odds": {
-       "n": 1,
-       "mean": 1.62,
-       "median": 1.62,
-       "positive_rate": 1.0
-      },
-      "ev": {
-       "n": 1,
-       "mean": 0.0222,
-       "median": 0.0222,
-       "positive_rate": 1.0
-      },
-      "clv_fair": {
-       "n": 0
-      },
-      "clv_price": {
-       "n": 0
-      },
-      "close_coverage": 0.0,
-      "unique_events": 1,
-      "hypothetical": {
-       "\u00a31": {
-        "turnover": 1.0,
-        "expected_profit": 0.02,
-        "realised": 0.62
-       }
-      }
-     }
-    },
-    "execution_class": {
-     "BOOKMAKER_ONLY": {
-      "orders": 1,
-      "settled": 1,
-      "open": 0,
-      "expected_wins": 0.63,
-      "actual_wins": 1,
-      "expected_profit_gbp": 0.02,
-      "realised_paper_profit_gbp": 0.62,
-      "roi": 0.62,
-      "max_drawdown_gbp": 0.0,
-      "brier": 0.1362,
-      "log_loss": 0.4605,
-      "calibration": {
-       "60-69%": {
-        "n": 1,
-        "mean_p": 0.631,
-        "win_rate": 1.0
-       }
-      },
-      "avg_odds": {
-       "n": 1,
-       "mean": 1.62,
-       "median": 1.62,
-       "positive_rate": 1.0
-      },
-      "ev": {
-       "n": 1,
-       "mean": 0.0222,
-       "median": 0.0222,
-       "positive_rate": 1.0
-      },
-      "clv_fair": {
-       "n": 0
-      },
-      "clv_price": {
-       "n": 0
-      },
-      "close_coverage": 0.0,
-      "unique_events": 1,
-      "hypothetical": {
-       "\u00a31": {
-        "turnover": 1.0,
-        "expected_profit": 0.02,
-        "realised": 0.62
-       }
-      }
-     }
-    }
+    "sport": {},
+    "market": {},
+    "engine_id": {},
+    "execution_class": {}
    },
    "concentration": {
     "sport": {
-     "top": [
-      "tennis",
-      1
-     ],
-     "top_share": 1.0,
-     "counts": {
-      "tennis": 1
-     }
+     "top": null,
+     "top_share": null,
+     "counts": {}
     },
     "engine_id": {
-     "top": [
-      "wta_match_winner.betfair_market",
-      1
-     ],
-     "top_share": 1.0,
-     "counts": {
-      "wta_match_winner.betfair_market": 1
-     }
+     "top": null,
+     "top_share": null,
+     "counts": {}
     },
     "source": {
-     "top": [
-      "boylesports",
-      1
-     ],
-     "top_share": 1.0,
-     "counts": {
-      "boylesports": 1
-     }
+     "top": null,
+     "top_share": null,
+     "counts": {}
     },
     "execution_class": {
-     "top": [
-      "BOOKMAKER_ONLY",
-      1
-     ],
-     "top_share": 1.0,
-     "counts": {
-      "BOOKMAKER_ONLY": 1
-     }
+     "top": null,
+     "top_share": null,
+     "counts": {}
     },
     "market": {
-     "top": [
-      "match_winner",
-      1
-     ],
-     "top_share": 1.0,
-     "counts": {
-      "match_winner": 1
-     }
+     "top": null,
+     "top_share": null,
+     "counts": {}
     }
    },
-   "data_failures": {
-    "NO_CLOSE_CAPTURED": 1
-   }
+   "data_failures": {}
   },
   "all": {
    "metrics": {
@@ -492,19 +260,19 @@
      }
     }
    },
-   "candidates_evaluated": 5457,
+   "candidates_evaluated": 5779,
    "qualified_in_shadow": 3,
    "qualification_rate": 0.0005,
    "rejections": {
-    "ENGINE_STATUS_INELIGIBLE": 4458,
-    "NET_EV_NOT_POSITIVE": 2330,
-    "P_BELOW_FLOOR": 2098,
-    "NO_EXECUTABLE_PRICE": 2079,
-    "COMMISSION_UNKNOWN": 549,
-    "PRICE_STALE": 74,
+    "ENGINE_STATUS_INELIGIBLE": 4767,
+    "NET_EV_NOT_POSITIVE": 2466,
+    "P_BELOW_FLOOR": 2244,
+    "NO_EXECUTABLE_PRICE": 2223,
+    "COMMISSION_UNKNOWN": 568,
+    "PRICE_STALE": 75,
     "PREDICTION_NOT_VALID": 66,
     "EXCHANGE_SPREAD_TOO_WIDE": 34,
-    "NET_EV_BELOW_PAPER_GATE": 14,
+    "NET_EV_BELOW_PAPER_GATE": 13,
     "PROBABILITY_NOT_SAME_SNAPSHOT": 7,
     "ODDS_BELOW_PAYOUT_FLOOR": 3
    },
