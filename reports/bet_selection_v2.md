@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-12T00:18Z · events scanned 50 · valid predictions 310 · high-P (≥70%) 78 · priced 151 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 310 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-12T07:16Z · events scanned 48 · valid predictions 308 · high-P (≥70%) 78 · priced 152 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 308 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 308 · P_BELOW_FLOOR 145 · NO_EXECUTABLE_PRICE 144 · NET_EV_NOT_POSITIVE 130 · COMMISSION_UNKNOWN 15 · PRICE_STALE 7
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 308 · P_BELOW_FLOOR 145 · NO_EXECUTABLE_PRICE 144 · NET_EV_NOT_POSITIVE 130 · COMMISSION_UNKNOWN 12 · PRICE_STALE 5
 
 ## Candidates (latest run, best price per prediction)
 
@@ -17,10 +17,10 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 308 · P_BELOW_FLOOR 145 · 
 | Ajax v SC Cambuur | 2026-12-13T19:00 | 1X | 86.1% | 1.16 | — | — | — | REJECT |
 | West Ham United v Bristol City | 2026-12-12T15:00 | 1X | 85.9% | 1.16 | — | — | — | REJECT |
 | VfB Stuttgart v Union Berlin | 2026-12-12T14:30 | 1X | 85.8% | 1.16 | — | — | — | REJECT |
-| PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | home | 84.9% | 1.18 | 1.12 (coral) | 89.3% | -5.0% | REJECT |
 | Paris Saint Germain v Paris FC | 2026-12-12T16:15 | 1X | 84.8% | 1.18 | — | — | — | REJECT |
 | Wolverhampton Wanderers v Millwall | 2026-12-12T15:00 | 1X | 84.8% | 1.18 | — | — | — | REJECT |
 | Preston North End v Middlesbrough | 2026-12-12T12:30 | X2 | 84.7% | 1.18 | — | — | — | REJECT |
+| PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | home | 84.4% | 1.18 | 1.13 (coral) | 88.5% | -4.6% | REJECT |
 | Ajax v SC Cambuur | 2026-12-13T19:00 | 12 | 83.5% | 1.20 | — | — | — | REJECT |
 | Queens Park Rangers v Watford | 2026-12-12T12:30 | 1X | 83.3% | 1.20 | — | — | — | REJECT |
 | Arsenal v Bournemouth | 2026-12-13T14:00 | 1X | 82.0% | 1.22 | — | — | — | REJECT |

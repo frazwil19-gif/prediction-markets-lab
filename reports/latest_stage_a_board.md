@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2026-12-12T00:18Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-12T07:16Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 310 · strong (P ≥ 70%): 78 on 47 events · strong by price status: POOR_PAYOUT 1 · PRICE_UNAVAILABLE 77
+Predictions: 308 · strong (P ≥ 70%): 78 on 47 events · strong by price status: POOR_PAYOUT 1 · PRICE_UNAVAILABLE 77
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Predictions: 310 · strong (P ≥ 70%): 78 on 47 events · strong by price statu
 | 6 | football | Paris Saint Germain v Paris FC | 2026-12-12T16:15 | double_chance | 1X | 84.8% | 84.8% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 7 | football | Wolverhampton Wanderers v Millwall | 2026-12-12T15:00 | double_chance | 1X | 84.8% | 84.8% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 8 | football | Preston North End v Middlesbrough | 2026-12-12T12:30 | double_chance | X2 | 84.7% | 84.7% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 9 | football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1x2 | home | 84.6% | 84.6% | — | 2.2% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.12 (coral) | -5.0% |
+| 9 | football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1x2 | home | 84.6% | 84.6% | — | 2.2% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.13 (coral) | -4.6% |
 | 10 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | double_chance | 12 | 83.5% | 83.5% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 11 | football | Queens Park Rangers v Watford | 2026-12-12T12:30 | double_chance | 1X | 83.3% | 83.3% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 12 | football | Arsenal v Bournemouth | 2026-12-13T14:00 | double_chance | 1X | 82.0% | 82.0% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |

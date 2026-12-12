@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-12T00:18:06.630630+00:00",
+ "generated_at": "2026-12-12T07:16:34.250469+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 228,
+  "runs": 229,
   "totals_over_runs": {
-   "events_scanned": 7266,
-   "valid_predictions": 28482,
-   "high_p_candidates": 8057,
-   "priced_candidates": 14281,
+   "events_scanned": 7314,
+   "valid_predictions": 28790,
+   "high_p_candidates": 8135,
+   "priced_candidates": 14433,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 248,
    "WATCH": 82,
-   "REJECT": 28533,
+   "REJECT": 28841,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
@@ -101,17 +101,17 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-12T00:18:06.630630+00:00",
-  "trigger": "schedule",
+  "run_at": "2026-12-12T07:16:34.250469+00:00",
+  "trigger": "workflow_dispatch",
   "rule_version": "bsv2-4",
-  "events_scanned": "50",
-  "valid_predictions": "310",
+  "events_scanned": "48",
+  "valid_predictions": "308",
   "high_p_candidates": "78",
-  "priced_candidates": "151",
+  "priced_candidates": "152",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
   "WATCH": "0",
-  "REJECT": "310",
+  "REJECT": "308",
   "paper_bets_added": "0",
   "snapshots_added": "164",
   "money_card_qualified": "0",
@@ -119,25 +119,19 @@
  },
  "latest_decisions": {
   "decisions": {
-   "REJECT": 310
+   "REJECT": 308
   },
   "reason_counts": {
    "ENGINE_STATUS_INELIGIBLE": 308,
    "P_BELOW_FLOOR": 145,
    "NO_EXECUTABLE_PRICE": 144,
    "NET_EV_NOT_POSITIVE": 130,
-   "COMMISSION_UNKNOWN": 15,
-   "PRICE_STALE": 7
+   "COMMISSION_UNKNOWN": 12,
+   "PRICE_STALE": 5
   },
   "by_sport": {
-   "basketball": {
-    "REJECT": 1
-   },
    "football": {
     "REJECT": 308
-   },
-   "icehockey": {
-    "REJECT": 1
    }
   },
   "by_engine": {
@@ -149,12 +143,6 @@
    },
    "football_ou25.market": {
     "REJECT": 20
-   },
-   "nba_moneyline.market": {
-    "REJECT": 1
-   },
-   "nhl_moneyline.market": {
-    "REJECT": 1
    }
   }
  },
