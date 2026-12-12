@@ -1,63 +1,63 @@
-# BET-SELECTION V2 — PAPER RESEARCH (2026-12-11)
+# BET-SELECTION V2 — PAPER RESEARCH (2026-12-12)
 
 _Paper only. Real money disabled. Not a betting card; the Money Card is separate and unchanged._
 
 ## Latest run funnel
 
-Run 2026-12-11T16:16Z · events scanned 38 · valid predictions 219 · high-P (≥70%) 53 · priced 105 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 219 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-12T00:18Z · events scanned 50 · valid predictions 310 · high-P (≥70%) 78 · priced 151 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 310 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 214 · PRICE_STALE 120 · P_BELOW_FLOOR 101 · NO_EXECUTABLE_PRICE 99 · NET_EV_NOT_POSITIVE 95 · COMMISSION_UNKNOWN 15
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 308 · P_BELOW_FLOOR 145 · NO_EXECUTABLE_PRICE 144 · NET_EV_NOT_POSITIVE 130 · COMMISSION_UNKNOWN 15 · PRICE_STALE 7
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
+| PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1X | 93.9% | 1.06 | — | — | — | REJECT |
+| PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 12 | 90.6% | 1.10 | — | — | — | REJECT |
+| Ajax v SC Cambuur | 2026-12-13T19:00 | 1X | 86.1% | 1.16 | — | — | — | REJECT |
 | West Ham United v Bristol City | 2026-12-12T15:00 | 1X | 85.9% | 1.16 | — | — | — | REJECT |
 | VfB Stuttgart v Union Berlin | 2026-12-12T14:30 | 1X | 85.8% | 1.16 | — | — | — | REJECT |
+| PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | home | 84.9% | 1.18 | 1.12 (coral) | 89.3% | -5.0% | REJECT |
 | Paris Saint Germain v Paris FC | 2026-12-12T16:15 | 1X | 84.8% | 1.18 | — | — | — | REJECT |
 | Wolverhampton Wanderers v Millwall | 2026-12-12T15:00 | 1X | 84.8% | 1.18 | — | — | — | REJECT |
 | Preston North End v Middlesbrough | 2026-12-12T12:30 | X2 | 84.7% | 1.18 | — | — | — | REJECT |
+| Ajax v SC Cambuur | 2026-12-13T19:00 | 12 | 83.5% | 1.20 | — | — | — | REJECT |
 | Queens Park Rangers v Watford | 2026-12-12T12:30 | 1X | 83.3% | 1.20 | — | — | — | REJECT |
+| Arsenal v Bournemouth | 2026-12-13T14:00 | 1X | 82.0% | 1.22 | — | — | — | REJECT |
 | VfB Stuttgart v Union Berlin | 2026-12-12T14:30 | 12 | 81.9% | 1.22 | — | — | — | REJECT |
+| Hearts v Motherwell | 2026-12-13T15:00 | 1X | 81.7% | 1.22 | — | — | — | REJECT |
 | Borussia Dortmund v Augsburg | 2026-12-12T14:30 | 1X | 81.3% | 1.23 | — | — | — | REJECT |
 | Paris Saint Germain v Paris FC | 2026-12-12T16:15 | 12 | 81.0% | 1.24 | — | — | — | REJECT |
 | Manchester City v Chelsea | 2026-12-12T17:30 | 1X | 80.6% | 1.24 | — | — | — | REJECT |
 | West Ham United v Bristol City | 2026-12-12T15:00 | 12 | 80.6% | 1.24 | — | — | — | REJECT |
 | Borussia Dortmund v Augsburg | 2026-12-12T14:30 | 12 | 79.9% | 1.25 | — | — | — | REJECT |
 | Preston North End v Middlesbrough | 2026-12-12T12:30 | 12 | 79.8% | 1.25 | — | — | — | REJECT |
+| Brighton and Hove Albion v Everton | 2026-12-13T14:00 | 1X | 79.6% | 1.26 | — | — | — | REJECT |
 | Dundee United v St Mirren | 2026-12-12T15:00 | 1X | 79.0% | 1.27 | — | — | — | REJECT |
+| AZ Alkmaar v NEC Nijmegen | 2026-12-13T15:45 | 1X | 79.0% | 1.27 | — | — | — | REJECT |
 | Wolverhampton Wanderers v Millwall | 2026-12-12T15:00 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | Manchester City v Chelsea | 2026-12-12T17:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
+| Hearts v Motherwell | 2026-12-13T15:00 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | FC Utrecht v Fortuna Sittard | 2026-12-12T15:30 | 1X | 78.9% | 1.27 | — | — | — | REJECT |
 | Dundee United v St Mirren | 2026-12-12T15:00 | 12 | 78.5% | 1.27 | — | — | — | REJECT |
+| AZ Alkmaar v NEC Nijmegen | 2026-12-13T15:45 | 12 | 78.3% | 1.28 | — | — | — | REJECT |
 | Queens Park Rangers v Watford | 2026-12-12T12:30 | 12 | 78.1% | 1.28 | — | — | — | REJECT |
 | Brest v Troyes | 2026-12-12T19:45 | 1X | 78.0% | 1.28 | — | — | — | REJECT |
 | Heerenveen v Go Ahead Eagles | 2026-12-12T17:45 | 1X | 77.8% | 1.29 | — | — | — | REJECT |
 | Heerenveen v Go Ahead Eagles | 2026-12-12T17:45 | 12 | 77.8% | 1.29 | — | — | — | REJECT |
+| TSG Hoffenheim v Bayern Munich | 2026-12-13T16:30 | 12 | 77.5% | 1.29 | — | — | — | REJECT |
 | Liverpool v Leeds United | 2026-12-12T15:00 | 1X | 77.2% | 1.30 | — | — | — | REJECT |
-| New York Islanders @ Carolina Hurricanes | 2026-12-12T00:10 | Carolina Hurricanes | 77.1% | 1.30 | 1.26 (matchbook) | — | — | REJECT |
 | 1. FC Köln v RB Leipzig | 2026-12-12T14:30 | 12 | 77.0% | 1.30 | — | — | — | REJECT |
+| Werder Bremen v Bayer Leverkusen | 2026-12-13T18:30 | 12 | 76.9% | 1.30 | — | — | — | REJECT |
 | FC Utrecht v Fortuna Sittard | 2026-12-12T15:30 | 12 | 76.6% | 1.31 | — | — | — | REJECT |
-| Auxerre v Toulouse | 2026-12-11T19:45 | X2 | 76.5% | 1.31 | — | — | — | REJECT |
+| Arsenal v Bournemouth | 2026-12-13T14:00 | 12 | 76.5% | 1.31 | — | — | — | REJECT |
 | Sheffield United v Burnley | 2026-12-12T15:00 | 1X | 76.5% | 1.31 | — | — | — | REJECT |
-| Cardiff City v Southampton | 2026-12-12T15:00 | 12 | 75.9% | 1.32 | — | — | — | REJECT |
-| Borussia Monchengladbach v Eintracht Frankfurt | 2026-12-12T17:30 | 12 | 75.7% | 1.32 | — | — | — | REJECT |
-| Brest v Troyes | 2026-12-12T19:45 | 12 | 75.1% | 1.33 | — | — | — | REJECT |
-| Angers v Strasbourg | 2026-12-12T19:45 | X2 | 75.0% | 1.33 | — | — | — | REJECT |
-| Liverpool v Leeds United | 2026-12-12T15:00 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
-| SC Paderborn v Elversberg | 2026-12-12T14:30 | 12 | 74.9% | 1.34 | — | — | — | REJECT |
-| Angers v Strasbourg | 2026-12-12T19:45 | 12 | 74.7% | 1.34 | — | — | — | REJECT |
-| Sheffield United v Burnley | 2026-12-12T15:00 | 12 | 74.7% | 1.34 | — | — | — | REJECT |
-| Kilmarnock v Dundee FC | 2026-12-12T15:00 | 12 | 74.5% | 1.34 | — | — | — | REJECT |
-| Auxerre v Toulouse | 2026-12-11T19:45 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
-| Kilmarnock v Dundee FC | 2026-12-12T15:00 | 1X | 74.3% | 1.35 | — | — | — | REJECT |
-| 1. FC Köln v RB Leipzig | 2026-12-12T14:30 | X2 | 74.1% | 1.35 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 74 · no-bet days 70 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11)
+Days evaluated 75 · no-bet days 71 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 

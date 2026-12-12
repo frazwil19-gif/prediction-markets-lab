@@ -1,27 +1,85 @@
 {
  "card_version": "card-v1.2",
- "generated_at": "2026-12-11T16:16:40.724631+00:00",
- "stage_a_generated_at": "2026-12-11T16:16:39.130792+00:00",
+ "generated_at": "2026-12-12T00:18:07.121994+00:00",
+ "stage_a_generated_at": "2026-12-12T00:18:05.978047+00:00",
  "real_money_enabled": false,
  "mode": "PAPER \u2014 unattended prospective validation (real-money betting paused; nothing to place)",
  "summary": {
-  "predictions_in_window": 219,
+  "predictions_in_window": 202,
   "best_predictions_shown": 40,
   "bets": 0,
   "total_stake_gbp": 0.0,
   "exposure_pct_of_bankroll": 0.0,
-  "strong_price_too_low": 53,
+  "strong_price_too_low": 51,
   "research_predictions": 0
  },
  "rejection_reasons": {
-  "ENGINE_STATUS_INELIGIBLE": 214,
-  "PRICE_STALE": 120,
-  "P_BELOW_FLOOR": 101,
-  "NO_EXECUTABLE_PRICE": 99,
-  "NET_EV_NOT_POSITIVE": 95,
-  "COMMISSION_UNKNOWN": 15
+  "ENGINE_STATUS_INELIGIBLE": 200,
+  "P_BELOW_FLOOR": 94,
+  "NO_EXECUTABLE_PRICE": 93,
+  "NET_EV_NOT_POSITIVE": 81,
+  "COMMISSION_UNKNOWN": 11,
+  "PRICE_STALE": 7
  },
  "best_predictions": [
+  {
+   "prediction_id": "d8e5a60835a126db",
+   "sport": "football",
+   "competition": "Eredivisie",
+   "event_key": "football|Eredivisie|PSV Eindhoven v SC Telstar|2026-12-13T11:15:00+00:00",
+   "event_name": "PSV Eindhoven v SC Telstar",
+   "event_start": "2026-12-13T11:15:00+00:00",
+   "market": "double_chance",
+   "selection": "1X",
+   "probability": 0.939354,
+   "band": "80%+",
+   "sigma": 0.006363,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_double_chance.derived_1x2",
+   "fair_odds": 1.06,
+   "price_status": "PRICE_UNAVAILABLE",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
+   "decision": "REJECT",
+   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "",
+   "decision_source": "",
+   "decision_net_ev": "",
+   "price_observed_at": "",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
+   "min_bookmaker_odds": 1.33
+  },
+  {
+   "prediction_id": "c2e5d5ebb186c7bd",
+   "sport": "football",
+   "competition": "Eredivisie",
+   "event_key": "football|Eredivisie|PSV Eindhoven v SC Telstar|2026-12-13T11:15:00+00:00",
+   "event_name": "PSV Eindhoven v SC Telstar",
+   "event_start": "2026-12-13T11:15:00+00:00",
+   "market": "double_chance",
+   "selection": "12",
+   "probability": 0.906162,
+   "band": "80%+",
+   "sigma": 0.006363,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_double_chance.derived_1x2",
+   "fair_odds": 1.1,
+   "price_status": "PRICE_UNAVAILABLE",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
+   "decision": "REJECT",
+   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "",
+   "decision_source": "",
+   "decision_net_ev": "",
+   "price_observed_at": "",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
+   "min_bookmaker_odds": 1.33
+  },
   {
    "prediction_id": "4f5251add70cd036",
    "sport": "football",
@@ -48,7 +106,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -77,7 +135,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -106,7 +164,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -135,7 +193,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -164,7 +222,36 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
+   "min_bookmaker_odds": 1.33
+  },
+  {
+   "prediction_id": "24c9a10b025a69dd",
+   "sport": "football",
+   "competition": "Eredivisie",
+   "event_key": "football|Eredivisie|PSV Eindhoven v SC Telstar|2026-12-13T11:15:00+00:00",
+   "event_name": "PSV Eindhoven v SC Telstar",
+   "event_start": "2026-12-13T11:15:00+00:00",
+   "market": "1x2",
+   "selection": "home",
+   "probability": 0.845516,
+   "band": "80%+",
+   "sigma": 0.021572,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_1x2.market_consensus",
+   "fair_odds": 1.18,
+   "price_status": "POOR_PAYOUT",
+   "best_odds": 1.12,
+   "best_source": "coral",
+   "best_net_ev": -0.049505,
+   "decision": "REJECT",
+   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "1.12",
+   "decision_source": "coral",
+   "decision_net_ev": "-0.049504950495049424",
+   "price_observed_at": "2026-12-12T00:18:00.382282+00:00",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -193,7 +280,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -222,7 +309,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -251,7 +338,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -280,7 +367,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -309,7 +396,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -338,7 +425,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -367,7 +454,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -396,7 +483,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -425,7 +512,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -454,7 +541,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -483,7 +570,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -512,7 +599,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -541,7 +628,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -570,7 +657,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -599,7 +686,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -628,7 +715,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -657,7 +744,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -686,36 +773,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
-   "min_bookmaker_odds": 1.33
-  },
-  {
-   "prediction_id": "5d4778a237e66d68",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|c2118d4a94590da00a033fa52ad00cf5",
-   "event_name": "New York Islanders @ Carolina Hurricanes",
-   "event_start": "2026-12-12T00:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Carolina Hurricanes",
-   "probability": 0.771308,
-   "band": "70%+",
-   "sigma": null,
-   "evidence": "PROVISIONAL",
-   "engine_id": "nhl_moneyline.market",
-   "fair_odds": 1.3,
-   "price_status": "PRICE_QUALITY_FAIL",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "PRICE_STALE|COMMISSION_UNKNOWN",
-   "decision_odds": "1.26",
-   "decision_source": "matchbook",
-   "decision_net_ev": "",
-   "price_observed_at": "2026-12-11T07:46:50.007320+00:00",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -744,7 +802,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -773,36 +831,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
-   "min_bookmaker_odds": 1.34
-  },
-  {
-   "prediction_id": "38c8c0ec0153fb1f",
-   "sport": "football",
-   "competition": "Ligue 1",
-   "event_key": "football|Ligue 1|Auxerre v Toulouse|2026-12-11T19:45:00+00:00",
-   "event_name": "Auxerre v Toulouse",
-   "event_start": "2026-12-11T19:45:00+00:00",
-   "market": "double_chance",
-   "selection": "X2",
-   "probability": 0.765139,
-   "band": "70%+",
-   "sigma": 0.003828,
-   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
-   "engine_id": "football_double_chance.derived_1x2",
-   "fair_odds": 1.31,
-   "price_status": "PRICE_UNAVAILABLE",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "",
-   "decision_source": "",
-   "decision_net_ev": "",
-   "price_observed_at": "",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.34
   },
   {
@@ -831,7 +860,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.34
   },
   {
@@ -860,7 +889,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.35
   },
   {
@@ -889,7 +918,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.35
   },
   {
@@ -918,7 +947,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.36
   },
   {
@@ -947,7 +976,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.36
   },
   {
@@ -976,7 +1005,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
   },
   {
@@ -1005,7 +1034,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
   },
   {
@@ -1034,7 +1063,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
   },
   {
@@ -1063,7 +1092,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
   },
   {
@@ -1092,37 +1121,8 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
-  },
-  {
-   "prediction_id": "8f7145fbe6f4f7aa",
-   "sport": "football",
-   "competition": "Ligue 1",
-   "event_key": "football|Ligue 1|Auxerre v Toulouse|2026-12-11T19:45:00+00:00",
-   "event_name": "Auxerre v Toulouse",
-   "event_start": "2026-12-11T19:45:00+00:00",
-   "market": "double_chance",
-   "selection": "12",
-   "probability": 0.743571,
-   "band": "70%+",
-   "sigma": 0.003828,
-   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
-   "engine_id": "football_double_chance.derived_1x2",
-   "fair_odds": 1.34,
-   "price_status": "PRICE_UNAVAILABLE",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "",
-   "decision_source": "",
-   "decision_net_ev": "",
-   "price_observed_at": "",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
-   "min_bookmaker_odds": 1.38
   },
   {
    "prediction_id": "9c7b7ebdaf2d3beb",
@@ -1150,7 +1150,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.38
   },
   {
@@ -1179,7 +1179,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.38
   }
  ],
@@ -1187,6 +1187,64 @@
  "big_card": null,
  "strong_price_too_low": [
   {
+   "prediction_id": "d8e5a60835a126db",
+   "sport": "football",
+   "competition": "Eredivisie",
+   "event_key": "football|Eredivisie|PSV Eindhoven v SC Telstar|2026-12-13T11:15:00+00:00",
+   "event_name": "PSV Eindhoven v SC Telstar",
+   "event_start": "2026-12-13T11:15:00+00:00",
+   "market": "double_chance",
+   "selection": "1X",
+   "probability": 0.939354,
+   "band": "80%+",
+   "sigma": 0.006363,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_double_chance.derived_1x2",
+   "fair_odds": 1.06,
+   "price_status": "PRICE_UNAVAILABLE",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
+   "decision": "REJECT",
+   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "",
+   "decision_source": "",
+   "decision_net_ev": "",
+   "price_observed_at": "",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
+   "min_bookmaker_odds": 1.33
+  },
+  {
+   "prediction_id": "c2e5d5ebb186c7bd",
+   "sport": "football",
+   "competition": "Eredivisie",
+   "event_key": "football|Eredivisie|PSV Eindhoven v SC Telstar|2026-12-13T11:15:00+00:00",
+   "event_name": "PSV Eindhoven v SC Telstar",
+   "event_start": "2026-12-13T11:15:00+00:00",
+   "market": "double_chance",
+   "selection": "12",
+   "probability": 0.906162,
+   "band": "80%+",
+   "sigma": 0.006363,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_double_chance.derived_1x2",
+   "fair_odds": 1.1,
+   "price_status": "PRICE_UNAVAILABLE",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
+   "decision": "REJECT",
+   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "",
+   "decision_source": "",
+   "decision_net_ev": "",
+   "price_observed_at": "",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
+   "min_bookmaker_odds": 1.33
+  },
+  {
    "prediction_id": "4f5251add70cd036",
    "sport": "football",
    "competition": "Championship",
@@ -1212,7 +1270,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1241,7 +1299,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1270,7 +1328,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1299,7 +1357,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1328,7 +1386,36 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
+   "min_bookmaker_odds": 1.33
+  },
+  {
+   "prediction_id": "24c9a10b025a69dd",
+   "sport": "football",
+   "competition": "Eredivisie",
+   "event_key": "football|Eredivisie|PSV Eindhoven v SC Telstar|2026-12-13T11:15:00+00:00",
+   "event_name": "PSV Eindhoven v SC Telstar",
+   "event_start": "2026-12-13T11:15:00+00:00",
+   "market": "1x2",
+   "selection": "home",
+   "probability": 0.845516,
+   "band": "80%+",
+   "sigma": 0.021572,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_1x2.market_consensus",
+   "fair_odds": 1.18,
+   "price_status": "POOR_PAYOUT",
+   "best_odds": 1.12,
+   "best_source": "coral",
+   "best_net_ev": -0.049505,
+   "decision": "REJECT",
+   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "1.12",
+   "decision_source": "coral",
+   "decision_net_ev": "-0.049504950495049424",
+   "price_observed_at": "2026-12-12T00:18:00.382282+00:00",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1357,7 +1444,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1386,7 +1473,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1415,7 +1502,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1444,7 +1531,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1473,7 +1560,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1502,7 +1589,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1531,7 +1618,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1560,7 +1647,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1589,7 +1676,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1618,7 +1705,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1647,7 +1734,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1676,7 +1763,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1705,7 +1792,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1734,7 +1821,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1763,7 +1850,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1792,7 +1879,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1821,7 +1908,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1850,36 +1937,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
-   "min_bookmaker_odds": 1.33
-  },
-  {
-   "prediction_id": "5d4778a237e66d68",
-   "sport": "icehockey",
-   "competition": "NHL",
-   "event_key": "nhl|c2118d4a94590da00a033fa52ad00cf5",
-   "event_name": "New York Islanders @ Carolina Hurricanes",
-   "event_start": "2026-12-12T00:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Carolina Hurricanes",
-   "probability": 0.771308,
-   "band": "70%+",
-   "sigma": null,
-   "evidence": "PROVISIONAL",
-   "engine_id": "nhl_moneyline.market",
-   "fair_odds": 1.3,
-   "price_status": "PRICE_QUALITY_FAIL",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "PRICE_STALE|COMMISSION_UNKNOWN",
-   "decision_odds": "1.26",
-   "decision_source": "matchbook",
-   "decision_net_ev": "",
-   "price_observed_at": "2026-12-11T07:46:50.007320+00:00",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1908,7 +1966,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1937,36 +1995,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
-   "min_bookmaker_odds": 1.34
-  },
-  {
-   "prediction_id": "38c8c0ec0153fb1f",
-   "sport": "football",
-   "competition": "Ligue 1",
-   "event_key": "football|Ligue 1|Auxerre v Toulouse|2026-12-11T19:45:00+00:00",
-   "event_name": "Auxerre v Toulouse",
-   "event_start": "2026-12-11T19:45:00+00:00",
-   "market": "double_chance",
-   "selection": "X2",
-   "probability": 0.765139,
-   "band": "70%+",
-   "sigma": 0.003828,
-   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
-   "engine_id": "football_double_chance.derived_1x2",
-   "fair_odds": 1.31,
-   "price_status": "PRICE_UNAVAILABLE",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "",
-   "decision_source": "",
-   "decision_net_ev": "",
-   "price_observed_at": "",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.34
   },
   {
@@ -1995,7 +2024,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.34
   },
   {
@@ -2024,7 +2053,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.35
   },
   {
@@ -2053,7 +2082,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.35
   },
   {
@@ -2082,7 +2111,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.36
   },
   {
@@ -2111,7 +2140,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.36
   },
   {
@@ -2140,7 +2169,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
   },
   {
@@ -2169,7 +2198,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
   },
   {
@@ -2198,7 +2227,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
   },
   {
@@ -2227,7 +2256,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
   },
   {
@@ -2256,37 +2285,8 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.37
-  },
-  {
-   "prediction_id": "8f7145fbe6f4f7aa",
-   "sport": "football",
-   "competition": "Ligue 1",
-   "event_key": "football|Ligue 1|Auxerre v Toulouse|2026-12-11T19:45:00+00:00",
-   "event_name": "Auxerre v Toulouse",
-   "event_start": "2026-12-11T19:45:00+00:00",
-   "market": "double_chance",
-   "selection": "12",
-   "probability": 0.743571,
-   "band": "70%+",
-   "sigma": 0.003828,
-   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
-   "engine_id": "football_double_chance.derived_1x2",
-   "fair_odds": 1.34,
-   "price_status": "PRICE_UNAVAILABLE",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "",
-   "decision_source": "",
-   "decision_net_ev": "",
-   "price_observed_at": "",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
-   "min_bookmaker_odds": 1.38
   },
   {
    "prediction_id": "9c7b7ebdaf2d3beb",
@@ -2314,7 +2314,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.38
   },
   {
@@ -2343,7 +2343,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.38
   },
   {
@@ -2372,7 +2372,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.39
   },
   {
@@ -2401,37 +2401,8 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.39
-  },
-  {
-   "prediction_id": "0f45ebd57d86d721",
-   "sport": "football",
-   "competition": "Bundesliga",
-   "event_key": "football|Bundesliga|Hamburger SV v FC Schalke 04|2026-12-11T19:30:00+00:00",
-   "event_name": "Hamburger SV v FC Schalke 04",
-   "event_start": "2026-12-11T19:30:00+00:00",
-   "market": "double_chance",
-   "selection": "12",
-   "probability": 0.730864,
-   "band": "70%+",
-   "sigma": 0.003828,
-   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
-   "engine_id": "football_double_chance.derived_1x2",
-   "fair_odds": 1.37,
-   "price_status": "PRICE_UNAVAILABLE",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "",
-   "decision_source": "",
-   "decision_net_ev": "",
-   "price_observed_at": "",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
-   "min_bookmaker_odds": 1.4
   },
   {
    "prediction_id": "1c737e85f26f429f",
@@ -2459,7 +2430,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.4
   },
   {
@@ -2488,7 +2459,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.4
   },
   {
@@ -2517,7 +2488,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.41
   },
   {
@@ -2546,7 +2517,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.41
   },
   {
@@ -2575,36 +2546,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
-   "min_bookmaker_odds": 1.41
-  },
-  {
-   "prediction_id": "c1d3c59d7d8dafd2",
-   "sport": "football",
-   "competition": "Championship",
-   "event_key": "football|Championship|Bolton Wanderers v Wrexham AFC|2026-12-11T20:00:00+00:00",
-   "event_name": "Bolton Wanderers v Wrexham AFC",
-   "event_start": "2026-12-11T20:00:00+00:00",
-   "market": "double_chance",
-   "selection": "12",
-   "probability": 0.72435,
-   "band": "70%+",
-   "sigma": 0.003828,
-   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
-   "engine_id": "football_double_chance.derived_1x2",
-   "fair_odds": 1.38,
-   "price_status": "PRICE_UNAVAILABLE",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "",
-   "decision_source": "",
-   "decision_net_ev": "",
-   "price_observed_at": "",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.41
   },
   {
@@ -2633,7 +2575,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.42
   },
   {
@@ -2662,7 +2604,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.42
   },
   {
@@ -2691,7 +2633,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.43
   },
   {
@@ -2720,7 +2662,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-11T16:16:39.926670+00:00",
+   "decision_evaluated_at": "2026-12-12T00:18:06.630630+00:00",
    "min_bookmaker_odds": 1.45
   }
  ],
