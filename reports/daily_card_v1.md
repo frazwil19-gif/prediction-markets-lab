@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-12T22:36Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-12T22:58Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -13,7 +13,7 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 1 | football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | double_chance | 1X | 93.9% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.06 | no price | no |
 | 2 | football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | double_chance | 12 | 90.6% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.10 | no price | no |
 | 3 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | double_chance | 1X | 86.1% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.16 | no price | no |
-| 4 | football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1x2 | home | 84.6% | 80%+ | 2.2% | PROSPECTIVE_SHADOW_LEAGUE | 1.18 | price not usable (stale/wide/unknown commission) | no |
+| 4 | football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1x2 | home | 84.6% | 80%+ | 2.2% | PROSPECTIVE_SHADOW_LEAGUE | 1.18 | 1.15 (coral) | no |
 | 5 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | double_chance | 12 | 83.5% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.20 | no price | no |
 | 6 | football | Arsenal v Bournemouth | 2026-12-13T14:00 | double_chance | 1X | 82.0% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.22 | no price | no |
 | 7 | football | Hearts v Motherwell | 2026-12-13T15:00 | double_chance | 1X | 81.7% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.22 | no price | no |
@@ -42,7 +42,7 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 30 | football | Lyon v Marseille | 2026-12-13T19:45 | double_chance | 1X | 70.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.42 | no price | no |
 | 31 | football | Sunderland v Nottingham Forest | 2026-12-13T14:00 | double_chance | 12 | 69.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.43 | no price | no |
 | 32 | football | Lorient v Lille | 2026-12-13T14:00 | double_chance | 12 | 69.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.43 | no price | no |
-| 33 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | 1x2 | home | 69.5% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | price not usable (stale/wide/unknown commission) | no |
+| 33 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | 1x2 | home | 69.5% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | 1.36 (coral) | no |
 | 34 | football | Crystal Palace v Manchester United | 2026-12-13T19:00 | double_chance | X2 | 69.4% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | no price | no |
 | 35 | football | Lorient v Lille | 2026-12-13T14:00 | double_chance | X2 | 68.5% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.46 | no price | no |
 | 36 | football | FSV Mainz 05 v SC Freiburg | 2026-12-13T14:30 | double_chance | 1X | 66.3% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.51 | no price | no |
@@ -68,7 +68,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | PSV Eindhoven v SC Telstar (2026-12-13T11:15) | double_chance: 1X | 93.9% | 1.06 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | PSV Eindhoven v SC Telstar (2026-12-13T11:15) | double_chance: 12 | 90.6% | 1.10 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Ajax v SC Cambuur (2026-12-13T19:00) | double_chance: 1X | 86.1% | 1.16 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| PSV Eindhoven v SC Telstar (2026-12-13T11:15) | 1x2: home | 84.6% | 1.18 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
+| PSV Eindhoven v SC Telstar (2026-12-13T11:15) | 1x2: home | 84.6% | 1.18 | 1.15 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | Ajax v SC Cambuur (2026-12-13T19:00) | double_chance: 12 | 83.5% | 1.20 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Arsenal v Bournemouth (2026-12-13T14:00) | double_chance: 1X | 82.0% | 1.22 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Hearts v Motherwell (2026-12-13T15:00) | double_chance: 1X | 81.7% | 1.22 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -98,7 +98,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 114 · PRICE_STALE 67 · NO_EXECUTABLE_PRICE 54 · P_BELOW_FLOOR 54 · NET_EV_NOT_POSITIVE 53 · COMMISSION_UNKNOWN 7
+ENGINE_STATUS_INELIGIBLE 114 · NO_EXECUTABLE_PRICE 54 · P_BELOW_FLOOR 54 · NET_EV_NOT_POSITIVE 51 · PRICE_STALE 8 · COMMISSION_UNKNOWN 5
 
 ## 4. Research predictions — not money eligible
 

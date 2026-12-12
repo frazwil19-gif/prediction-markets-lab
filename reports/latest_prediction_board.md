@@ -2,8 +2,8 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 25 · Valid predictions: 121 · Sports: basketball, football
-Counts: >=70: 30 · >=75: 16 · >=80: 7 · >=85: 3 · >=90: 2 · >=95: 0
+Upcoming events: 26 · Valid predictions: 128 · Sports: basketball, football
+Counts: >=70: 32 · >=75: 17 · >=80: 7 · >=85: 3 · >=90: 2 · >=95: 0
 Settled yesterday: 27 · System: **HEALTHY** · API credits (last observed): 271
 
 ## Top predictions (P ≥ 80%)
@@ -22,22 +22,22 @@ Settled yesterday: 27 · System: **HEALTHY** · API credits (last observed): 271
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2223 | 903 | EARLY | 4 | 81.1% → 100.0% |
-| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 321 | 299 | EARLY | 0 | — → — |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2226 | 903 | EARLY | 4 | 81.1% → 100.0% |
+| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 322 | 299 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
 | nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 289 | 263 | EARLY | 34 | 84.0% → 91.2% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 196 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
-| football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2223 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
+| football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2226 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
 ## System health
 
-- daily_scan: OK (last 2026-12-12T07:16:32.672432+00:00)
+- daily_scan: OK (last 2026-12-12T22:58:51.844989+00:00)
 - settlement: OK (last 2026-12-12T10:58:55.845644+00:00)
 - tennis_board: OK (last 2026-12-12T22:36:36.136719+00:00)
-- ci_tests: OK (last 2026-12-12T22:36:36.804107+00:00)
+- ci_tests: OK (last 2026-12-12T22:58:52.388994+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 

@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-12T22:36Z · events scanned 25 · valid predictions 121 · high-P (≥70%) 30 · priced 60 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 121 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-12T22:58Z · events scanned 26 · valid predictions 128 · high-P (≥70%) 32 · priced 65 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 128 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 114 · PRICE_STALE 67 · P_BELOW_FLOOR 54 · NO_EXECUTABLE_PRICE 54 · NET_EV_NOT_POSITIVE 53 · COMMISSION_UNKNOWN 7
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 121 · P_BELOW_FLOOR 57 · NO_EXECUTABLE_PRICE 57 · NET_EV_NOT_POSITIVE 54 · PRICE_STALE 8 · COMMISSION_UNKNOWN 6
 
 ## Candidates (latest run, best price per prediction)
 
@@ -15,13 +15,14 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 114 · PRICE_STALE 67 · P_B
 | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1X | 93.9% | 1.06 | — | — | — | REJECT |
 | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 12 | 90.6% | 1.10 | — | — | — | REJECT |
 | Ajax v SC Cambuur | 2026-12-13T19:00 | 1X | 86.1% | 1.16 | — | — | — | REJECT |
-| PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | home | 84.4% | 1.18 | 1.13 (coral) | 88.5% | -4.6% | REJECT |
 | Ajax v SC Cambuur | 2026-12-13T19:00 | 12 | 83.5% | 1.20 | — | — | — | REJECT |
+| PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | home | 83.0% | 1.21 | 1.15 (coral) | 87.0% | -4.6% | REJECT |
 | Arsenal v Bournemouth | 2026-12-13T14:00 | 1X | 82.0% | 1.22 | — | — | — | REJECT |
 | Hearts v Motherwell | 2026-12-13T15:00 | 1X | 81.7% | 1.22 | — | — | — | REJECT |
 | Brighton and Hove Albion v Everton | 2026-12-13T14:00 | 1X | 79.6% | 1.26 | — | — | — | REJECT |
 | AZ Alkmaar v NEC Nijmegen | 2026-12-13T15:45 | 1X | 79.0% | 1.27 | — | — | — | REJECT |
 | Hearts v Motherwell | 2026-12-13T15:00 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
+| Hull City v Tottenham Hotspur | 2026-12-14T20:00 | X2 | 78.5% | 1.27 | — | — | — | REJECT |
 | AZ Alkmaar v NEC Nijmegen | 2026-12-13T15:45 | 12 | 78.3% | 1.28 | — | — | — | REJECT |
 | TSG Hoffenheim v Bayern Munich | 2026-12-13T16:30 | 12 | 77.5% | 1.29 | — | — | — | REJECT |
 | Werder Bremen v Bayer Leverkusen | 2026-12-13T18:30 | 12 | 76.9% | 1.30 | — | — | — | REJECT |
@@ -33,6 +34,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 114 · PRICE_STALE 67 · P_B
 | TSG Hoffenheim v Bayern Munich | 2026-12-13T16:30 | X2 | 74.5% | 1.34 | — | — | — | REJECT |
 | Werder Bremen v Bayer Leverkusen | 2026-12-13T18:30 | X2 | 74.4% | 1.34 | — | — | — | REJECT |
 | Lincoln City v Norwich City | 2026-12-13T14:00 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
+| Hull City v Tottenham Hotspur | 2026-12-14T20:00 | 12 | 74.1% | 1.35 | — | — | — | REJECT |
 | Coventry City v Aston Villa | 2026-12-13T16:30 | 12 | 74.0% | 1.35 | — | — | — | REJECT |
 | Rennes v AS Monaco | 2026-12-13T16:15 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
 | Coventry City v Aston Villa | 2026-12-13T16:30 | X2 | 73.8% | 1.36 | — | — | — | REJECT |
@@ -42,16 +44,14 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 114 · PRICE_STALE 67 · P_B
 | Lincoln City v Norwich City | 2026-12-13T14:00 | X2 | 71.9% | 1.39 | — | — | — | REJECT |
 | Groningen v Feyenoord | 2026-12-13T13:30 | X2 | 71.3% | 1.40 | — | — | — | REJECT |
 | Lyon v Marseille | 2026-12-13T19:45 | 1X | 70.4% | 1.42 | — | — | — | REJECT |
+| Ajax v SC Cambuur | 2026-12-13T19:00 | home | 69.9% | 1.43 | 1.36 (coral) | 73.5% | -5.0% | REJECT |
 | Sunderland v Nottingham Forest | 2026-12-13T14:00 | 12 | 69.7% | 1.43 | — | — | — | REJECT |
 | Lorient v Lille | 2026-12-13T14:00 | 12 | 69.7% | 1.43 | — | — | — | REJECT |
 | Crystal Palace v Manchester United | 2026-12-13T19:00 | X2 | 69.4% | 1.44 | — | — | — | REJECT |
-| Ajax v SC Cambuur | 2026-12-13T19:00 | home | 69.2% | 1.45 | 1.38 (betfair) | 73.5% | -5.9% | REJECT |
 | Lorient v Lille | 2026-12-13T14:00 | X2 | 68.5% | 1.46 | — | — | — | REJECT |
 | FSV Mainz 05 v SC Freiburg | 2026-12-13T14:30 | 1X | 66.3% | 1.51 | — | — | — | REJECT |
 | Rennes v AS Monaco | 2026-12-13T16:15 | 1X | 66.1% | 1.51 | — | — | — | REJECT |
 | Denver Nuggets @ Utah Jazz | 2026-12-13T02:40 | Denver Nuggets | 65.2% | 1.53 | 1.51 (matchbook) | — | — | REJECT |
-| Willem II v ADO Den Haag | 2026-12-13T13:30 | X2 | 65.0% | 1.54 | — | — | — | REJECT |
-| Lorient v Lille | 2026-12-13T14:00 | 1X | 61.8% | 1.62 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
