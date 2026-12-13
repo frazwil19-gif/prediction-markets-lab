@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-13T07:18Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-13T09:45Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 120 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 32 · research predictions: 156
+Predictions in the next window: 127 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 34 · research predictions: 156
 
 ## 1. Best predictions today
 
@@ -20,36 +20,36 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 8 | football | Brighton and Hove Albion v Everton | 2026-12-13T14:00 | double_chance | 1X | 79.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.26 | no price | no |
 | 9 | football | AZ Alkmaar v NEC Nijmegen | 2026-12-13T15:45 | double_chance | 1X | 79.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
 | 10 | football | Hearts v Motherwell | 2026-12-13T15:00 | double_chance | 12 | 78.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 11 | football | AZ Alkmaar v NEC Nijmegen | 2026-12-13T15:45 | double_chance | 12 | 78.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
-| 12 | basketball | Houston Rockets @ Chicago Bulls | 2026-12-13T23:10 | moneyline | Houston Rockets | 77.7% | 70%+ | 1.4% | VALIDATED | 1.29 | 1.25 (smarkets) | no |
-| 13 | football | TSG Hoffenheim v Bayern Munich | 2026-12-13T16:30 | double_chance | 12 | 77.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
-| 14 | football | Werder Bremen v Bayer Leverkusen | 2026-12-13T18:30 | double_chance | 12 | 76.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.30 | no price | no |
-| 15 | football | Arsenal v Bournemouth | 2026-12-13T14:00 | double_chance | 12 | 76.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 16 | football | Groningen v Feyenoord | 2026-12-13T13:30 | double_chance | 12 | 76.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 17 | football | Brighton and Hove Albion v Everton | 2026-12-13T14:00 | double_chance | 12 | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 18 | football | Sunderland v Nottingham Forest | 2026-12-13T14:00 | double_chance | X2 | 74.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 19 | football | Crystal Palace v Manchester United | 2026-12-13T19:00 | double_chance | 12 | 74.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 20 | football | TSG Hoffenheim v Bayern Munich | 2026-12-13T16:30 | double_chance | X2 | 74.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 21 | football | Werder Bremen v Bayer Leverkusen | 2026-12-13T18:30 | double_chance | X2 | 74.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 22 | football | Lincoln City v Norwich City | 2026-12-13T14:00 | double_chance | 12 | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 23 | football | Coventry City v Aston Villa | 2026-12-13T16:30 | double_chance | 12 | 74.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 24 | football | Rennes v AS Monaco | 2026-12-13T16:15 | double_chance | 12 | 73.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 25 | football | Coventry City v Aston Villa | 2026-12-13T16:30 | double_chance | X2 | 73.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 26 | football | Willem II v ADO Den Haag | 2026-12-13T13:30 | double_chance | 12 | 73.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 27 | football | Lyon v Marseille | 2026-12-13T19:45 | double_chance | 12 | 73.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 28 | football | FSV Mainz 05 v SC Freiburg | 2026-12-13T14:30 | double_chance | 12 | 73.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 29 | basketball | Boston Celtics @ Brooklyn Nets | 2026-12-13T20:10 | moneyline | Boston Celtics | 73.0% | 70%+ | 1.4% | VALIDATED | 1.37 | 1.33 (smarkets) | no |
-| 30 | football | Lincoln City v Norwich City | 2026-12-13T14:00 | double_chance | X2 | 71.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
-| 31 | football | Groningen v Feyenoord | 2026-12-13T13:30 | double_chance | X2 | 71.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
-| 32 | football | Lyon v Marseille | 2026-12-13T19:45 | double_chance | 1X | 70.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.42 | no price | no |
-| 33 | football | Sunderland v Nottingham Forest | 2026-12-13T14:00 | double_chance | 12 | 69.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.43 | no price | no |
-| 34 | football | Lorient v Lille | 2026-12-13T14:00 | double_chance | 12 | 69.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.43 | no price | no |
-| 35 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | 1x2 | home | 69.5% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | price not usable (stale/wide/unknown commission) | no |
-| 36 | football | Crystal Palace v Manchester United | 2026-12-13T19:00 | double_chance | X2 | 69.4% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | no price | no |
-| 37 | football | Lorient v Lille | 2026-12-13T14:00 | double_chance | X2 | 68.5% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.46 | no price | no |
-| 38 | basketball | Los Angeles Clippers @ San Antonio Spurs | 2026-12-14T00:10 | moneyline | San Antonio Spurs | 67.5% | 60%+ | 1.4% | VALIDATED | 1.48 | 1.44 (skybet) | no |
-| 39 | football | FSV Mainz 05 v SC Freiburg | 2026-12-13T14:30 | double_chance | 1X | 66.3% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.51 | no price | no |
-| 40 | football | Rennes v AS Monaco | 2026-12-13T16:15 | double_chance | 1X | 66.1% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.51 | no price | no |
+| 11 | football | Hull City v Tottenham Hotspur | 2026-12-14T20:00 | double_chance | X2 | 78.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 12 | football | AZ Alkmaar v NEC Nijmegen | 2026-12-13T15:45 | double_chance | 12 | 78.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
+| 13 | basketball | Houston Rockets @ Chicago Bulls | 2026-12-13T23:10 | moneyline | Houston Rockets | 77.7% | 70%+ | 1.4% | VALIDATED | 1.29 | 1.25 (smarkets) | no |
+| 14 | football | TSG Hoffenheim v Bayern Munich | 2026-12-13T16:30 | double_chance | 12 | 77.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
+| 15 | football | Werder Bremen v Bayer Leverkusen | 2026-12-13T18:30 | double_chance | 12 | 76.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.30 | no price | no |
+| 16 | football | Arsenal v Bournemouth | 2026-12-13T14:00 | double_chance | 12 | 76.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 17 | football | Groningen v Feyenoord | 2026-12-13T13:30 | double_chance | 12 | 76.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 18 | football | Brighton and Hove Albion v Everton | 2026-12-13T14:00 | double_chance | 12 | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 19 | football | Sunderland v Nottingham Forest | 2026-12-13T14:00 | double_chance | X2 | 74.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 20 | football | Crystal Palace v Manchester United | 2026-12-13T19:00 | double_chance | 12 | 74.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 21 | football | TSG Hoffenheim v Bayern Munich | 2026-12-13T16:30 | double_chance | X2 | 74.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 22 | football | Werder Bremen v Bayer Leverkusen | 2026-12-13T18:30 | double_chance | X2 | 74.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 23 | football | Lincoln City v Norwich City | 2026-12-13T14:00 | double_chance | 12 | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 24 | football | Hull City v Tottenham Hotspur | 2026-12-14T20:00 | double_chance | 12 | 74.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 25 | football | Coventry City v Aston Villa | 2026-12-13T16:30 | double_chance | 12 | 74.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 26 | football | Rennes v AS Monaco | 2026-12-13T16:15 | double_chance | 12 | 73.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 27 | football | Coventry City v Aston Villa | 2026-12-13T16:30 | double_chance | X2 | 73.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 28 | football | Willem II v ADO Den Haag | 2026-12-13T13:30 | double_chance | 12 | 73.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 29 | football | Lyon v Marseille | 2026-12-13T19:45 | double_chance | 12 | 73.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 30 | football | FSV Mainz 05 v SC Freiburg | 2026-12-13T14:30 | double_chance | 12 | 73.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 31 | basketball | Boston Celtics @ Brooklyn Nets | 2026-12-13T20:10 | moneyline | Boston Celtics | 73.0% | 70%+ | 1.4% | VALIDATED | 1.37 | 1.33 (smarkets) | no |
+| 32 | football | Lincoln City v Norwich City | 2026-12-13T14:00 | double_chance | X2 | 71.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
+| 33 | football | Groningen v Feyenoord | 2026-12-13T13:30 | double_chance | X2 | 71.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
+| 34 | football | Lyon v Marseille | 2026-12-13T19:45 | double_chance | 1X | 70.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.42 | no price | no |
+| 35 | football | Sunderland v Nottingham Forest | 2026-12-13T14:00 | double_chance | 12 | 69.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.43 | no price | no |
+| 36 | football | Lorient v Lille | 2026-12-13T14:00 | double_chance | 12 | 69.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.43 | no price | no |
+| 37 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | 1x2 | home | 69.5% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | price not usable (stale/wide/unknown commission) | no |
+| 38 | football | Crystal Palace v Manchester United | 2026-12-13T19:00 | double_chance | X2 | 69.4% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | no price | no |
+| 39 | football | Lorient v Lille | 2026-12-13T14:00 | double_chance | X2 | 68.5% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.46 | no price | no |
+| 40 | basketball | Los Angeles Clippers @ San Antonio Spurs | 2026-12-14T00:10 | moneyline | San Antonio Spurs | 67.5% | 60%+ | 1.4% | VALIDATED | 1.48 | 1.44 (skybet) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -75,6 +75,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Brighton and Hove Albion v Everton (2026-12-13T14:00) | double_chance: 1X | 79.6% | 1.26 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | AZ Alkmaar v NEC Nijmegen (2026-12-13T15:45) | double_chance: 1X | 79.0% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Hearts v Motherwell (2026-12-13T15:00) | double_chance: 12 | 78.9% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Hull City v Tottenham Hotspur (2026-12-14T20:00) | double_chance: X2 | 78.5% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | AZ Alkmaar v NEC Nijmegen (2026-12-13T15:45) | double_chance: 12 | 78.3% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Houston Rockets @ Chicago Bulls (2026-12-13T23:10) | moneyline: Houston Rockets | 77.7% | 1.29 | 1.25 | NET_EV_NOT_POSITIVE |
 | TSG Hoffenheim v Bayern Munich (2026-12-13T16:30) | double_chance: 12 | 77.5% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -87,6 +88,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | TSG Hoffenheim v Bayern Munich (2026-12-13T16:30) | double_chance: X2 | 74.5% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Werder Bremen v Bayer Leverkusen (2026-12-13T18:30) | double_chance: X2 | 74.4% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Lincoln City v Norwich City (2026-12-13T14:00) | double_chance: 12 | 74.2% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Hull City v Tottenham Hotspur (2026-12-14T20:00) | double_chance: 12 | 74.1% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Coventry City v Aston Villa (2026-12-13T16:30) | double_chance: 12 | 74.0% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Rennes v AS Monaco (2026-12-13T16:15) | double_chance: 12 | 73.9% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Coventry City v Aston Villa (2026-12-13T16:30) | double_chance: X2 | 73.8% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -100,7 +102,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 114 · PRICE_STALE 60 · NO_EXECUTABLE_PRICE 54 · P_BELOW_FLOOR 54 · NET_EV_NOT_POSITIVE 53 · COMMISSION_UNKNOWN 2
+ENGINE_STATUS_INELIGIBLE 121 · PRICE_STALE 64 · NO_EXECUTABLE_PRICE 57 · P_BELOW_FLOOR 57 · NET_EV_NOT_POSITIVE 56 · COMMISSION_UNKNOWN 3
 
 ## 4. Research predictions — not money eligible
 
