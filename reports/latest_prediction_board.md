@@ -37,7 +37,7 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 252
 - daily_scan: OK (last 2026-12-12T22:58:51.844989+00:00)
 - settlement: OK (last 2026-12-12T10:58:55.845644+00:00)
 - tennis_board: OK (last 2026-12-13T07:18:08.455138+00:00)
-- ci_tests: OK (last 2026-12-13T07:18:09.196483+00:00)
+- ci_tests: OK (last 2026-12-13T09:03:17.545257+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
