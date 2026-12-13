@@ -2,21 +2,16 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 25 · Valid predictions: 127 · Sports: basketball, football
-Counts: >=70: 34 · >=75: 18 · >=80: 7 · >=85: 3 · >=90: 2 · >=95: 0
+Upcoming events: 13 · Valid predictions: 51 · Sports: basketball, football
+Counts: >=70: 15 · >=75: 6 · >=80: 2 · >=85: 1 · >=90: 0 · >=95: 0
 Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 244
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | double_chance | 1X | 93.9% | 1.06 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.03 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | double_chance | 12 | 90.6% | 1.10 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.07 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | double_chance | 1X | 86.1% | 1.16 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | PSV Eindhoven v SC Telstar | 2026-12-13T11:15 | 1x2 | home | 84.9% | 1.18 | 80-84.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (odds_api:Coral) | no | yes |
 | football | Ajax v SC Cambuur | 2026-12-13T19:00 | double_chance | 12 | 83.5% | 1.20 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.17 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Arsenal v Bournemouth | 2026-12-13T14:00 | double_chance | 1X | 82.0% | 1.22 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Hearts v Motherwell | 2026-12-13T15:00 | double_chance | 1X | 81.7% | 1.22 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 
 ## Prospective evidence
 
@@ -36,8 +31,8 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 244
 
 - daily_scan: OK (last 2026-12-12T22:58:51.844989+00:00)
 - settlement: OK (last 2026-12-13T09:03:33.252644+00:00)
-- tennis_board: OK (last 2026-12-13T07:18:08.455138+00:00)
-- ci_tests: OK (last 2026-12-13T09:44:37.967959+00:00)
+- tennis_board: OK (last 2026-12-13T16:16:32.697762+00:00)
+- ci_tests: OK (last 2026-12-13T16:16:33.657712+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
