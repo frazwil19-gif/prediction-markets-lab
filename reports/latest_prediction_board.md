@@ -1,10 +1,10 @@
-# DAILY PREDICTION BOARD — 2026-12-12
+# DAILY PREDICTION BOARD — 2026-12-13
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 26 · Valid predictions: 128 · Sports: basketball, football
-Counts: >=70: 32 · >=75: 17 · >=80: 7 · >=85: 3 · >=90: 2 · >=95: 0
-Settled yesterday: 27 · System: **HEALTHY** · API credits (last observed): 271
+Upcoming events: 25 · Valid predictions: 127 · Sports: basketball, football
+Counts: >=70: 34 · >=75: 18 · >=80: 7 · >=85: 3 · >=90: 2 · >=95: 0
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 261
 
 ## Top predictions (P ≥ 80%)
 
@@ -27,7 +27,7 @@ Settled yesterday: 27 · System: **HEALTHY** · API credits (last observed): 271
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 289 | 263 | EARLY | 34 | 84.0% → 91.2% |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 295 | 263 | EARLY | 34 | 84.0% → 91.2% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 196 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2226 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
@@ -36,8 +36,8 @@ Settled yesterday: 27 · System: **HEALTHY** · API credits (last observed): 271
 
 - daily_scan: OK (last 2026-12-12T22:58:51.844989+00:00)
 - settlement: OK (last 2026-12-12T10:58:55.845644+00:00)
-- tennis_board: OK (last 2026-12-12T22:36:36.136719+00:00)
-- ci_tests: OK (last 2026-12-12T22:58:52.388994+00:00)
+- tennis_board: OK (last 2026-12-13T06:03:47.202115+00:00)
+- ci_tests: OK (last 2026-12-13T06:03:47.950158+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
