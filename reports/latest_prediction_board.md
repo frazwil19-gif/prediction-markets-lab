@@ -31,9 +31,9 @@ Settled yesterday: 9 · System: **DEGRADED** · API credits (last observed): 241
 ## System health
 
 - daily_scan: FAILED (last 2026-12-14T07:16:37.122618+00:00)
-- settlement: OK (last 2026-12-13T09:03:33.252644+00:00)
+- settlement: OK (last 2026-12-14T09:28:33.616775+00:00)
 - tennis_board: OK (last 2026-12-14T05:52:03.396942+00:00)
-- ci_tests: OK (last 2026-12-14T09:28:17.690852+00:00)
+- ci_tests: OK (last 2026-12-14T10:05:26.273927+00:00)
 - Warnings: daily_scan: FAILED (last 2026-12-14T07:16:37.122618+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
