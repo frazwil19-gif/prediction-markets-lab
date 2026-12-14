@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-14T10:05:45.164949+00:00",
+ "generated_at": "2026-12-14T16:16:25.248604+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 238,
+  "runs": 239,
   "totals_over_runs": {
-   "events_scanned": 7512,
-   "valid_predictions": 29706,
-   "high_p_candidates": 8374,
-   "priced_candidates": 14904,
+   "events_scanned": 7524,
+   "valid_predictions": 29724,
+   "high_p_candidates": 8380,
+   "priced_candidates": 14915,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 248,
    "WATCH": 82,
-   "REJECT": 29757,
+   "REJECT": 29775,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
@@ -103,7 +103,7 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-14T07:16:38.146426+00:00",
+  "run_at": "2026-12-14T16:16:25.248604+00:00",
   "trigger": "workflow_dispatch",
   "rule_version": "bsv2-4",
   "events_scanned": "12",
@@ -124,9 +124,9 @@
    "REJECT": 18
   },
   "reason_counts": {
+   "PRICE_STALE": 15,
    "NET_EV_NOT_POSITIVE": 10,
    "ENGINE_STATUS_INELIGIBLE": 7,
-   "PRICE_STALE": 4,
    "COMMISSION_UNKNOWN": 4,
    "P_BELOW_FLOOR": 3,
    "NO_EXECUTABLE_PRICE": 3

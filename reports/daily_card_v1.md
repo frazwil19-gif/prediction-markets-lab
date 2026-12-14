@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-14T10:05Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-14T16:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -40,16 +40,16 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 | Event | Selection | P | Fair odds | Best clean price | Why no bet |
 |---|---|---|---|---|---|
-| Washington Wizards @ Boston Celtics (2026-12-15T00:40) | moneyline: Boston Celtics | 78.6% | 1.27 | — | NET_EV_NOT_POSITIVE |
+| Washington Wizards @ Boston Celtics (2026-12-15T00:40) | moneyline: Boston Celtics | 78.6% | 1.27 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 | Hull City v Tottenham Hotspur (2026-12-14T20:00) | double_chance: X2 | 78.5% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Hull City v Tottenham Hotspur (2026-12-14T20:00) | double_chance: 12 | 74.1% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Brooklyn Nets @ Detroit Pistons (2026-12-15T00:10) | moneyline: Detroit Pistons | 72.7% | 1.38 | — | NET_EV_NOT_POSITIVE |
-| Miami Heat @ Chicago Bulls (2026-12-15T01:10) | moneyline: Miami Heat | 71.1% | 1.41 | — | COMMISSION_UNKNOWN |
-| Milwaukee Bucks @ Dallas Mavericks (2026-12-15T01:10) | moneyline: Dallas Mavericks | 70.8% | 1.41 | — | NET_EV_NOT_POSITIVE |
+| Brooklyn Nets @ Detroit Pistons (2026-12-15T00:10) | moneyline: Detroit Pistons | 72.7% | 1.38 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
+| Miami Heat @ Chicago Bulls (2026-12-15T01:10) | moneyline: Miami Heat | 71.1% | 1.41 | — | PRICE_STALE, COMMISSION_UNKNOWN |
+| Milwaukee Bucks @ Dallas Mavericks (2026-12-15T01:10) | moneyline: Dallas Mavericks | 70.8% | 1.41 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 
 ### Why predictions in the window were not bets
 
-NET_EV_NOT_POSITIVE 10 · ENGINE_STATUS_INELIGIBLE 7 · COMMISSION_UNKNOWN 4 · PRICE_STALE 4 · NO_EXECUTABLE_PRICE 3 · P_BELOW_FLOOR 3
+PRICE_STALE 15 · NET_EV_NOT_POSITIVE 10 · ENGINE_STATUS_INELIGIBLE 7 · COMMISSION_UNKNOWN 4 · NO_EXECUTABLE_PRICE 3 · P_BELOW_FLOOR 3
 
 ## 4. Research predictions — not money eligible
 
