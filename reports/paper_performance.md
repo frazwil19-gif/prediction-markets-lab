@@ -1,10 +1,10 @@
-# Paper performance report (2026-12-13T09:03Z)
+# Paper performance report (2026-12-14T09:28Z)
 
 **PAPER — unattended prospective validation; stakes SIMULATED**
 
 ## Weekly
 
-Candidates evaluated 506 · qualified 0 (rate 0.0) · paper orders 0 (settled 0, open 0) · unique events 0
+Candidates evaluated 473 · qualified 0 (rate 0.0) · paper orders 0 (settled 0, open 0) · unique events 0
 
 Expected wins 0 vs actual 0 · expected profit £0 vs realised £0 (£1 simulated) · ROI None · max drawdown £0.0 · Brier None · log loss None
 
@@ -15,7 +15,7 @@ Avg odds {'n': 0} · EV {'n': 0}
 Hypothetical (labelled, not live): £1: turnover £0, exp £0, realised £0 · £5: turnover £0, exp £0, realised £0 · £10: turnover £0, exp £0, realised £0
 
 
-Rejections: ENGINE_STATUS_INELIGIBLE 438 · NET_EV_NOT_POSITIVE 213 · P_BELOW_FLOOR 209 · NO_EXECUTABLE_PRICE 195 · COMMISSION_UNKNOWN 59 · PRICE_STALE 1
+Rejections: ENGINE_STATUS_INELIGIBLE 395 · NET_EV_NOT_POSITIVE 211 · P_BELOW_FLOOR 191 · NO_EXECUTABLE_PRICE 168 · COMMISSION_UNKNOWN 58 · PRICE_STALE 1
 Data/settlement flags: none
 
 ## Monthly
@@ -31,12 +31,12 @@ Avg odds {'n': 0} · EV {'n': 0}
 Hypothetical (labelled, not live): £1: turnover £0, exp £0, realised £0 · £5: turnover £0, exp £0, realised £0 · £10: turnover £0, exp £0, realised £0
 
 
-Rejections: ENGINE_STATUS_INELIGIBLE 2044 · P_BELOW_FLOOR 960 · NO_EXECUTABLE_PRICE 948 · NET_EV_NOT_POSITIVE 900 · COMMISSION_UNKNOWN 241 · PRICE_STALE 11 · PREDICTION_NOT_VALID 3 · NET_EV_BELOW_PAPER_GATE 3
+Rejections: ENGINE_STATUS_INELIGIBLE 2044 · P_BELOW_FLOOR 960 · NO_EXECUTABLE_PRICE 948 · NET_EV_NOT_POSITIVE 896 · COMMISSION_UNKNOWN 244 · PRICE_STALE 11 · PREDICTION_NOT_VALID 3 · NET_EV_BELOW_PAPER_GATE 3
 Data/settlement flags: none
 
 ## All
 
-Candidates evaluated 5792 · qualified 3 (rate 0.0005) · paper orders 13 (settled 12, open 1) · unique events 13
+Candidates evaluated 5803 · qualified 3 (rate 0.0005) · paper orders 13 (settled 12, open 1) · unique events 13
 
 Expected wins 8.25 vs actual 7 · expected profit £0.56 vs realised £-1.57 (£1 simulated) · ROI -0.1308 · max drawdown £2.72 · Brier 0.2302 · log loss 0.6515
 
@@ -51,7 +51,7 @@ Hypothetical (labelled, not live): £1: turnover £12.0, exp £0.56, realised £
 **By engine_id:** atp_match_winner.betfair_market: n 2, settled 2, P/L £-0.47, CLV None · wta_match_winner.betfair_market: n 11, settled 10, P/L £-1.1, CLV 0.0027
 **By execution_class:** API_EXECUTABLE: n 2, settled 2, P/L £-2.0, CLV None · BOOKMAKER_ONLY: n 11, settled 10, P/L £0.43, CLV 0.0027
 
-Rejections: ENGINE_STATUS_INELIGIBLE 4774 · NET_EV_NOT_POSITIVE 2472 · P_BELOW_FLOOR 2247 · NO_EXECUTABLE_PRICE 2226 · COMMISSION_UNKNOWN 568 · PRICE_STALE 75 · PREDICTION_NOT_VALID 66 · EXCHANGE_SPREAD_TOO_WIDE 34
+Rejections: ENGINE_STATUS_INELIGIBLE 4774 · NET_EV_NOT_POSITIVE 2479 · P_BELOW_FLOOR 2247 · NO_EXECUTABLE_PRICE 2226 · COMMISSION_UNKNOWN 571 · PRICE_STALE 75 · PREDICTION_NOT_VALID 66 · EXCHANGE_SPREAD_TOO_WIDE 34
 Data/settlement flags: NO_CLOSE_CAPTURED 12, SETTLEMENT_OVERDUE 1
 
 Small samples: differences inside noise are not evidence (first-weekend rule).
