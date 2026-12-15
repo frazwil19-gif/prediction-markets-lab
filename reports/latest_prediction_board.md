@@ -2,9 +2,11 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
+> **SYSTEM DEGRADED: settlement: STALE (last 2026-12-14T09:28:33.616775+00:00).** Predictions below may be incomplete or stale.
+
 Upcoming events: 1 · Valid predictions: 1 · Sports: basketball
 Counts: >=70: 0 · >=75: 0 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 232
+Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 228
 
 ## Top predictions (P ≥ 80%)
 
@@ -16,12 +18,12 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 232
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2226 | 903 | EARLY | 4 | 81.1% → 100.0% |
-| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 322 | 299 | EARLY | 0 | — → — |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2226 | 981 | EARLY | 4 | 81.1% → 100.0% |
+| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 322 | 322 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 307 | 272 | EARLY | 34 | 84.0% → 91.2% |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 307 | 289 | EARLY | 34 | 84.0% → 91.2% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 196 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2226 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
@@ -29,9 +31,10 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 232
 ## System health
 
 - daily_scan: OK (last 2026-12-15T07:16:36.067508+00:00)
-- settlement: OK (last 2026-12-14T09:28:33.616775+00:00)
+- settlement: STALE (last 2026-12-14T09:28:33.616775+00:00)
 - tennis_board: OK (last 2026-12-15T12:10:52.713111+00:00)
-- ci_tests: OK (last 2026-12-15T12:10:53.459508+00:00)
+- ci_tests: OK (last 2026-12-15T16:08:19.077388+00:00)
+- Warnings: settlement: STALE (last 2026-12-14T09:28:33.616775+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
