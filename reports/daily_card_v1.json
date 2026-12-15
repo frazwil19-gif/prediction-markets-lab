@@ -1,12 +1,12 @@
 {
  "card_version": "card-v1.2",
- "generated_at": "2026-12-15T02:28:40.009206+00:00",
+ "generated_at": "2026-12-15T04:03:03.734456+00:00",
  "stage_a_generated_at": "2026-12-15T02:28:39.022293+00:00",
  "real_money_enabled": false,
  "mode": "PAPER \u2014 unattended prospective validation (real-money betting paused; nothing to place)",
  "summary": {
-  "predictions_in_window": 2,
-  "best_predictions_shown": 2,
+  "predictions_in_window": 1,
+  "best_predictions_shown": 1,
   "bets": 0,
   "total_stake_gbp": 0.0,
   "exposure_pct_of_bankroll": 0.0,
@@ -14,39 +14,9 @@
   "research_predictions": 0
  },
  "rejection_reasons": {
-  "NET_EV_NOT_POSITIVE": 2,
-  "PRICE_STALE": 1
+  "NET_EV_NOT_POSITIVE": 1
  },
  "best_predictions": [
-  {
-   "prediction_id": "13ce8f57435cfa54",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|d14b3874b13c4a8222d11b881936eb0f",
-   "event_name": "New Orleans Pelicans @ Los Angeles Lakers",
-   "event_start": "2026-12-15T03:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Los Angeles Lakers",
-   "probability": 0.689786,
-   "band": "60%+",
-   "sigma": 0.014319,
-   "evidence": "VALIDATED",
-   "engine_id": "nba_moneyline.market",
-   "fair_odds": 1.45,
-   "price_status": "PRICE_QUALITY_FAIL",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE",
-   "decision_odds": "1.41",
-   "decision_source": "smarkets",
-   "decision_net_ev": "-0.033058511979823624",
-   "price_observed_at": "2026-12-14T05:52:04.489063+00:00",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-15T02:28:39.565636+00:00",
-   "min_bookmaker_odds": 1.48
-  },
   {
    "prediction_id": "5be4e7e2dd4cf6f2",
    "sport": "basketball",
