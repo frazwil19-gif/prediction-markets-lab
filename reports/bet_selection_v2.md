@@ -4,15 +4,14 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-15T02:28Z · events scanned 2 · valid predictions 2 · high-P (≥70%) 0 · priced 2 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 2 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-15T07:16Z · events scanned 1 · valid predictions 1 · high-P (≥70%) 0 · priced 1 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 1 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): NET_EV_NOT_POSITIVE 2 · PRICE_STALE 1
+Reason codes (latest run): PRICE_STALE 1 · NET_EV_NOT_POSITIVE 1
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| New Orleans Pelicans @ Los Angeles Lakers | 2026-12-15T03:10 | Los Angeles Lakers | 69.0% | 1.45 | 1.41 (smarkets) | 71.3% | -3.3% | REJECT |
 | San Antonio Spurs @ Cleveland Cavaliers | 2026-12-16T01:11 | San Antonio Spurs | 63.5% | 1.57 | 1.52 (unibet_uk) | 65.8% | -3.4% | REJECT |
 
 ## Paper results (all time)

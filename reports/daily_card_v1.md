@@ -1,4 +1,4 @@
-# Daily Prediction Board & Bet Card — 2026-12-15T04:03Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-15T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
@@ -10,7 +10,7 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | Band | σ | Evidence | Fair odds | Best price | Bet? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | basketball | San Antonio Spurs @ Cleveland Cavaliers | 2026-12-16T01:11 | moneyline | San Antonio Spurs | 63.5% | 60%+ | 1.5% | VALIDATED | 1.57 | 1.52 (unibet_uk) | no |
+| 1 | basketball | San Antonio Spurs @ Cleveland Cavaliers | 2026-12-16T01:11 | moneyline | San Antonio Spurs | 63.5% | 60%+ | 1.5% | VALIDATED | 1.57 | price not usable (stale/wide/unknown commission) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -28,7 +28,7 @@ None in the window.
 
 ### Why predictions in the window were not bets
 
-NET_EV_NOT_POSITIVE 1
+PRICE_STALE 1 · NET_EV_NOT_POSITIVE 1
 
 ## 4. Research predictions — not money eligible
 

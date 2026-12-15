@@ -1,7 +1,7 @@
 {
  "card_version": "card-v1.2",
- "generated_at": "2026-12-15T04:03:03.734456+00:00",
- "stage_a_generated_at": "2026-12-15T02:28:39.022293+00:00",
+ "generated_at": "2026-12-15T07:16:37.996897+00:00",
+ "stage_a_generated_at": "2026-12-15T07:16:36.842643+00:00",
  "real_money_enabled": false,
  "mode": "PAPER \u2014 unattended prospective validation (real-money betting paused; nothing to place)",
  "summary": {
@@ -14,6 +14,7 @@
   "research_predictions": 0
  },
  "rejection_reasons": {
+  "PRICE_STALE": 1,
   "NET_EV_NOT_POSITIVE": 1
  },
  "best_predictions": [
@@ -32,18 +33,18 @@
    "evidence": "VALIDATED",
    "engine_id": "nba_moneyline.market",
    "fair_odds": 1.57,
-   "price_status": "POOR_PAYOUT",
-   "best_odds": 1.52,
-   "best_source": "unibet_uk",
-   "best_net_ev": -0.034154,
+   "price_status": "PRICE_QUALITY_FAIL",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "NET_EV_NOT_POSITIVE",
+   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE",
    "decision_odds": "1.52",
    "decision_source": "unibet_uk",
    "decision_net_ev": "-0.03415369490414555",
    "price_observed_at": "2026-12-15T02:28:37.458031+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-15T02:28:39.565636+00:00",
+   "decision_evaluated_at": "2026-12-15T07:16:37.477556+00:00",
    "min_bookmaker_odds": 1.61
   }
  ],
