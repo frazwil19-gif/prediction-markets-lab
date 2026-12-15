@@ -32,8 +32,8 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 228
 
 - daily_scan: OK (last 2026-12-15T07:16:36.067508+00:00)
 - settlement: STALE (last 2026-12-14T09:28:33.616775+00:00)
-- tennis_board: OK (last 2026-12-15T12:10:52.713111+00:00)
-- ci_tests: OK (last 2026-12-15T16:08:19.077388+00:00)
+- tennis_board: OK (last 2026-12-15T16:16:25.626407+00:00)
+- ci_tests: OK (last 2026-12-15T16:16:26.269920+00:00)
 - Warnings: settlement: STALE (last 2026-12-14T09:28:33.616775+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
