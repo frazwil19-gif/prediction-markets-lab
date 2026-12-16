@@ -1,24 +1,35 @@
-# BET-SELECTION V2 — PAPER RESEARCH (2026-12-15)
+# BET-SELECTION V2 — PAPER RESEARCH (2026-12-16)
 
 _Paper only. Real money disabled. Not a betting card; the Money Card is separate and unchanged._
 
 ## Latest run funnel
 
-Run 2026-12-15T16:16Z · events scanned 1 · valid predictions 1 · high-P (≥70%) 0 · priced 1 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 1 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-16T02:32Z · events scanned 12 · valid predictions 12 · high-P (≥70%) 3 · priced 10 · PAPER_BET 0 · MULTI-research 3 · WATCH 0 · REJECT 9 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): PRICE_STALE 1 · NET_EV_NOT_POSITIVE 1
+Reason codes (latest run): NET_EV_NOT_POSITIVE 10 · COMMISSION_UNKNOWN 2
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| San Antonio Spurs @ Cleveland Cavaliers | 2026-12-16T01:11 | San Antonio Spurs | 63.5% | 1.57 | 1.52 (unibet_uk) | 65.8% | -3.4% | REJECT |
+| Milwaukee Bucks @ Houston Rockets | 2026-12-17T01:40 | Houston Rockets | 86.2% | 1.16 | 1.13 (smarkets) | 88.7% | -2.8% | MULTI_RESEARCH_ELIGIBLE |
+| Sacramento Kings @ Oklahoma City Thunder | 2026-12-17T01:10 | Oklahoma City Thunder | 85.7% | 1.17 | 1.14 (smarkets) | 87.9% | -2.6% | MULTI_RESEARCH_ELIGIBLE |
+| Washington Wizards @ Boston Celtics | 2026-12-17T00:10 | Boston Celtics | 81.8% | 1.22 | 1.20 (smarkets) | 83.6% | -2.2% | MULTI_RESEARCH_ELIGIBLE |
+| New York Knicks @ New Orleans Pelicans | 2026-12-17T01:10 | New York Knicks | 67.8% | 1.47 | 1.45 (smarkets) | 69.4% | -2.3% | REJECT |
+| Phoenix Suns @ Detroit Pistons | 2026-12-17T00:10 | Detroit Pistons | 62.8% | 1.59 | 1.55 (smarkets) | 65.0% | -3.3% | REJECT |
+| Dallas Mavericks @ Brooklyn Nets | 2026-12-17T00:40 | Dallas Mavericks | 57.9% | 1.73 | 1.67 (williamhill) | 59.9% | -3.2% | REJECT |
+| Los Angeles Clippers @ Charlotte Hornets | 2026-12-17T00:00 | Charlotte Hornets | 57.1% | 1.75 | 1.73 (skybet) | 57.8% | -1.2% | REJECT |
+| Denver Nuggets @ Portland Trail Blazers | 2026-12-16T04:10 | Denver Nuggets | 55.8% | 1.79 | 1.78 (matchbook) | — | — | REJECT |
+| Los Angeles Lakers @ Minnesota Timberwolves | 2026-12-17T02:40 | Minnesota Timberwolves | 55.4% | 1.80 | 1.76 (smarkets) | 57.3% | -3.3% | REJECT |
+| Miami Heat @ Memphis Grizzlies | 2026-12-17T01:10 | Miami Heat | 55.2% | 1.81 | 1.78 (smarkets) | 56.7% | -2.6% | REJECT |
+| Utah Jazz @ Chicago Bulls | 2026-12-17T01:10 | Chicago Bulls | 54.3% | 1.84 | 1.80 (williamhill) | 55.6% | -2.2% | REJECT |
+| Golden State Warriors @ Indiana Pacers | 2026-12-17T00:10 | Indiana Pacers | 51.3% | 1.95 | 1.94 (matchbook) | — | — | REJECT |
 
 ## Paper results (all time)
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 78 · no-bet days 74 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15)
+Days evaluated 79 · no-bet days 75 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 

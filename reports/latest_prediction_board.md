@@ -1,18 +1,20 @@
-# DAILY PREDICTION BOARD — 2026-12-15
+# DAILY PREDICTION BOARD — 2026-12-16
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
 > **SYSTEM DEGRADED: settlement: STALE (last 2026-12-14T09:28:33.616775+00:00).** Predictions below may be incomplete or stale.
 
-Upcoming events: 1 · Valid predictions: 1 · Sports: basketball
-Counts: >=70: 0 · >=75: 0 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
-Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 228
+Upcoming events: 12 · Valid predictions: 12 · Sports: basketball
+Counts: >=70: 3 · >=75: 3 · >=80: 3 · >=85: 2 · >=90: 0 · >=95: 0
+Settled yesterday: 196 · System: **DEGRADED** · API credits (last observed): 227
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| — | no upcoming prediction at this level | | | | | | | | | | | |
+| basketball | Milwaukee Bucks @ Houston Rockets | 2026-12-17T01:40 | moneyline | Houston Rockets | 86.2% | 1.16 | 85-89.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.13 (odds_api:smarkets) | no | yes |
+| basketball | Sacramento Kings @ Oklahoma City Thunder | 2026-12-17T01:10 | moneyline | Oklahoma City Thunder | 85.7% | 1.17 | 85-89.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.14 (odds_api:smarkets) | no | yes |
+| basketball | Washington Wizards @ Boston Celtics | 2026-12-17T00:10 | moneyline | Boston Celtics | 81.8% | 1.22 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.20 (odds_api:smarkets) | no | yes |
 
 ## Prospective evidence
 
@@ -23,7 +25,7 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 228
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 307 | 289 | EARLY | 34 | 84.0% → 91.2% |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 319 | 289 | EARLY | 34 | 84.0% → 91.2% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 196 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2226 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
@@ -32,8 +34,8 @@ Settled yesterday: 0 · System: **DEGRADED** · API credits (last observed): 228
 
 - daily_scan: OK (last 2026-12-15T07:16:36.067508+00:00)
 - settlement: STALE (last 2026-12-14T09:28:33.616775+00:00)
-- tennis_board: OK (last 2026-12-15T16:16:25.626407+00:00)
-- ci_tests: OK (last 2026-12-15T16:16:26.269920+00:00)
+- tennis_board: OK (last 2026-12-16T02:32:35.540848+00:00)
+- ci_tests: OK (last 2026-12-16T02:32:36.388376+00:00)
 - Warnings: settlement: STALE (last 2026-12-14T09:28:33.616775+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
