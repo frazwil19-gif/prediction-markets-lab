@@ -1,18 +1,16 @@
-# DAILY PREDICTION BOARD — 2026-12-16
+# DAILY PREDICTION BOARD — 2026-12-17
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 11 · Valid predictions: 11 · Sports: basketball
-Counts: >=70: 3 · >=75: 3 · >=80: 3 · >=85: 2 · >=90: 0 · >=95: 0
-Settled yesterday: 196 · System: **HEALTHY** · API credits (last observed): 225
+Upcoming events: 1 · Valid predictions: 1 · Sports: basketball
+Counts: >=70: 0 · >=75: 0 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 225
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| basketball | Milwaukee Bucks @ Houston Rockets | 2026-12-17T01:40 | moneyline | Houston Rockets | 86.2% | 1.16 | 85-89.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.13 (odds_api:smarkets) | no | yes |
-| basketball | Sacramento Kings @ Oklahoma City Thunder | 2026-12-17T01:10 | moneyline | Oklahoma City Thunder | 85.7% | 1.17 | 85-89.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.14 (odds_api:smarkets) | no | yes |
-| basketball | Washington Wizards @ Boston Celtics | 2026-12-17T00:10 | moneyline | Boston Celtics | 81.8% | 1.22 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.20 (odds_api:smarkets) | no | yes |
+| — | no upcoming prediction at this level | | | | | | | | | | | |
 
 ## Prospective evidence
 
@@ -33,7 +31,7 @@ Settled yesterday: 196 · System: **HEALTHY** · API credits (last observed): 22
 - daily_scan: OK (last 2026-12-16T17:51:20.273725+00:00)
 - settlement: OK (last 2026-12-16T09:30:00.938925+00:00)
 - tennis_board: OK (last 2026-12-16T16:16:28.324374+00:00)
-- ci_tests: OK (last 2026-12-16T17:51:20.635510+00:00)
+- ci_tests: OK (last 2026-12-17T01:46:07.930646+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
