@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-17T07:16Z · events scanned 3 · valid predictions 19 · high-P (≥70%) 7 · priced 9 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 19 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-17T13:39Z · events scanned 6 · valid predictions 22 · high-P (≥70%) 8 · priced 10 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 22 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9 · NET_EV_NOT_POSITIVE 6 · COMMISSION_UNKNOWN 1
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · PRICE_STALE 10 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9 · NET_EV_NOT_POSITIVE 7 · COMMISSION_UNKNOWN 3
 
 ## Candidates (latest run, best price per prediction)
 
@@ -18,7 +18,10 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · P_BELOW_FLOOR 9 · NO_
 | West Bromwich Albion v Sheffield United | 2026-12-18T20:00 | 1X | 76.7% | 1.30 | — | — | — | REJECT |
 | SC Telstar v Willem II | 2026-12-18T19:00 | 12 | 76.0% | 1.32 | — | — | — | REJECT |
 | West Bromwich Albion v Sheffield United | 2026-12-18T20:00 | 12 | 72.8% | 1.37 | — | — | — | REJECT |
+| Dallas Mavericks @ Philadelphia 76ers | 2026-12-18T00:10 | Philadelphia 76ers | 71.8% | 1.39 | 1.37 (matchbook) | — | — | REJECT |
 | Bayern Munich v Werder Bremen | 2026-12-18T19:30 | home | 71.3% | 1.40 | 1.35 (smarkets) | 74.5% | -4.2% | REJECT |
+| Atlanta Hawks @ Denver Nuggets | 2026-12-18T02:10 | Denver Nuggets | 61.9% | 1.61 | 1.60 (smarkets) | 63.0% | -1.6% | REJECT |
+| Portland Trail Blazers @ Indiana Pacers | 2026-12-18T00:10 | Portland Trail Blazers | 54.3% | 1.84 | 1.82 (matchbook) | — | — | REJECT |
 | West Bromwich Albion v Sheffield United | 2026-12-18T20:00 | under | 53.7% | 1.86 | 1.85 (grosvenor) | 54.1% | -0.6% | REJECT |
 | SC Telstar v Willem II | 2026-12-18T19:00 | home | 53.6% | 1.87 | 1.79 (betfair) | 57.1% | -6.2% | REJECT |
 | West Bromwich Albion v Sheffield United | 2026-12-18T20:00 | X2 | 50.5% | 1.98 | — | — | — | REJECT |

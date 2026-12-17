@@ -2,9 +2,9 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 3 · Valid predictions: 19 · Sports: football
-Counts: >=70: 7 · >=75: 5 · >=80: 2 · >=85: 1 · >=90: 0 · >=95: 0
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 223
+Upcoming events: 6 · Valid predictions: 22 · Sports: basketball, football
+Counts: >=70: 8 · >=75: 5 · >=80: 2 · >=85: 1 · >=90: 0 · >=95: 0
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 217
 
 ## Top predictions (P ≥ 80%)
 
@@ -22,7 +22,7 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 223
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 319 | 294 | EARLY | 34 | 84.0% → 91.2% |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 322 | 294 | EARLY | 34 | 84.0% → 91.2% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 196 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2235 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
@@ -31,8 +31,8 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 223
 
 - daily_scan: OK (last 2026-12-17T07:16:47.465317+00:00)
 - settlement: OK (last 2026-12-17T01:46:27.763231+00:00)
-- tennis_board: OK (last 2026-12-16T16:16:28.324374+00:00)
-- ci_tests: OK (last 2026-12-17T07:16:48.128199+00:00)
+- tennis_board: OK (last 2026-12-17T13:39:03.223254+00:00)
+- ci_tests: OK (last 2026-12-17T13:39:03.700012+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
