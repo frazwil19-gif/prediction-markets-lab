@@ -1,4 +1,4 @@
-# STAGE A PREDICTION BOARD — 2026-12-18T00:24Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-18T01:38Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
