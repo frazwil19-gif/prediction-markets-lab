@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-18T07:16Z · events scanned 37 · valid predictions 239 · high-P (≥70%) 64 · priced 115 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 239 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-18T13:12Z · events scanned 49 · valid predictions 251 · high-P (≥70%) 68 · priced 117 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 251 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 239 · P_BELOW_FLOOR 111 · NO_EXECUTABLE_PRICE 111 · NET_EV_NOT_POSITIVE 96 · COMMISSION_UNKNOWN 13 · PRICE_STALE 2
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 239 · PRICE_STALE 128 · P_BELOW_FLOOR 111 · NO_EXECUTABLE_PRICE 111 · NET_EV_NOT_POSITIVE 98 · COMMISSION_UNKNOWN 23
 
 ## Candidates (latest run, best price per prediction)
 
@@ -19,13 +19,16 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 239 · P_BELOW_FLOOR 111 · 
 | Manchester City v Hull City | 2026-12-19T15:00 | 12 | 85.7% | 1.17 | — | — | — | REJECT |
 | Bayern Munich v Werder Bremen | 2026-12-18T19:30 | 12 | 84.2% | 1.19 | — | — | — | REJECT |
 | Swansea City v Preston North End | 2026-12-19T12:30 | 1X | 83.0% | 1.21 | — | — | — | REJECT |
+| Utah Jazz @ Boston Celtics | 2026-12-19T00:40 | Boston Celtics | 82.4% | 1.21 | 1.18 (matchbook) | — | — | REJECT |
 | Bayer Leverkusen v Eintracht Frankfurt | 2026-12-19T14:30 | 1X | 82.2% | 1.22 | — | — | — | REJECT |
 | Bayer Leverkusen v Eintracht Frankfurt | 2026-12-19T14:30 | 12 | 82.2% | 1.22 | — | — | — | REJECT |
+| Chicago Bulls @ San Antonio Spurs | 2026-12-19T01:10 | San Antonio Spurs | 82.1% | 1.22 | 1.19 (matchbook) | — | — | REJECT |
 | Bournemouth v Coventry City | 2026-12-19T15:00 | 12 | 80.9% | 1.24 | — | — | — | REJECT |
 | Southampton v Blackburn Rovers | 2026-12-19T15:00 | 1X | 79.9% | 1.25 | — | — | — | REJECT |
 | Middlesbrough v Portsmouth | 2026-12-19T15:00 | 12 | 79.8% | 1.25 | — | — | — | REJECT |
 | Augsburg v SC Paderborn | 2026-12-19T14:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | Augsburg v SC Paderborn | 2026-12-19T14:30 | 1X | 78.9% | 1.27 | — | — | — | REJECT |
+| Los Angeles Clippers @ Miami Heat | 2026-12-19T00:10 | Miami Heat | 78.9% | 1.27 | 1.23 (matchbook) | — | — | REJECT |
 | Leeds United v Fulham | 2026-12-19T15:00 | 1X | 78.5% | 1.27 | — | — | — | REJECT |
 | Swansea City v Preston North End | 2026-12-19T12:30 | 12 | 77.8% | 1.29 | — | — | — | REJECT |
 | Hibernian v St Johnstone | 2026-12-19T15:00 | 1X | 77.7% | 1.29 | — | — | — | REJECT |
@@ -49,9 +52,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 239 · P_BELOW_FLOOR 111 · 
 | FC Utrecht v Heerenveen | 2026-12-19T20:00 | 12 | 75.4% | 1.33 | — | — | — | REJECT |
 | 1. FC Nürnberg v VfL Osnabrück | 2026-12-18T17:30 | 12 | 75.4% | 1.33 | — | — | — | REJECT |
 | Hibernian v St Johnstone | 2026-12-19T15:00 | 12 | 75.3% | 1.33 | — | — | — | REJECT |
-| Liverpool v Tottenham Hotspur | 2026-12-19T17:30 | 12 | 75.2% | 1.33 | — | — | — | REJECT |
-| Brentford v Newcastle United | 2026-12-19T12:30 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
-| FSV Mainz 05 v 1. FC Köln | 2026-12-19T14:30 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
