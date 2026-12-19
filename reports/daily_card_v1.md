@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-19T12:40Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-19T13:36Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 239 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 66 · research predictions: 280
+Predictions in the next window: 239 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 66 · research predictions: 276
 
 ## 1. Best predictions today
 
@@ -171,7 +171,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Arsenal v Man United (E0) | 2026-12-20 | total_corners | under 11.5 | 73.4% | 1.36 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Roma v Juventus (I1) | 2026-12-19 | total_corners | under 11.5 | 73.2% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Southampton v Blackburn (E1) | 2026-12-19 | total_corners | over 8.5 | 73.1% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Sevilla v Santander (SP1) | 2026-12-19 | total_corners | under 11.5 | 73.0% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Freiburg v Stuttgart (D1) | 2026-12-20 | total_corners | under 11.5 | 72.8% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Wrexham v QPR (E1) | 2026-12-19 | total_corners | under 11.5 | 72.8% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Derby v Lincoln (E1) | 2026-12-19 | total_corners | over 8.5 | 72.7% | 1.38 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -266,7 +265,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Cambuur v Groningen (N1) | 2026-12-20 | total_corners | over 8.5 | 63.3% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Roma v Juventus (I1) | 2026-12-19 | total_corners | under 10.5 | 63.2% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Aberdeen v Celtic (SC0) | 2026-12-20 | total_corners | over 9.5 | 63.2% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Sevilla v Santander (SP1) | 2026-12-19 | total_corners | under 10.5 | 63.0% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | PSV Eindhoven v Zwolle (N1) | 2026-12-20 | total_corners | over 9.5 | 63.0% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Motherwell v Dundee (SC0) | 2026-12-19 | total_corners | under 11.5 | 62.9% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Milan v Como (I1) | 2026-12-19 | total_corners | under 9.5 | 62.9% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -290,7 +288,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Freiburg v Stuttgart (D1) | 2026-12-20 | total_corners | over 8.5 | 61.3% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Westerlo v Gent (B1) | 2026-12-20 | total_corners | under 10.5 | 61.1% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nijmegen v Den Haag (N1) | 2026-12-20 | total_corners | under 11.5 | 61.0% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Sevilla v Santander (SP1) | 2026-12-19 | total_corners | over 8.5 | 60.9% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Roma v Juventus (I1) | 2026-12-19 | total_corners | over 8.5 | 60.9% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nijmegen v Den Haag (N1) | 2026-12-20 | total_corners | over 9.5 | 60.9% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Cercle Brugge v Waregem (B1) | 2026-12-19 | total_corners | over 9.5 | 60.7% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -410,7 +407,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Cambuur v Groningen (N1) | 2026-12-20 | total_corners | over 9.5 | 51.2% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Freiburg v Stuttgart (D1) | 2026-12-20 | total_corners | under 9.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Go Ahead Eagles v Ajax (N1) | 2026-12-20 | total_corners | under 10.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Sevilla v Santander (SP1) | 2026-12-19 | total_corners | under 9.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Westerlo v Gent (B1) | 2026-12-20 | total_corners | over 9.5 | 51.0% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Southampton v Blackburn (E1) | 2026-12-19 | total_corners | over 10.5 | 50.9% | 1.97 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Cercle Brugge v Waregem (B1) | 2026-12-19 | total_corners | under 10.5 | 50.8% | 1.97 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
