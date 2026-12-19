@@ -1,4 +1,4 @@
-# Qualified Turnover Capacity & expected vs realised (qtc-2, 2026-12-19T00:16Z)
+# Qualified Turnover Capacity & expected vs realised (qtc-2, 2026-12-19T23:50Z)
 
 ## Expected vs realised (paper qualifying bets, £1 each)
 
@@ -6,7 +6,7 @@ Settled 12 (open 1). Expected profit **£0.56** vs realised **£-1.57**. Expecte
 
 Small samples: |wins_z| < 2 is ordinary noise; do not react to it (first-weekend rule).
 
-Capacity below uses only rule **bsv2-4** (246 evaluation runs). Paper bets by rule version: {'bsv2-1': 9, 'bsv2-3': 1, 'bsv2-4': 3}.
+Capacity below uses only rule **bsv2-4** (249 evaluation runs). Paper bets by rule version: {'bsv2-1': 9, 'bsv2-3': 1, 'bsv2-4': 3}.
 
 ## Capacity
 
@@ -44,13 +44,13 @@ Expected profit uses the model's own EV estimates; real edge is unproven until s
 
 ## Rejection categories (latest evaluation per prediction)
 
-6070 predictions evaluated.
+6160 predictions evaluated.
 
-- ENGINE_STATUS_INELIGIBLE: 5013
-- NET_EV_NOT_POSITIVE: 2589
-- P_BELOW_FLOOR: 2358
-- NO_EXECUTABLE_PRICE: 2337
-- COMMISSION_UNKNOWN: 598
+- ENGINE_STATUS_INELIGIBLE: 5099
+- NET_EV_NOT_POSITIVE: 2623
+- P_BELOW_FLOOR: 2399
+- NO_EXECUTABLE_PRICE: 2379
+- COMMISSION_UNKNOWN: 599
 - PRICE_STALE: 78
 - PREDICTION_NOT_VALID: 66
 - EXCHANGE_SPREAD_TOO_WIDE: 34
