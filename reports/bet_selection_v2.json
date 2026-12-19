@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-19T01:30:02.861516+00:00",
+ "generated_at": "2026-12-19T07:16:59.823804+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 254,
+  "runs": 255,
   "totals_over_runs": {
-   "events_scanned": 7735,
-   "valid_predictions": 30589,
-   "high_p_candidates": 8618,
-   "priced_candidates": 15348,
+   "events_scanned": 7781,
+   "valid_predictions": 30883,
+   "high_p_candidates": 8697,
+   "priced_candidates": 15494,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 251,
    "WATCH": 82,
-   "REJECT": 30637,
+   "REJECT": 30931,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
   "note": "per-run counts summed; a prediction re-evaluated in several runs is counted in each run",
-  "days_evaluated": 81,
+  "days_evaluated": 82,
   "no_bet_days": [
    "2026-09-30",
    "2026-10-01",
@@ -97,7 +97,8 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-19"
   ],
   "bet_days": {
    "2026-09-29": 10,
@@ -107,54 +108,48 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-18T16:16:43.753367+00:00",
+  "run_at": "2026-12-19T07:16:59.823804+00:00",
   "trigger": "workflow_dispatch",
   "rule_version": "bsv2-4",
-  "events_scanned": "49",
-  "valid_predictions": "251",
-  "high_p_candidates": "68",
-  "priced_candidates": "117",
+  "events_scanned": "46",
+  "valid_predictions": "294",
+  "high_p_candidates": "79",
+  "priced_candidates": "146",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
   "WATCH": "0",
-  "REJECT": "251",
+  "REJECT": "294",
   "paper_bets_added": "0",
-  "snapshots_added": "0",
+  "snapshots_added": "144",
   "money_card_qualified": "0",
-  "football_fixtures_on_card": "77"
+  "football_fixtures_on_card": "65"
  },
  "latest_decisions": {
   "decisions": {
-   "REJECT": 251
+   "REJECT": 294
   },
   "reason_counts": {
-   "ENGINE_STATUS_INELIGIBLE": 239,
-   "PRICE_STALE": 128,
-   "P_BELOW_FLOOR": 111,
-   "NO_EXECUTABLE_PRICE": 111,
-   "NET_EV_NOT_POSITIVE": 98,
-   "COMMISSION_UNKNOWN": 23
+   "ENGINE_STATUS_INELIGIBLE": 294,
+   "NO_EXECUTABLE_PRICE": 138,
+   "P_BELOW_FLOOR": 137,
+   "NET_EV_NOT_POSITIVE": 119,
+   "PRICE_STALE": 17,
+   "COMMISSION_UNKNOWN": 10
   },
   "by_sport": {
-   "basketball": {
-    "REJECT": 12
-   },
    "football": {
-    "REJECT": 239
+    "REJECT": 294
    }
   },
   "by_engine": {
    "football_1x2.market_consensus": {
-    "REJECT": 111
+    "REJECT": 138
    },
    "football_double_chance.derived_1x2": {
-    "REJECT": 111
+    "REJECT": 138
    },
    "football_ou25.market": {
-    "REJECT": 17
-   },
-   "nba_moneyline.market": {
-    "REJECT": 12
+    "REJECT": 18
    }
   }
  },
