@@ -4,54 +4,54 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-19T12:40Z · events scanned 41 · valid predictions 239 · high-P (≥70%) 66 · priced 120 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 239 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-19T16:16Z · events scanned 23 · valid predictions 121 · high-P (≥70%) 33 · priced 60 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 121 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 235 · PRICE_STALE 124 · NO_EXECUTABLE_PRICE 111 · P_BELOW_FLOOR 110 · NET_EV_NOT_POSITIVE 96 · COMMISSION_UNKNOWN 8
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · PRICE_STALE 60 · NO_EXECUTABLE_PRICE 57 · P_BELOW_FLOOR 56 · NET_EV_NOT_POSITIVE 51 · COMMISSION_UNKNOWN 4
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
 | PSV Eindhoven v FC Zwolle | 2026-12-20T19:00 | 1X | 93.5% | 1.07 | — | — | — | REJECT |
-| Manchester City v Hull City | 2026-12-19T15:00 | 1X | 90.7% | 1.10 | — | — | — | REJECT |
 | PSV Eindhoven v FC Zwolle | 2026-12-20T19:00 | 12 | 90.0% | 1.11 | — | — | — | REJECT |
 | Brighton and Hove Albion v Ipswich Town | 2026-12-20T14:00 | 1X | 89.2% | 1.12 | — | — | — | REJECT |
-| Bournemouth v Coventry City | 2026-12-19T15:00 | 1X | 87.5% | 1.14 | — | — | — | REJECT |
 | Arsenal v Manchester United | 2026-12-20T16:30 | 1X | 86.7% | 1.15 | — | — | — | REJECT |
-| Middlesbrough v Portsmouth | 2026-12-19T15:00 | 1X | 86.3% | 1.16 | — | — | — | REJECT |
-| Manchester City v Hull City | 2026-12-19T15:00 | 12 | 85.7% | 1.17 | — | — | — | REJECT |
 | Aberdeen v Celtic | 2026-12-20T12:00 | X2 | 83.7% | 1.19 | — | — | — | REJECT |
 | PSV Eindhoven v FC Zwolle | 2026-12-20T19:00 | home | 83.4% | 1.20 | 1.15 (ladbrokes) | 87.0% | -4.1% | REJECT |
 | NEC Nijmegen v ADO Den Haag | 2026-12-20T11:15 | 1X | 83.4% | 1.20 | — | — | — | REJECT |
 | Brighton and Hove Albion v Ipswich Town | 2026-12-20T14:00 | 12 | 82.8% | 1.21 | — | — | — | REJECT |
-| Bayer Leverkusen v Eintracht Frankfurt | 2026-12-19T14:30 | 1X | 82.2% | 1.22 | — | — | — | REJECT |
-| Bayer Leverkusen v Eintracht Frankfurt | 2026-12-19T14:30 | 12 | 82.2% | 1.22 | — | — | — | REJECT |
 | Arsenal v Manchester United | 2026-12-20T16:30 | 12 | 82.2% | 1.22 | — | — | — | REJECT |
-| Bournemouth v Coventry City | 2026-12-19T15:00 | 12 | 80.9% | 1.24 | — | — | — | REJECT |
 | Rangers v Hearts | 2026-12-20T14:30 | 1X | 80.5% | 1.24 | — | — | — | REJECT |
 | NEC Nijmegen v ADO Den Haag | 2026-12-20T11:15 | 12 | 80.3% | 1.24 | — | — | — | REJECT |
 | Aberdeen v Celtic | 2026-12-20T12:00 | 12 | 80.2% | 1.25 | — | — | — | REJECT |
-| Southampton v Blackburn Rovers | 2026-12-19T15:00 | 1X | 79.9% | 1.25 | — | — | — | REJECT |
-| Middlesbrough v Portsmouth | 2026-12-19T15:00 | 12 | 79.8% | 1.25 | — | — | — | REJECT |
 | Go Ahead Eagles v Ajax | 2026-12-20T15:45 | X2 | 79.0% | 1.27 | — | — | — | REJECT |
-| Augsburg v SC Paderborn | 2026-12-19T14:30 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
-| Augsburg v SC Paderborn | 2026-12-19T14:30 | 1X | 78.9% | 1.27 | — | — | — | REJECT |
 | Go Ahead Eagles v Ajax | 2026-12-20T15:45 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
-| Leeds United v Fulham | 2026-12-19T15:00 | 1X | 78.5% | 1.27 | — | — | — | REJECT |
 | Rangers v Hearts | 2026-12-20T14:30 | 12 | 78.4% | 1.28 | — | — | — | REJECT |
-| Hibernian v St Johnstone | 2026-12-19T15:00 | 1X | 77.7% | 1.29 | — | — | — | REJECT |
-| Manchester City v Hull City | 2026-12-19T15:00 | home | 77.6% | 1.29 | 1.25 (smarkets) | 80.3% | -3.4% | REJECT |
-| Southampton v Blackburn Rovers | 2026-12-19T15:00 | 12 | 77.5% | 1.29 | — | — | — | REJECT |
 | Union Berlin v TSG Hoffenheim | 2026-12-20T16:30 | 12 | 77.4% | 1.29 | — | — | — | REJECT |
 | RB Leipzig v Borussia Dortmund | 2026-12-19T17:30 | 12 | 77.2% | 1.30 | — | — | — | REJECT |
-| Elversberg v Hamburger SV | 2026-12-19T14:30 | 1X | 76.8% | 1.30 | — | — | — | REJECT |
-| Motherwell v Dundee FC | 2026-12-19T15:00 | 1X | 76.8% | 1.30 | — | — | — | REJECT |
-| Elversberg v Hamburger SV | 2026-12-19T14:30 | 12 | 76.7% | 1.30 | — | — | — | REJECT |
-| Dundee United v Kilmarnock | 2026-12-19T15:00 | 12 | 76.7% | 1.30 | — | — | — | REJECT |
-| Excelsior v AZ Alkmaar | 2026-12-19T15:30 | 12 | 76.4% | 1.31 | — | — | — | REJECT |
-| Excelsior v AZ Alkmaar | 2026-12-19T15:30 | X2 | 76.3% | 1.31 | — | — | — | REJECT |
 | Liverpool v Tottenham Hotspur | 2026-12-19T17:30 | 1X | 76.0% | 1.32 | — | — | — | REJECT |
 | Feyenoord v FC Twente Enschede | 2026-12-20T13:30 | 12 | 75.9% | 1.32 | — | — | — | REJECT |
+| FC Utrecht v Heerenveen | 2026-12-19T20:00 | 12 | 75.4% | 1.33 | — | — | — | REJECT |
+| Union Berlin v TSG Hoffenheim | 2026-12-20T16:30 | X2 | 75.3% | 1.33 | — | — | — | REJECT |
+| Liverpool v Tottenham Hotspur | 2026-12-19T17:30 | 12 | 75.2% | 1.33 | — | — | — | REJECT |
+| SC Cambuur v Groningen | 2026-12-20T13:30 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
+| FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | 12 | 74.7% | 1.34 | — | — | — | REJECT |
+| SC Freiburg v VfB Stuttgart | 2026-12-20T14:30 | 12 | 74.6% | 1.34 | — | — | — | REJECT |
+| VfL Bochum v 1. FC Magdeburg | 2026-12-19T19:30 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
+| Fortuna Sittard v Sparta Rotterdam | 2026-12-19T17:45 | 12 | 73.8% | 1.35 | — | — | — | REJECT |
+| Nottingham Forest v Everton | 2026-12-20T14:00 | 1X | 73.0% | 1.37 | — | — | — | REJECT |
+| SC Freiburg v VfB Stuttgart | 2026-12-20T14:30 | 1X | 72.8% | 1.37 | — | — | — | REJECT |
+| Brighton and Hove Albion v Ipswich Town | 2026-12-20T14:00 | home | 71.9% | 1.39 | 1.34 (smarkets) | 75.0% | -4.2% | REJECT |
+| Sunderland v Crystal Palace | 2026-12-20T14:00 | 12 | 71.7% | 1.40 | — | — | — | REJECT |
+| Nottingham Forest v Everton | 2026-12-20T14:00 | 12 | 71.3% | 1.40 | — | — | — | REJECT |
+| RB Leipzig v Borussia Dortmund | 2026-12-19T17:30 | 1X | 70.3% | 1.42 | — | — | — | REJECT |
+| Sunderland v Crystal Palace | 2026-12-20T14:00 | 1X | 69.1% | 1.45 | — | — | — | REJECT |
+| FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | 1X | 69.0% | 1.45 | — | — | — | REJECT |
+| Arsenal v Manchester United | 2026-12-20T16:30 | home | 68.8% | 1.45 | 1.42 (betfair) | 71.5% | -3.7% | REJECT |
+| Feyenoord v FC Twente Enschede | 2026-12-20T13:30 | 1X | 67.7% | 1.48 | — | — | — | REJECT |
+| FC Utrecht v Heerenveen | 2026-12-19T20:00 | X2 | 67.6% | 1.48 | — | — | — | REJECT |
+| Chicago Bulls @ Dallas Mavericks | 2026-12-20T01:10 | Dallas Mavericks | 66.4% | 1.51 | 1.51 (matchbook) | — | — | REJECT |
+| VfL Bochum v 1. FC Magdeburg | 2026-12-19T19:30 | 1X | 65.7% | 1.52 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
