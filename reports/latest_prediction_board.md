@@ -1,10 +1,10 @@
-# DAILY PREDICTION BOARD — 2026-12-18
+# DAILY PREDICTION BOARD — 2026-12-19
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 49 · Valid predictions: 251 · Sports: basketball, football
-Counts: >=70: 68 · >=75: 42 · >=80: 12 · >=85: 5 · >=90: 1 · >=95: 0
-Settled yesterday: 5 · System: **HEALTHY** · API credits (last observed): 206
+Upcoming events: 40 · Valid predictions: 216 · Sports: basketball, football
+Counts: >=70: 56 · >=75: 33 · >=80: 10 · >=85: 4 · >=90: 1 · >=95: 0
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 206
 
 ## Top predictions (P ≥ 80%)
 
@@ -12,10 +12,8 @@ Settled yesterday: 5 · System: **HEALTHY** · API credits (last observed): 206
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | Manchester City v Hull City | 2026-12-19T15:00 | double_chance | 1X | 90.7% | 1.10 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.08 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Bournemouth v Coventry City | 2026-12-19T15:00 | double_chance | 1X | 87.5% | 1.14 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Bayern Munich v Werder Bremen | 2026-12-18T19:30 | double_chance | 1X | 87.0% | 1.15 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Middlesbrough v Portsmouth | 2026-12-19T15:00 | double_chance | 1X | 86.3% | 1.16 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.12 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Manchester City v Hull City | 2026-12-19T15:00 | double_chance | 12 | 85.7% | 1.17 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.14 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Bayern Munich v Werder Bremen | 2026-12-18T19:30 | double_chance | 12 | 84.2% | 1.19 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.17 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Swansea City v Preston North End | 2026-12-19T12:30 | double_chance | 1X | 83.0% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | basketball | Utah Jazz @ Boston Celtics | 2026-12-19T00:40 | moneyline | Boston Celtics | 82.4% | 1.21 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.18 (odds_api:matchbook) | no | yes |
 | football | Bayer Leverkusen v Eintracht Frankfurt | 2026-12-19T14:30 | double_chance | 1X | 82.2% | 1.22 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
@@ -42,7 +40,7 @@ Settled yesterday: 5 · System: **HEALTHY** · API credits (last observed): 206
 - daily_scan: OK (last 2026-12-18T07:16:29.765452+00:00)
 - settlement: OK (last 2026-12-18T00:24:27.460190+00:00)
 - tennis_board: OK (last 2026-12-18T16:16:39.800595+00:00)
-- ci_tests: OK (last 2026-12-18T16:16:40.633410+00:00)
+- ci_tests: OK (last 2026-12-19T00:16:32.663827+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
