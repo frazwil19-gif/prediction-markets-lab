@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-19T16:16Z · events scanned 23 · valid predictions 121 · high-P (≥70%) 33 · priced 60 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 121 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-20T07:18Z · events scanned 24 · valid predictions 96 · high-P (≥70%) 31 · priced 48 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 96 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · PRICE_STALE 60 · NO_EXECUTABLE_PRICE 57 · P_BELOW_FLOOR 56 · NET_EV_NOT_POSITIVE 51 · COMMISSION_UNKNOWN 4
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 86 · PRICE_STALE 44 · P_BELOW_FLOOR 42 · NO_EXECUTABLE_PRICE 42 · NET_EV_NOT_POSITIVE 39 · COMMISSION_UNKNOWN 6
 
 ## Candidates (latest run, best price per prediction)
 
@@ -20,6 +20,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · PRICE_STALE 60 · NO_
 | PSV Eindhoven v FC Zwolle | 2026-12-20T19:00 | home | 83.4% | 1.20 | 1.15 (ladbrokes) | 87.0% | -4.1% | REJECT |
 | NEC Nijmegen v ADO Den Haag | 2026-12-20T11:15 | 1X | 83.4% | 1.20 | — | — | — | REJECT |
 | Brighton and Hove Albion v Ipswich Town | 2026-12-20T14:00 | 12 | 82.8% | 1.21 | — | — | — | REJECT |
+| Sacramento Kings @ Miami Heat | 2026-12-20T23:10 | Miami Heat | 82.6% | 1.21 | 1.18 (matchbook) | — | — | REJECT |
 | Arsenal v Manchester United | 2026-12-20T16:30 | 12 | 82.2% | 1.22 | — | — | — | REJECT |
 | Rangers v Hearts | 2026-12-20T14:30 | 1X | 80.5% | 1.24 | — | — | — | REJECT |
 | NEC Nijmegen v ADO Den Haag | 2026-12-20T11:15 | 12 | 80.3% | 1.24 | — | — | — | REJECT |
@@ -27,37 +28,36 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 117 · PRICE_STALE 60 · NO_
 | Go Ahead Eagles v Ajax | 2026-12-20T15:45 | X2 | 79.0% | 1.27 | — | — | — | REJECT |
 | Go Ahead Eagles v Ajax | 2026-12-20T15:45 | 12 | 78.9% | 1.27 | — | — | — | REJECT |
 | Rangers v Hearts | 2026-12-20T14:30 | 12 | 78.4% | 1.28 | — | — | — | REJECT |
+| San Antonio Spurs @ New Orleans Pelicans | 2026-12-21T00:10 | San Antonio Spurs | 77.9% | 1.28 | 1.25 (smarkets) | 80.3% | -3.0% | REJECT |
 | Union Berlin v TSG Hoffenheim | 2026-12-20T16:30 | 12 | 77.4% | 1.29 | — | — | — | REJECT |
-| RB Leipzig v Borussia Dortmund | 2026-12-19T17:30 | 12 | 77.2% | 1.30 | — | — | — | REJECT |
-| Liverpool v Tottenham Hotspur | 2026-12-19T17:30 | 1X | 76.0% | 1.32 | — | — | — | REJECT |
 | Feyenoord v FC Twente Enschede | 2026-12-20T13:30 | 12 | 75.9% | 1.32 | — | — | — | REJECT |
-| FC Utrecht v Heerenveen | 2026-12-19T20:00 | 12 | 75.4% | 1.33 | — | — | — | REJECT |
 | Union Berlin v TSG Hoffenheim | 2026-12-20T16:30 | X2 | 75.3% | 1.33 | — | — | — | REJECT |
-| Liverpool v Tottenham Hotspur | 2026-12-19T17:30 | 12 | 75.2% | 1.33 | — | — | — | REJECT |
 | SC Cambuur v Groningen | 2026-12-20T13:30 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
 | FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | 12 | 74.7% | 1.34 | — | — | — | REJECT |
 | SC Freiburg v VfB Stuttgart | 2026-12-20T14:30 | 12 | 74.6% | 1.34 | — | — | — | REJECT |
-| VfL Bochum v 1. FC Magdeburg | 2026-12-19T19:30 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
-| Fortuna Sittard v Sparta Rotterdam | 2026-12-19T17:45 | 12 | 73.8% | 1.35 | — | — | — | REJECT |
 | Nottingham Forest v Everton | 2026-12-20T14:00 | 1X | 73.0% | 1.37 | — | — | — | REJECT |
 | SC Freiburg v VfB Stuttgart | 2026-12-20T14:30 | 1X | 72.8% | 1.37 | — | — | — | REJECT |
 | Brighton and Hove Albion v Ipswich Town | 2026-12-20T14:00 | home | 71.9% | 1.39 | 1.34 (smarkets) | 75.0% | -4.2% | REJECT |
 | Sunderland v Crystal Palace | 2026-12-20T14:00 | 12 | 71.7% | 1.40 | — | — | — | REJECT |
 | Nottingham Forest v Everton | 2026-12-20T14:00 | 12 | 71.3% | 1.40 | — | — | — | REJECT |
-| RB Leipzig v Borussia Dortmund | 2026-12-19T17:30 | 1X | 70.3% | 1.42 | — | — | — | REJECT |
+| Utah Jazz @ Cleveland Cavaliers | 2026-12-20T23:10 | Cleveland Cavaliers | 71.0% | 1.41 | 1.39 (matchbook) | — | — | REJECT |
+| Houston Rockets @ Toronto Raptors | 2026-12-20T20:40 | Houston Rockets | 70.3% | 1.42 | 1.38 (smarkets) | 72.9% | -3.6% | REJECT |
+| Detroit Pistons @ Boston Celtics | 2026-12-21T01:10 | Boston Celtics | 70.3% | 1.42 | 1.39 (smarkets) | 72.3% | -2.9% | REJECT |
 | Sunderland v Crystal Palace | 2026-12-20T14:00 | 1X | 69.1% | 1.45 | — | — | — | REJECT |
 | FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | 1X | 69.0% | 1.45 | — | — | — | REJECT |
 | Arsenal v Manchester United | 2026-12-20T16:30 | home | 68.8% | 1.45 | 1.42 (betfair) | 71.5% | -3.7% | REJECT |
 | Feyenoord v FC Twente Enschede | 2026-12-20T13:30 | 1X | 67.7% | 1.48 | — | — | — | REJECT |
-| FC Utrecht v Heerenveen | 2026-12-19T20:00 | X2 | 67.6% | 1.48 | — | — | — | REJECT |
-| Chicago Bulls @ Dallas Mavericks | 2026-12-20T01:10 | Dallas Mavericks | 66.4% | 1.51 | 1.51 (matchbook) | — | — | REJECT |
-| VfL Bochum v 1. FC Magdeburg | 2026-12-19T19:30 | 1X | 65.7% | 1.52 | — | — | — | REJECT |
+| Golden State Warriors @ Milwaukee Bucks | 2026-12-21T01:10 | Golden State Warriors | 65.2% | 1.53 | 1.51 (smarkets) | 66.7% | -2.3% | REJECT |
+| Aberdeen v Celtic | 2026-12-20T12:00 | away | 63.8% | 1.57 | 1.50 (betfair) | 67.8% | -5.9% | REJECT |
+| SC Cambuur v Groningen | 2026-12-20T13:30 | X2 | 63.6% | 1.57 | — | — | — | REJECT |
+| NEC Nijmegen v ADO Den Haag | 2026-12-20T11:15 | home | 63.5% | 1.57 | 1.50 (coral) | 66.7% | -4.7% | REJECT |
+| Phoenix Suns @ Memphis Grizzlies | 2026-12-20T21:10 | Memphis Grizzlies | 62.1% | 1.61 | 1.59 (matchbook) | — | — | REJECT |
 
 ## Paper results (all time)
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 82 · no-bet days 78 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19)
+Days evaluated 83 · no-bet days 79 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 

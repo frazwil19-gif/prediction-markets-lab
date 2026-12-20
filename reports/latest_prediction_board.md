@@ -2,9 +2,9 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 15 · Valid predictions: 87 · Sports: basketball, football
-Counts: >=70: 26 · >=75: 19 · >=80: 12 · >=85: 4 · >=90: 1 · >=95: 0
-Settled yesterday: 11 · System: **HEALTHY** · API credits (last observed): 192
+Upcoming events: 24 · Valid predictions: 96 · Sports: basketball, football
+Counts: >=70: 31 · >=75: 21 · >=80: 13 · >=85: 4 · >=90: 1 · >=95: 0
+Settled yesterday: 11 · System: **HEALTHY** · API credits (last observed): 179
 
 ## Top predictions (P ≥ 80%)
 
@@ -18,6 +18,7 @@ Settled yesterday: 11 · System: **HEALTHY** · API credits (last observed): 192
 | football | PSV Eindhoven v FC Zwolle | 2026-12-20T19:00 | 1x2 | home | 83.4% | 1.20 | 80-84.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.15 (odds_api:Ladbrokes) | no | yes |
 | football | NEC Nijmegen v ADO Den Haag | 2026-12-20T11:15 | double_chance | 1X | 83.4% | 1.20 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.17 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Brighton and Hove Albion v Ipswich Town | 2026-12-20T14:00 | double_chance | 12 | 82.8% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
+| basketball | Sacramento Kings @ Miami Heat | 2026-12-20T23:10 | moneyline | Miami Heat | 82.6% | 1.21 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.18 (odds_api:matchbook) | no | yes |
 | football | Arsenal v Manchester United | 2026-12-20T16:30 | double_chance | 12 | 82.2% | 1.22 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.21 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Rangers v Hearts | 2026-12-20T14:30 | double_chance | 1X | 80.5% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | NEC Nijmegen v ADO Den Haag | 2026-12-20T11:15 | double_chance | 12 | 80.3% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.21 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
@@ -32,7 +33,7 @@ Settled yesterday: 11 · System: **HEALTHY** · API credits (last observed): 192
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 338 | 305 | EARLY | 37 | 84.1% → 91.9% |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 348 | 305 | EARLY | 37 | 84.1% → 91.9% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 196 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2379 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
@@ -41,8 +42,8 @@ Settled yesterday: 11 · System: **HEALTHY** · API credits (last observed): 192
 
 - daily_scan: OK (last 2026-12-19T07:16:58.453796+00:00)
 - settlement: OK (last 2026-12-19T23:50:16.791210+00:00)
-- tennis_board: OK (last 2026-12-19T16:16:33.252519+00:00)
-- ci_tests: OK (last 2026-12-20T01:16:11.136543+00:00)
+- tennis_board: OK (last 2026-12-20T07:18:35.106369+00:00)
+- ci_tests: OK (last 2026-12-20T07:18:36.004391+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
