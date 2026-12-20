@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-20T13:07Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-20T13:47Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 90 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 29 · research predictions: 120
+Predictions in the next window: 78 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 27 · research predictions: 112
 
 ## 1. Best predictions today
 
@@ -24,32 +24,32 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 12 | football | Rangers v Hearts | 2026-12-20T14:30 | double_chance | 12 | 78.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
 | 13 | basketball | San Antonio Spurs @ New Orleans Pelicans | 2026-12-21T00:10 | moneyline | San Antonio Spurs | 77.9% | 70%+ | 1.4% | VALIDATED | 1.28 | price not usable (stale/wide/unknown commission) | no |
 | 14 | football | Union Berlin v TSG Hoffenheim | 2026-12-20T16:30 | double_chance | 12 | 77.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
-| 15 | football | Feyenoord v FC Twente Enschede | 2026-12-20T13:30 | double_chance | 12 | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 16 | football | Union Berlin v TSG Hoffenheim | 2026-12-20T16:30 | double_chance | X2 | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 17 | football | SC Cambuur v Groningen | 2026-12-20T13:30 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 18 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 19 | football | FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | double_chance | 12 | 74.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 20 | football | SC Freiburg v VfB Stuttgart | 2026-12-20T14:30 | double_chance | 12 | 74.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 21 | football | Nottingham Forest v Everton | 2026-12-20T14:00 | double_chance | 1X | 73.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 22 | football | SC Freiburg v VfB Stuttgart | 2026-12-20T14:30 | double_chance | 1X | 72.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 23 | football | Brighton and Hove Albion v Ipswich Town | 2026-12-20T14:00 | 1x2 | home | 72.0% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | 1.30 (smarkets) | no |
-| 24 | football | Sunderland v Crystal Palace | 2026-12-20T14:00 | double_chance | 12 | 71.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
-| 25 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 1X | 71.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
-| 26 | football | Nottingham Forest v Everton | 2026-12-20T14:00 | double_chance | 12 | 71.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
-| 27 | basketball | Utah Jazz @ Cleveland Cavaliers | 2026-12-20T23:10 | moneyline | Cleveland Cavaliers | 71.0% | 70%+ | 1.4% | VALIDATED | 1.41 | price not usable (stale/wide/unknown commission) | no |
-| 28 | basketball | Houston Rockets @ Toronto Raptors | 2026-12-20T20:40 | moneyline | Houston Rockets | 70.3% | 70%+ | 1.4% | VALIDATED | 1.42 | price not usable (stale/wide/unknown commission) | no |
-| 29 | basketball | Detroit Pistons @ Boston Celtics | 2026-12-21T01:10 | moneyline | Boston Celtics | 70.3% | 70%+ | 1.4% | VALIDATED | 1.42 | price not usable (stale/wide/unknown commission) | no |
-| 30 | football | Sunderland v Crystal Palace | 2026-12-20T14:00 | double_chance | 1X | 69.1% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
-| 31 | football | FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | double_chance | 1X | 69.0% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
-| 32 | football | Arsenal v Manchester United | 2026-12-20T16:30 | 1x2 | home | 68.9% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | 1.41 (betfair) | no |
-| 33 | football | Feyenoord v FC Twente Enschede | 2026-12-20T13:30 | double_chance | 1X | 67.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.48 | no price | no |
-| 34 | basketball | Golden State Warriors @ Milwaukee Bucks | 2026-12-21T01:10 | moneyline | Golden State Warriors | 65.2% | 60%+ | 1.4% | VALIDATED | 1.53 | price not usable (stale/wide/unknown commission) | no |
-| 35 | football | SC Cambuur v Groningen | 2026-12-20T13:30 | double_chance | X2 | 63.6% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.57 | no price | no |
-| 36 | basketball | Phoenix Suns @ Memphis Grizzlies | 2026-12-20T21:10 | moneyline | Memphis Grizzlies | 62.1% | 60%+ | 1.5% | VALIDATED | 1.61 | price not usable (stale/wide/unknown commission) | no |
-| 37 | football | SC Cambuur v Groningen | 2026-12-20T13:30 | double_chance | 1X | 61.4% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.63 | no price | no |
-| 38 | basketball | Indiana Pacers @ Los Angeles Clippers | 2026-12-21T03:10 | moneyline | Indiana Pacers | 59.6% | 50%+ | 1.5% | VALIDATED | 1.68 | price not usable (stale/wide/unknown commission) | no |
-| 39 | football | Sunderland v Crystal Palace | 2026-12-20T14:00 | double_chance | X2 | 59.2% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.69 | no price | no |
-| 40 | football | Rangers v Hearts | 2026-12-20T14:30 | 1x2 | home | 58.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.70 | 1.62 (smarkets) | no |
+| 15 | football | Union Berlin v TSG Hoffenheim | 2026-12-20T16:30 | double_chance | X2 | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 16 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 17 | football | FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | double_chance | 12 | 74.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 18 | football | SC Freiburg v VfB Stuttgart | 2026-12-20T14:30 | double_chance | 12 | 74.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 19 | football | Nottingham Forest v Everton | 2026-12-20T14:00 | double_chance | 1X | 73.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 20 | football | SC Freiburg v VfB Stuttgart | 2026-12-20T14:30 | double_chance | 1X | 72.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 21 | football | Brighton and Hove Albion v Ipswich Town | 2026-12-20T14:00 | 1x2 | home | 72.0% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | 1.30 (smarkets) | no |
+| 22 | football | Sunderland v Crystal Palace | 2026-12-20T14:00 | double_chance | 12 | 71.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
+| 23 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 1X | 71.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
+| 24 | football | Nottingham Forest v Everton | 2026-12-20T14:00 | double_chance | 12 | 71.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
+| 25 | basketball | Utah Jazz @ Cleveland Cavaliers | 2026-12-20T23:10 | moneyline | Cleveland Cavaliers | 71.0% | 70%+ | 1.4% | VALIDATED | 1.41 | price not usable (stale/wide/unknown commission) | no |
+| 26 | basketball | Houston Rockets @ Toronto Raptors | 2026-12-20T20:40 | moneyline | Houston Rockets | 70.3% | 70%+ | 1.4% | VALIDATED | 1.42 | price not usable (stale/wide/unknown commission) | no |
+| 27 | basketball | Detroit Pistons @ Boston Celtics | 2026-12-21T01:10 | moneyline | Boston Celtics | 70.3% | 70%+ | 1.4% | VALIDATED | 1.42 | price not usable (stale/wide/unknown commission) | no |
+| 28 | football | Sunderland v Crystal Palace | 2026-12-20T14:00 | double_chance | 1X | 69.1% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
+| 29 | football | FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | double_chance | 1X | 69.0% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
+| 30 | football | Arsenal v Manchester United | 2026-12-20T16:30 | 1x2 | home | 68.9% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | 1.41 (betfair) | no |
+| 31 | basketball | Golden State Warriors @ Milwaukee Bucks | 2026-12-21T01:10 | moneyline | Golden State Warriors | 65.2% | 60%+ | 1.4% | VALIDATED | 1.53 | price not usable (stale/wide/unknown commission) | no |
+| 32 | basketball | Phoenix Suns @ Memphis Grizzlies | 2026-12-20T21:10 | moneyline | Memphis Grizzlies | 62.1% | 60%+ | 1.5% | VALIDATED | 1.61 | price not usable (stale/wide/unknown commission) | no |
+| 33 | basketball | Indiana Pacers @ Los Angeles Clippers | 2026-12-21T03:10 | moneyline | Indiana Pacers | 59.6% | 50%+ | 1.5% | VALIDATED | 1.68 | price not usable (stale/wide/unknown commission) | no |
+| 34 | football | Sunderland v Crystal Palace | 2026-12-20T14:00 | double_chance | X2 | 59.2% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.69 | no price | no |
+| 35 | football | Rangers v Hearts | 2026-12-20T14:30 | 1x2 | home | 58.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.70 | 1.62 (smarkets) | no |
+| 36 | football | Go Ahead Eagles v Ajax | 2026-12-20T15:45 | 1x2 | away | 57.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.73 | 1.54 (smarkets) | no |
+| 37 | basketball | Washington Wizards @ Brooklyn Nets | 2026-12-20T20:10 | moneyline | Brooklyn Nets | 57.2% | 50%+ | 1.5% | VALIDATED | 1.75 | price not usable (stale/wide/unknown commission) | no |
+| 38 | football | FC Schalke 04 v Borussia Monchengladbach | 2026-12-20T18:30 | double_chance | X2 | 56.2% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.78 | no price | no |
+| 39 | football | Nottingham Forest v Everton | 2026-12-20T14:00 | double_chance | X2 | 55.7% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.80 | no price | no |
+| 40 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | X2 | 53.5% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.87 | no price | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -79,9 +79,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Rangers v Hearts (2026-12-20T14:30) | double_chance: 12 | 78.4% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | San Antonio Spurs @ New Orleans Pelicans (2026-12-21T00:10) | moneyline: San Antonio Spurs | 77.9% | 1.28 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 | Union Berlin v TSG Hoffenheim (2026-12-20T16:30) | double_chance: 12 | 77.4% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Feyenoord v FC Twente Enschede (2026-12-20T13:30) | double_chance: 12 | 75.9% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Union Berlin v TSG Hoffenheim (2026-12-20T16:30) | double_chance: X2 | 75.3% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| SC Cambuur v Groningen (2026-12-20T13:30) | double_chance: 12 | 75.0% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Chelsea v Aston Villa (2026-12-21T20:00) | double_chance: 12 | 75.0% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | FC Schalke 04 v Borussia Monchengladbach (2026-12-20T18:30) | double_chance: 12 | 74.7% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | SC Freiburg v VfB Stuttgart (2026-12-20T14:30) | double_chance: 12 | 74.6% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -97,7 +95,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 80 · NO_EXECUTABLE_PRICE 39 · P_BELOW_FLOOR 39 · NET_EV_NOT_POSITIVE 35 · PRICE_STALE 12 · COMMISSION_UNKNOWN 6
+ENGINE_STATUS_INELIGIBLE 68 · NO_EXECUTABLE_PRICE 33 · P_BELOW_FLOOR 33 · NET_EV_NOT_POSITIVE 29 · PRICE_STALE 10 · COMMISSION_UNKNOWN 6
 
 ## 4. Research predictions — not money eligible
 
@@ -125,7 +123,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Sunderland v Crystal Palace (E0) | 2026-12-20 | total_corners | under 11.5 | 71.6% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Go Ahead Eagles v Ajax (N1) | 2026-12-20 | total_corners | over 8.5 | 71.3% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Westerlo v Gent (B1) | 2026-12-20 | total_corners | under 11.5 | 71.2% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Cambuur v Groningen (N1) | 2026-12-20 | total_corners | under 11.5 | 71.0% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Ath Bilbao v Betis (SP1) | 2026-12-21 | total_corners | over 8.5 | 69.9% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Celta v Ath Madrid (SP1) | 2026-12-20 | total_corners | under 10.5 | 69.6% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | La Coruna v Real Madrid (SP1) | 2026-12-20 | total_corners | under 11.5 | 69.5% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -134,7 +131,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Venezia v Monza (I1) | 2026-12-20 | total_corners | under 10.5 | 69.0% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Chelsea v Aston Villa (E0) | 2026-12-21 | total_corners | under 11.5 | 68.8% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Union Berlin v Hoffenheim (D1) | 2026-12-20 | total_corners | under 11.5 | 68.6% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Feyenoord v Twente (N1) | 2026-12-20 | total_corners | under 11.5 | 68.5% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Rio Ave v Benfica (P1) | 2026-12-21 | total_corners | under 11.5 | 68.2% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | St Truiden v Kortrijk (B1) | 2026-12-20 | total_corners | over 8.5 | 68.0% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Genoa v Udinese (I1) | 2026-12-20 | total_corners | under 10.5 | 68.0% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -144,7 +140,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Nacional v Moreirense (P1) | 2026-12-20 | total_corners | under 10.5 | 66.2% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Alaves v Elche (SP1) | 2026-12-20 | total_corners | under 10.5 | 66.2% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Union Berlin v Hoffenheim (D1) | 2026-12-20 | total_corners | over 8.5 | 65.6% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Feyenoord v Twente (N1) | 2026-12-20 | total_corners | over 8.5 | 65.5% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Chelsea v Aston Villa (E0) | 2026-12-21 | total_corners | over 8.5 | 65.4% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Rio Ave v Benfica (P1) | 2026-12-21 | total_corners | over 8.5 | 65.1% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Torino v Cagliari (I1) | 2026-12-20 | total_corners | under 10.5 | 64.9% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -159,7 +154,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Ath Bilbao v Betis (SP1) | 2026-12-21 | total_corners | under 11.5 | 63.6% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Arsenal v Man United (E0) | 2026-12-20 | total_corners | under 10.5 | 63.5% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nott'm Forest v Everton (E0) | 2026-12-20 | total_corners | under 10.5 | 63.4% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Cambuur v Groningen (N1) | 2026-12-20 | total_corners | over 8.5 | 63.3% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | PSV Eindhoven v Zwolle (N1) | 2026-12-20 | total_corners | over 9.5 | 63.0% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Westerlo v Gent (B1) | 2026-12-20 | total_corners | over 8.5 | 62.9% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Freiburg v Stuttgart (D1) | 2026-12-20 | total_corners | under 10.5 | 62.8% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -170,7 +164,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Westerlo v Gent (B1) | 2026-12-20 | total_corners | under 10.5 | 61.1% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nott'm Forest v Everton (E0) | 2026-12-20 | total_corners | over 8.5 | 60.7% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Arsenal v Man United (E0) | 2026-12-20 | total_corners | over 8.5 | 60.6% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Cambuur v Groningen (N1) | 2026-12-20 | total_corners | under 10.5 | 60.5% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Go Ahead Eagles v Ajax (N1) | 2026-12-20 | total_corners | over 9.5 | 60.2% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Santa Clara v Guimaraes (P1) | 2026-12-20 | total_corners | over 8.5 | 60.1% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brighton v Ipswich (E0) | 2026-12-20 | total_corners | over 8.5 | 59.9% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -185,7 +178,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Estrela v Maritimo (P1) | 2026-12-20 | total_corners | under 9.5 | 58.4% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Chelsea v Aston Villa (E0) | 2026-12-21 | total_corners | under 10.5 | 58.4% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Union Berlin v Hoffenheim (D1) | 2026-12-20 | total_corners | under 10.5 | 58.3% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Feyenoord v Twente (N1) | 2026-12-20 | total_corners | under 10.5 | 58.2% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Rangers v Hearts (SC0) | 2026-12-20 | total_corners | over 9.5 | 58.1% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Alaves v Elche (SP1) | 2026-12-20 | total_corners | over 8.5 | 57.9% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Rio Ave v Benfica (P1) | 2026-12-21 | total_corners | under 10.5 | 57.9% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -205,7 +197,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | St Truiden v Kortrijk (B1) | 2026-12-20 | total_corners | under 10.5 | 54.4% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Celta v Ath Madrid (SP1) | 2026-12-20 | total_corners | over 8.5 | 54.2% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Rangers v Hearts (SC0) | 2026-12-20 | total_corners | under 10.5 | 53.7% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Feyenoord v Twente (N1) | 2026-12-20 | total_corners | over 9.5 | 53.7% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Rio Ave v Benfica (P1) | 2026-12-21 | total_corners | over 9.5 | 53.7% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Atalanta v Napoli (I1) | 2026-12-20 | total_corners | under 9.5 | 53.6% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Chelsea v Aston Villa (E0) | 2026-12-21 | total_corners | over 9.5 | 53.6% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -220,7 +211,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | PSV Eindhoven v Zwolle (N1) | 2026-12-20 | total_corners | over 10.5 | 52.2% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Arsenal v Man United (E0) | 2026-12-20 | total_corners | under 9.5 | 52.0% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nott'm Forest v Everton (E0) | 2026-12-20 | total_corners | under 9.5 | 51.9% | 1.93 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Cambuur v Groningen (N1) | 2026-12-20 | total_corners | over 9.5 | 51.2% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Freiburg v Stuttgart (D1) | 2026-12-20 | total_corners | under 9.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Go Ahead Eagles v Ajax (N1) | 2026-12-20 | total_corners | under 10.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Westerlo v Gent (B1) | 2026-12-20 | total_corners | over 9.5 | 51.0% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
