@@ -1,0 +1,214 @@
+{
+ "generated_at": "2026-12-20T12:42:34.654421+00:00",
+ "credits_charged": 0,
+ "warnings": [],
+ "leagues": {
+  "E0": {
+   "fd_fixtures": 160,
+   "odds_events": 122,
+   "known": 20,
+   "proposed": {},
+   "method": {},
+   "evidence": {},
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 50,
+   "rejected": "",
+   "odds_names_not_in_alias_table": []
+  },
+  "E1": {
+   "fd_fixtures": 264,
+   "odds_events": 197,
+   "known": 24,
+   "proposed": {},
+   "method": {},
+   "evidence": {},
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 95,
+   "rejected": "verification failed for West Brom v Sheffield United 2026-12-18 20:00",
+   "odds_names_not_in_alias_table": []
+  },
+  "SC0": {
+   "fd_fixtures": 111,
+   "odds_events": 91,
+   "known": 12,
+   "proposed": {},
+   "method": {},
+   "evidence": {},
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 42,
+   "rejected": "verification failed for St Johnstone v Dundee United 2026-10-17 14:00",
+   "odds_names_not_in_alias_table": []
+  },
+  "N1": {
+   "fd_fixtures": 151,
+   "odds_events": 5,
+   "known": 0,
+   "proposed": {
+    "Ajax": "Ajax",
+    "Cambuur": "SC Cambuur",
+    "Den Haag": "ADO Den Haag",
+    "Feyenoord": "Feyenoord",
+    "Go Ahead Eagles": "Go Ahead Eagles",
+    "Groningen": "Groningen",
+    "Nijmegen": "NEC Nijmegen",
+    "PSV Eindhoven": "PSV Eindhoven",
+    "Twente": "FC Twente Enschede",
+    "Zwolle": "FC Zwolle"
+   },
+   "method": {
+    "Ajax": "FIXTURE_IDENTITY",
+    "Cambuur": "FIXTURE_IDENTITY+NAME_TOKEN",
+    "Den Haag": "FIXTURE_IDENTITY",
+    "Feyenoord": "FIXTURE_IDENTITY+NAME_TOKEN",
+    "Go Ahead Eagles": "FIXTURE_IDENTITY",
+    "Groningen": "FIXTURE_IDENTITY+NAME_TOKEN",
+    "Nijmegen": "FIXTURE_IDENTITY",
+    "PSV Eindhoven": "FIXTURE_IDENTITY",
+    "Twente": "FIXTURE_IDENTITY+NAME_TOKEN",
+    "Zwolle": "FIXTURE_IDENTITY"
+   },
+   "evidence": {
+    "Ajax": [
+     "2026-12-20 15:45Z Go Ahead Eagles v Ajax = Go Ahead Eagles v Ajax"
+    ],
+    "Cambuur": [
+     "2026-12-20 13:30Z Cambuur v Groningen = SC Cambuur v Groningen"
+    ],
+    "Den Haag": [
+     "2026-12-20 11:15Z Nijmegen v Den Haag = NEC Nijmegen v ADO Den Haag"
+    ],
+    "Feyenoord": [
+     "2026-12-20 13:30Z Feyenoord v Twente = Feyenoord v FC Twente Enschede"
+    ],
+    "Go Ahead Eagles": [
+     "2026-12-20 15:45Z Go Ahead Eagles v Ajax = Go Ahead Eagles v Ajax"
+    ],
+    "Groningen": [
+     "2026-12-20 13:30Z Cambuur v Groningen = SC Cambuur v Groningen"
+    ],
+    "Nijmegen": [
+     "2026-12-20 11:15Z Nijmegen v Den Haag = NEC Nijmegen v ADO Den Haag"
+    ],
+    "PSV Eindhoven": [
+     "2026-12-20 19:00Z PSV Eindhoven v Zwolle = PSV Eindhoven v FC Zwolle"
+    ],
+    "Twente": [
+     "2026-12-20 13:30Z Feyenoord v Twente = Feyenoord v FC Twente Enschede"
+    ],
+    "Zwolle": [
+     "2026-12-20 19:00Z PSV Eindhoven v Zwolle = PSV Eindhoven v FC Zwolle"
+    ]
+   },
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 146,
+   "rejected": "",
+   "odds_names_not_in_alias_table": [
+    "ADO Den Haag",
+    "Ajax",
+    "FC Twente Enschede",
+    "FC Zwolle",
+    "Feyenoord",
+    "Go Ahead Eagles",
+    "Groningen",
+    "NEC Nijmegen",
+    "PSV Eindhoven",
+    "SC Cambuur"
+   ]
+  },
+  "D1": {
+   "fd_fixtures": 126,
+   "odds_events": 12,
+   "known": 0,
+   "proposed": {
+    "Freiburg": "SC Freiburg",
+    "Hoffenheim": "TSG Hoffenheim",
+    "M'gladbach": "Borussia Monchengladbach",
+    "Schalke 04": "FC Schalke 04",
+    "Stuttgart": "VfB Stuttgart",
+    "Union Berlin": "Union Berlin"
+   },
+   "method": {
+    "Freiburg": "FIXTURE_IDENTITY",
+    "Hoffenheim": "FIXTURE_IDENTITY",
+    "M'gladbach": "FIXTURE_IDENTITY",
+    "Schalke 04": "FIXTURE_IDENTITY",
+    "Stuttgart": "FIXTURE_IDENTITY",
+    "Union Berlin": "FIXTURE_IDENTITY"
+   },
+   "evidence": {
+    "Freiburg": [
+     "2026-12-20 14:30Z Freiburg v Stuttgart = SC Freiburg v VfB Stuttgart"
+    ],
+    "Hoffenheim": [
+     "2026-12-20 16:30Z Union Berlin v Hoffenheim = Union Berlin v TSG Hoffenheim"
+    ],
+    "M'gladbach": [
+     "2026-12-20 18:30Z Schalke 04 v M'gladbach = FC Schalke 04 v Borussia Monchengladbach"
+    ],
+    "Schalke 04": [
+     "2026-12-20 18:30Z Schalke 04 v M'gladbach = FC Schalke 04 v Borussia Monchengladbach"
+    ],
+    "Stuttgart": [
+     "2026-12-20 14:30Z Freiburg v Stuttgart = SC Freiburg v VfB Stuttgart"
+    ],
+    "Union Berlin": [
+     "2026-12-20 16:30Z Union Berlin v Hoffenheim = Union Berlin v TSG Hoffenheim"
+    ]
+   },
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 123,
+   "rejected": "",
+   "odds_names_not_in_alias_table": [
+    "1. FC K\u00f6ln",
+    "Augsburg",
+    "Bayer Leverkusen",
+    "Bayern Munich",
+    "Borussia Dortmund",
+    "Borussia Monchengladbach",
+    "Eintracht Frankfurt",
+    "Elversberg",
+    "FC Schalke 04",
+    "FSV Mainz 05",
+    "Hamburger SV",
+    "RB Leipzig",
+    "SC Freiburg",
+    "SC Paderborn",
+    "TSG Hoffenheim",
+    "Union Berlin",
+    "VfB Stuttgart",
+    "Werder Bremen"
+   ]
+  },
+  "F1": {
+   "fd_fixtures": 126,
+   "odds_events": 9,
+   "known": 0,
+   "proposed": {},
+   "method": {},
+   "evidence": {},
+   "unresolved": {},
+   "fd_fixtures_without_odds_slot": 126,
+   "rejected": "",
+   "odds_names_not_in_alias_table": [
+    "AS Monaco",
+    "Angers",
+    "Auxerre",
+    "Brest",
+    "Le Havre",
+    "Le Mans FC",
+    "Lille",
+    "Lorient",
+    "Lyon",
+    "Marseille",
+    "Nice",
+    "Paris FC",
+    "Paris Saint Germain",
+    "RC Lens",
+    "Rennes",
+    "Strasbourg",
+    "Toulouse",
+    "Troyes"
+   ]
+  }
+ }
+}
