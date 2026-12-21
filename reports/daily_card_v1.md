@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-21T07:16Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-21T15:58Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 6 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 2 · research predictions: 16
+Predictions in the next window: 16 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 7 · research predictions: 16
 
 ## 1. Best predictions today
 
@@ -10,9 +10,19 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | Band | σ | Evidence | Fair odds | Best price | Bet? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 2 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 1X | 71.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
-| 3 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | X2 | 53.5% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.87 | no price | no |
+| 1 | basketball | Milwaukee Bucks @ San Antonio Spurs | 2026-12-22T01:10 | moneyline | San Antonio Spurs | 86.2% | 80%+ | 1.4% | VALIDATED | 1.16 | 1.13 (unibet_uk) | no |
+| 2 | basketball | Sacramento Kings @ Orlando Magic | 2026-12-22T00:10 | moneyline | Orlando Magic | 80.4% | 80%+ | 1.4% | VALIDATED | 1.24 | price not usable (stale/wide/unknown commission) | no |
+| 3 | basketball | Indiana Pacers @ Los Angeles Lakers | 2026-12-22T03:10 | moneyline | Los Angeles Lakers | 77.0% | 70%+ | 1.4% | VALIDATED | 1.30 | price not usable (stale/wide/unknown commission) | no |
+| 4 | basketball | Denver Nuggets @ Los Angeles Clippers | 2026-12-22T03:40 | moneyline | Denver Nuggets | 76.1% | 70%+ | 1.4% | VALIDATED | 1.31 | price not usable (stale/wide/unknown commission) | no |
+| 5 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 6 | basketball | Phoenix Suns @ Minnesota Timberwolves | 2026-12-22T01:10 | moneyline | Minnesota Timberwolves | 73.3% | 70%+ | 1.4% | VALIDATED | 1.36 | price not usable (stale/wide/unknown commission) | no |
+| 7 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 1X | 71.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
+| 8 | basketball | Chicago Bulls @ Miami Heat | 2026-12-22T00:40 | moneyline | Miami Heat | 70.0% | 60%+ | 1.4% | VALIDATED | 1.43 | price not usable (stale/wide/unknown commission) | no |
+| 9 | basketball | Portland Trail Blazers @ Brooklyn Nets | 2026-12-22T00:40 | moneyline | Portland Trail Blazers | 68.7% | 60%+ | 1.4% | VALIDATED | 1.45 | price not usable (stale/wide/unknown commission) | no |
+| 10 | basketball | Memphis Grizzlies @ New Orleans Pelicans | 2026-12-22T01:10 | moneyline | Memphis Grizzlies | 61.9% | 60%+ | 1.5% | VALIDATED | 1.61 | price not usable (stale/wide/unknown commission) | no |
+| 11 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | X2 | 53.5% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.87 | no price | no |
+| 12 | basketball | Philadelphia 76ers @ Charlotte Hornets | 2026-12-22T00:10 | moneyline | Philadelphia 76ers | 53.1% | 50%+ | 1.5% | VALIDATED | 1.88 | price not usable (stale/wide/unknown commission) | no |
+| 13 | basketball | New York Knicks @ Cleveland Cavaliers | 2026-12-22T00:10 | moneyline | Cleveland Cavaliers | 53.1% | 50%+ | 1.5% | VALIDATED | 1.88 | price not usable (stale/wide/unknown commission) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -28,12 +38,17 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 | Event | Selection | P | Fair odds | Best clean price | Why no bet |
 |---|---|---|---|---|---|
+| Milwaukee Bucks @ San Antonio Spurs (2026-12-22T01:10) | moneyline: San Antonio Spurs | 86.2% | 1.16 | 1.13 | NET_EV_NOT_POSITIVE |
+| Sacramento Kings @ Orlando Magic (2026-12-22T00:10) | moneyline: Orlando Magic | 80.4% | 1.24 | — | COMMISSION_UNKNOWN |
+| Indiana Pacers @ Los Angeles Lakers (2026-12-22T03:10) | moneyline: Los Angeles Lakers | 77.0% | 1.30 | — | COMMISSION_UNKNOWN |
+| Denver Nuggets @ Los Angeles Clippers (2026-12-22T03:40) | moneyline: Denver Nuggets | 76.1% | 1.31 | — | COMMISSION_UNKNOWN |
 | Chelsea v Aston Villa (2026-12-21T20:00) | double_chance: 12 | 75.0% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Phoenix Suns @ Minnesota Timberwolves (2026-12-22T01:10) | moneyline: Minnesota Timberwolves | 73.3% | 1.36 | — | COMMISSION_UNKNOWN |
 | Chelsea v Aston Villa (2026-12-21T20:00) | double_chance: 1X | 71.5% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 6 · NO_EXECUTABLE_PRICE 3 · NET_EV_NOT_POSITIVE 3 · P_BELOW_FLOOR 3 · PRICE_STALE 1
+COMMISSION_UNKNOWN 9 · ENGINE_STATUS_INELIGIBLE 6 · NET_EV_NOT_POSITIVE 4 · NO_EXECUTABLE_PRICE 3 · PRICE_STALE 3 · P_BELOW_FLOOR 3
 
 ## 4. Research predictions — not money eligible
 

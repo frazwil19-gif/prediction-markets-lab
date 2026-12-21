@@ -4,17 +4,27 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-21T07:16Z · events scanned 1 · valid predictions 6 · high-P (≥70%) 2 · priced 3 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 6 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-21T15:58Z · events scanned 11 · valid predictions 16 · high-P (≥70%) 7 · priced 4 · PAPER_BET 0 · MULTI-research 1 · WATCH 0 · REJECT 15 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 6 · NET_EV_NOT_POSITIVE 3 · P_BELOW_FLOOR 3 · NO_EXECUTABLE_PRICE 3 · PRICE_STALE 1
+Reason codes (latest run): COMMISSION_UNKNOWN 9 · ENGINE_STATUS_INELIGIBLE 6 · NET_EV_NOT_POSITIVE 4 · PRICE_STALE 3 · P_BELOW_FLOOR 3 · NO_EXECUTABLE_PRICE 3
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
+| Milwaukee Bucks @ San Antonio Spurs | 2026-12-22T01:10 | San Antonio Spurs | 86.2% | 1.16 | 1.13 (unibet_uk) | 88.5% | -2.6% | MULTI_RESEARCH_ELIGIBLE |
+| Sacramento Kings @ Orlando Magic | 2026-12-22T00:10 | Orlando Magic | 80.4% | 1.24 | 1.21 (matchbook) | — | — | REJECT |
+| Indiana Pacers @ Los Angeles Lakers | 2026-12-22T03:10 | Los Angeles Lakers | 77.0% | 1.30 | 1.28 (matchbook) | — | — | REJECT |
+| Denver Nuggets @ Los Angeles Clippers | 2026-12-22T03:40 | Denver Nuggets | 76.1% | 1.31 | 1.28 (matchbook) | — | — | REJECT |
 | Chelsea v Aston Villa | 2026-12-21T20:00 | 12 | 75.0% | 1.33 | — | — | — | REJECT |
+| Phoenix Suns @ Minnesota Timberwolves | 2026-12-22T01:10 | Minnesota Timberwolves | 73.3% | 1.36 | 1.35 (matchbook) | — | — | REJECT |
 | Chelsea v Aston Villa | 2026-12-21T20:00 | 1X | 71.5% | 1.40 | — | — | — | REJECT |
+| Chicago Bulls @ Miami Heat | 2026-12-22T00:40 | Miami Heat | 70.0% | 1.43 | 1.40 (matchbook) | — | — | REJECT |
+| Portland Trail Blazers @ Brooklyn Nets | 2026-12-22T00:40 | Portland Trail Blazers | 68.7% | 1.45 | 1.43 (matchbook) | — | — | REJECT |
+| Memphis Grizzlies @ New Orleans Pelicans | 2026-12-22T01:10 | Memphis Grizzlies | 61.9% | 1.61 | 1.62 (matchbook) | — | — | REJECT |
 | Chelsea v Aston Villa | 2026-12-21T20:00 | X2 | 53.5% | 1.87 | — | — | — | REJECT |
+| Philadelphia 76ers @ Charlotte Hornets | 2026-12-22T00:10 | Philadelphia 76ers | 53.1% | 1.88 | 1.87 (matchbook) | — | — | REJECT |
+| New York Knicks @ Cleveland Cavaliers | 2026-12-22T00:10 | Cleveland Cavaliers | 53.1% | 1.88 | 1.87 (matchbook) | — | — | REJECT |
 | Chelsea v Aston Villa | 2026-12-21T20:00 | home | 46.3% | 2.16 | 2.12 (smarkets) | 47.7% | -2.9% | REJECT |
 | Chelsea v Aston Villa | 2026-12-21T20:00 | away | 29.1% | 3.44 | 3.50 (betfair) | 29.6% | -1.9% | REJECT |
 | Chelsea v Aston Villa | 2026-12-21T20:00 | draw | 25.2% | 3.97 | 3.95 (betfair) | 26.3% | -4.3% | REJECT |
