@@ -1,21 +1,16 @@
-# DAILY PREDICTION BOARD — 2026-12-20
+# DAILY PREDICTION BOARD — 2026-12-21
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 15 · Valid predictions: 40 · Sports: basketball, football
-Counts: >=70: 15 · >=75: 9 · >=80: 6 · >=85: 3 · >=90: 1 · >=95: 0
-Settled yesterday: 11 · System: **HEALTHY** · API credits (last observed): 173
+Upcoming events: 4 · Valid predictions: 9 · Sports: basketball, football
+Counts: >=70: 3 · >=75: 0 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 173
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | PSV Eindhoven v FC Zwolle | 2026-12-20T19:00 | double_chance | 1X | 93.5% | 1.07 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.04 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | PSV Eindhoven v FC Zwolle | 2026-12-20T19:00 | double_chance | 12 | 90.0% | 1.11 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.08 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Arsenal v Manchester United | 2026-12-20T16:30 | double_chance | 1X | 86.7% | 1.15 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.14 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | PSV Eindhoven v FC Zwolle | 2026-12-20T19:00 | 1x2 | home | 83.4% | 1.20 | 80-84.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.15 (odds_api:Ladbrokes) | no | yes |
-| basketball | Sacramento Kings @ Miami Heat | 2026-12-20T23:10 | moneyline | Miami Heat | 82.6% | 1.21 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.18 (odds_api:matchbook) | no | yes |
-| football | Arsenal v Manchester United | 2026-12-20T16:30 | double_chance | 12 | 82.2% | 1.22 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.21 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
+| — | no upcoming prediction at this level | | | | | | | | | | | |
 
 ## Prospective evidence
 
@@ -36,7 +31,7 @@ Settled yesterday: 11 · System: **HEALTHY** · API credits (last observed): 173
 - daily_scan: OK (last 2026-12-20T13:07:57.130968+00:00)
 - settlement: OK (last 2026-12-19T23:50:16.791210+00:00)
 - tennis_board: OK (last 2026-12-20T16:16:35.396840+00:00)
-- ci_tests: OK (last 2026-12-20T16:16:36.051452+00:00)
+- ci_tests: OK (last 2026-12-21T00:21:00.621080+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
