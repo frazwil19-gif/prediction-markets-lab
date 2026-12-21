@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-21T01:27Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-21T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 7 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 2 · research predictions: 16
+Predictions in the next window: 6 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 2 · research predictions: 16
 
 ## 1. Best predictions today
 
@@ -12,8 +12,7 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 12 | 75.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
 | 2 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | 1X | 71.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
-| 3 | basketball | Indiana Pacers @ Los Angeles Clippers | 2026-12-21T03:10 | moneyline | Indiana Pacers | 59.6% | 50%+ | 1.5% | VALIDATED | 1.68 | price not usable (stale/wide/unknown commission) | no |
-| 4 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | X2 | 53.5% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.87 | no price | no |
+| 3 | football | Chelsea v Aston Villa | 2026-12-21T20:00 | double_chance | X2 | 53.5% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.87 | no price | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -34,7 +33,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 6 · NO_EXECUTABLE_PRICE 3 · NET_EV_NOT_POSITIVE 3 · P_BELOW_FLOOR 3 · PRICE_STALE 1 · COMMISSION_UNKNOWN 1
+ENGINE_STATUS_INELIGIBLE 6 · NO_EXECUTABLE_PRICE 3 · NET_EV_NOT_POSITIVE 3 · P_BELOW_FLOOR 3 · PRICE_STALE 1
 
 ## 4. Research predictions — not money eligible
 

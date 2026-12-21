@@ -1,13 +1,12 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-21T01:27:12.767622+00:00",
+ "generated_at": "2026-12-21T07:16:44.281392+00:00",
  "date": "2026-12-21",
  "summary": {
-  "upcoming_events": 2,
-  "valid_predictions": 7,
+  "upcoming_events": 1,
+  "valid_predictions": 6,
   "sports_active": [
-   "basketball",
    "football"
   ],
   "engines_active": [
@@ -34,30 +33,30 @@
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-21T01:27:12.767622+00:00",
+  "generated_at": "2026-12-21T07:16:44.281392+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
    "daily_scan": {
-    "last": "2026-12-20T13:07:57.130968+00:00",
+    "last": "2026-12-21T07:16:43.575458+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 12.3
+    "age_hours": 0.0
    },
    "settlement": {
     "last": "2026-12-21T00:21:16.835027+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 1.1
+    "age_hours": 6.9
    },
    "tennis_board": {
     "last": "2026-12-20T16:16:35.396840+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 9.2
+    "age_hours": 15.0
    },
    "ci_tests": {
-    "last": "2026-12-21T01:26:56.522520+00:00",
+    "last": "2026-12-21T07:16:44.186070+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
@@ -187,8 +186,7 @@
    "nfl_moneyline.market: OUTSIDE_36H_WINDOW": 30
   },
   "football": {
-   "football: EVENT_STARTED": 1,
-   "football: OUTSIDE_48H_WINDOW": 26
+   "football: OUTSIDE_48H_WINDOW": 21
   },
   "icehockey_nhl": {},
   "nba": {},
@@ -196,11 +194,11 @@
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 7,
-   "EXCLUDED": 6276
+   "ELIGIBLE": 6,
+   "EXCLUDED": 6277
   },
   "exclusion_reason": {
-   "EVENT_STARTED": 6276
+   "EVENT_STARTED": 6277
   },
   "start_time_status": {
    "LEDGER_ONLY": 5775,
@@ -292,48 +290,6 @@
    "correct": "",
    "settlement_timestamp": "",
    "event_start_original": "2026-12-21T20:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
-   "prediction_id": "9fbc22b15cc24f5f",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "0f149fbe9cee55717a879f879613bbc2",
-   "event_key": "nba|0f149fbe9cee55717a879f879613bbc2",
-   "event_name": "Indiana Pacers @ Los Angeles Clippers",
-   "event_start": "2026-12-21T03:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Indiana Pacers",
-   "estimated_probability": "0.5958806818181818",
-   "fair_odds": "1.6781883194278906",
-   "probability_band": "55-59.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "MANUAL:workflow_dispatch",
-   "actual_workflow_start": "2026-12-20T07:17:23Z",
-   "prediction_timestamp": "2026-12-20T07:18:36.849179+00:00",
-   "minutes_to_event": "1191.4",
-   "live_price": "1.66",
-   "live_price_source": "odds_api:matchbook",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "True",
-   "single_ineligible_reason": "",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-21T03:10:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   },
