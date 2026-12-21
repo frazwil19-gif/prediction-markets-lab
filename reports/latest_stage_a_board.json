@@ -2,27 +2,25 @@
  "board_version": "stage-a-2",
  "product": "STAGE A PREDICTION BOARD (probability first; NOT a betting card)",
  "principle": "STRONG PREDICTION != VALID BET. Stage B (bet-selection) alone decides bets.",
- "generated_at": "2026-12-21T00:21:14.961419+00:00",
+ "generated_at": "2026-12-21T01:27:12.767622+00:00",
  "strong_prediction_min_probability": 0.7,
  "summary": {
-  "predictions": 9,
-  "strong_predictions": 3,
-  "strong_unique_events": 2,
+  "predictions": 7,
+  "strong_predictions": 2,
+  "strong_unique_events": 1,
   "strong_by_price_status": {
-   "PRICE_QUALITY_FAIL": 1,
    "PRICE_UNAVAILABLE": 2
   },
   "all_by_price_status": {
-   "PRICE_QUALITY_FAIL": 6,
+   "PRICE_QUALITY_FAIL": 4,
    "PRICE_UNAVAILABLE": 3
   },
   "duplicate_prediction_rows_collapsed": 0,
   "strong_by_sport": {
-   "basketball": 1,
    "football": 2
   },
   "all_by_sport": {
-   "basketball": 3,
+   "basketball": 1,
    "football": 6
   }
  },
@@ -120,98 +118,6 @@
    "rank": 2
   },
   {
-   "prediction_id": "dedf09a56039fbe0",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|e58faf763286daa4529f08c169a0f70a",
-   "event_name": "Detroit Pistons @ Boston Celtics",
-   "event_start": "2026-12-21T01:10:00+00:00",
-   "event_start_original": "2026-12-21T01:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Boston Celtics",
-   "probability": 0.702561,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-20T07:18:36.849179+00:00",
-   "p_first_snapshot": 0.702561,
-   "p_current_scan": null,
-   "ledger_probability": 0.7025611175785799,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1071.4",
-   "sigma": 0.014319,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014319,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "70-74.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-20T07:18:36.849179+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "STRONG_PREDICTION",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "STRONG_PREDICTION_PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-20T07:18:36.849179+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 3
-  },
-  {
-   "prediction_id": "40e0797f386f5c1d",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|b1721a91fff98ad0e9ea93c9efdff72e",
-   "event_name": "Golden State Warriors @ Milwaukee Bucks",
-   "event_start": "2026-12-21T01:10:00+00:00",
-   "event_start_original": "2026-12-21T01:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Golden State Warriors",
-   "probability": 0.65159,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-20T07:18:36.849179+00:00",
-   "p_first_snapshot": 0.65159,
-   "p_current_scan": null,
-   "ledger_probability": 0.6515900164702901,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "1071.4",
-   "sigma": 0.014319,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014319,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "65-69.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-20T07:18:36.849179+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "BELOW_STRONG_THRESHOLD",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-20T07:18:36.849179+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 4
-  },
-  {
    "prediction_id": "9fbc22b15cc24f5f",
    "sport": "basketball",
    "competition": "NBA",
@@ -255,7 +161,7 @@
    "price_observed_at": "2026-12-20T07:18:36.849179+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 5
+   "rank": 3
   },
   {
    "prediction_id": "c9669bf15603bd25",
@@ -301,7 +207,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 6
+   "rank": 4
   },
   {
    "prediction_id": "351a27e11cbe7a8c",
@@ -347,7 +253,7 @@
    "price_observed_at": "2026-12-20T13:07:52.354913+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 7
+   "rank": 5
   },
   {
    "prediction_id": "b0d3f96c23b94339",
@@ -393,7 +299,7 @@
    "price_observed_at": "2026-12-20T13:07:52.354913+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 8
+   "rank": 6
   },
   {
    "prediction_id": "76ad4a3cc255ec48",
@@ -439,7 +345,7 @@
    "price_observed_at": "2026-12-20T13:07:52.354913+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 9
+   "rank": 7
   }
  ]
 }
