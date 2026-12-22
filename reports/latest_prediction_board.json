@@ -1,14 +1,12 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-22T03:26:37.736973+00:00",
+ "generated_at": "2026-12-22T07:17:03.465111+00:00",
  "date": "2026-12-22",
  "summary": {
-  "upcoming_events": 1,
-  "valid_predictions": 1,
-  "sports_active": [
-   "basketball"
-  ],
+  "upcoming_events": 0,
+  "valid_predictions": 0,
+  "sports_active": [],
   "engines_active": [
    "football_1x2.market_consensus",
    "football_ou25.market",
@@ -20,8 +18,8 @@
    "football_double_chance.derived_1x2"
   ],
   "threshold_counts": {
-   ">=70": 1,
-   ">=75": 1,
+   ">=70": 0,
+   ">=75": 0,
    ">=80": 0,
    ">=85": 0,
    ">=90": 0,
@@ -33,30 +31,30 @@
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-22T03:26:37.736973+00:00",
+  "generated_at": "2026-12-22T07:17:03.465111+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
    "daily_scan": {
-    "last": "2026-12-21T07:16:43.575458+00:00",
+    "last": "2026-12-22T07:17:02.937310+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 20.2
+    "age_hours": 0.0
    },
    "settlement": {
     "last": "2026-12-22T02:38:49.237973+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 0.8
+    "age_hours": 4.6
    },
    "tennis_board": {
     "last": "2026-12-21T16:16:50.166821+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 11.2
+    "age_hours": 15.0
    },
    "ci_tests": {
-    "last": "2026-12-22T03:26:19.245237+00:00",
+    "last": "2026-12-22T07:17:03.383435+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
@@ -185,20 +183,17 @@
   "americanfootball_nfl": {
    "nfl_moneyline.market: OUTSIDE_36H_WINDOW": 30
   },
-  "football": {
-   "football: OUTSIDE_48H_WINDOW": 21
-  },
+  "football": {},
   "icehockey_nhl": {},
   "nba": {},
   "tennis": {}
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 1,
-   "EXCLUDED": 6292
+   "EXCLUDED": 6293
   },
   "exclusion_reason": {
-   "EVENT_STARTED": 6292
+   "EVENT_STARTED": 6293
   },
   "start_time_status": {
    "LEDGER_ONLY": 5785,
@@ -208,48 +203,5 @@
   "eligible_rescheduled": 0,
   "rule": "est-1"
  },
- "predictions": [
-  {
-   "prediction_id": "c0bf98ea2c6b4a5e",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "9536629c7d2edf902f2dd7eac0729c35",
-   "event_key": "nba|9536629c7d2edf902f2dd7eac0729c35",
-   "event_name": "Denver Nuggets @ Los Angeles Clippers",
-   "event_start": "2026-12-22T03:40:00+00:00",
-   "market": "moneyline",
-   "selection": "Denver Nuggets",
-   "estimated_probability": "0.7605955096650259",
-   "fair_odds": "1.3147592738752958",
-   "probability_band": "75-79.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-21T06:30:00+00:00",
-   "actual_workflow_start": "2026-12-21T15:57:10Z",
-   "prediction_timestamp": "2026-12-21T15:58:21.318183+00:00",
-   "minutes_to_event": "701.6",
-   "live_price": "1.28",
-   "live_price_source": "odds_api:matchbook",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "False",
-   "single_ineligible_reason": "fair odds 1.31 below payout floor 1.33",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-22T03:40:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  }
- ]
+ "predictions": []
 }

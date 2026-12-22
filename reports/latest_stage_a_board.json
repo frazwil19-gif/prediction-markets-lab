@@ -2,72 +2,17 @@
  "board_version": "stage-a-2",
  "product": "STAGE A PREDICTION BOARD (probability first; NOT a betting card)",
  "principle": "STRONG PREDICTION != VALID BET. Stage B (bet-selection) alone decides bets.",
- "generated_at": "2026-12-22T03:26:37.736973+00:00",
+ "generated_at": "2026-12-22T07:17:03.465111+00:00",
  "strong_prediction_min_probability": 0.7,
  "summary": {
-  "predictions": 1,
-  "strong_predictions": 1,
-  "strong_unique_events": 1,
-  "strong_by_price_status": {
-   "PRICE_QUALITY_FAIL": 1
-  },
-  "all_by_price_status": {
-   "PRICE_QUALITY_FAIL": 1
-  },
+  "predictions": 0,
+  "strong_predictions": 0,
+  "strong_unique_events": 0,
+  "strong_by_price_status": {},
+  "all_by_price_status": {},
   "duplicate_prediction_rows_collapsed": 0,
-  "strong_by_sport": {
-   "basketball": 1
-  },
-  "all_by_sport": {
-   "basketball": 1
-  }
+  "strong_by_sport": {},
+  "all_by_sport": {}
  },
- "predictions": [
-  {
-   "prediction_id": "c0bf98ea2c6b4a5e",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_key": "nba|9536629c7d2edf902f2dd7eac0729c35",
-   "event_name": "Denver Nuggets @ Los Angeles Clippers",
-   "event_start": "2026-12-22T03:40:00+00:00",
-   "event_start_original": "2026-12-22T03:40:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "market": "moneyline",
-   "selection": "Denver Nuggets",
-   "probability": 0.760596,
-   "probability_basis": "P_FIRST_SNAPSHOT",
-   "probability_observed_at": "2026-12-21T15:58:21.318183+00:00",
-   "p_first_snapshot": 0.760596,
-   "p_current_scan": null,
-   "ledger_probability": 0.7605955096650259,
-   "normalisation": "",
-   "minutes_to_event_at_prediction": "701.6",
-   "sigma": 0.014319,
-   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
-   "sigma_calibration": 0.014319,
-   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
-   "sigma_half_width": null,
-   "exchange_width": null,
-   "probability_band": "75-79.9%",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "prediction_timestamp": "2026-12-21T15:58:21.318183+00:00",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "strength": "STRONG_PREDICTION",
-   "price_status": "PRICE_QUALITY_FAIL",
-   "stage_a_label": "STRONG_PREDICTION_PRICE_QUALITY_FAIL",
-   "financially_assessable": false,
-   "price_status_reasons": "COMMISSION_UNKNOWN|PRICE_STALE",
-   "best_clean_source": "",
-   "best_clean_odds": null,
-   "best_clean_net_ev": null,
-   "n_quotes_latest": 1,
-   "n_clean_quotes_latest": 0,
-   "price_observed_at": "2026-12-21T15:58:21.318183+00:00",
-   "is_bet_recommendation": false,
-   "board_version": "stage-a-2",
-   "rank": 1
-  }
- ]
+ "predictions": []
 }
