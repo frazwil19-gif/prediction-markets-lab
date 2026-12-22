@@ -4,13 +4,17 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-22T07:17Z · events scanned 0 · valid predictions 0 · high-P (≥70%) 0 · priced 0 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 0 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-22T14:29Z · events scanned 3 · valid predictions 3 · high-P (≥70%) 0 · priced 0 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 3 · new paper bets 0 · Money Card qualified 0
+
+Reason codes (latest run): COMMISSION_UNKNOWN 3
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| — | no upcoming prediction | | | | | | | |
+| Dallas Mavericks @ Golden State Warriors | 2026-12-23T03:40 | Golden State Warriors | 58.2% | 1.72 | 1.70 (matchbook) | — | — | REJECT |
+| Detroit Pistons @ Oklahoma City Thunder | 2026-12-23T01:10 | Oklahoma City Thunder | 53.2% | 1.88 | 1.88 (matchbook) | — | — | REJECT |
+| Toronto Raptors @ Washington Wizards | 2026-12-23T00:10 | Washington Wizards | 51.1% | 1.96 | 1.96 (matchbook) | — | — | REJECT |
 
 ## Paper results (all time)
 
