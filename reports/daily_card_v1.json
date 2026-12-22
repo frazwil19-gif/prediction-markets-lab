@@ -1,6 +1,6 @@
 {
  "card_version": "card-v1.2",
- "generated_at": "2026-12-22T14:29:56.901963+00:00",
+ "generated_at": "2026-12-22T15:18:28.934956+00:00",
  "stage_a_generated_at": "2026-12-22T14:29:55.377324+00:00",
  "real_money_enabled": false,
  "mode": "PAPER \u2014 unattended prospective validation (real-money betting paused; nothing to place)",
@@ -11,7 +11,7 @@
   "total_stake_gbp": 0.0,
   "exposure_pct_of_bankroll": 0.0,
   "strong_price_too_low": 0,
-  "research_predictions": 0
+  "research_predictions": 8
  },
  "rejection_reasons": {
   "COMMISSION_UNKNOWN": 3
@@ -108,7 +108,112 @@
  "best_bets": [],
  "big_card": null,
  "strong_price_too_low": [],
- "research": [],
+ "research": [
+  {
+   "sport": "football",
+   "competition": "P1",
+   "event_name": "Sp Braga v Academico Viseu",
+   "event_start": "2026-12-22T18:45:00+00:00",
+   "market": "total_corners",
+   "selection": "under 11.5",
+   "probability": 0.7521,
+   "fair_odds": 1.33,
+   "model": "corners-A-1.0",
+   "status": "RESEARCH \u2014 NOT MONEY ELIGIBLE",
+   "evidence": "validated vs non-market baseline only (holdout \u0394 \u22120.0038); no market comparison yet"
+  },
+  {
+   "sport": "football",
+   "competition": "P1",
+   "event_name": "Sp Lisbon v Estoril",
+   "event_start": "2026-12-22T20:45:00+00:00",
+   "market": "total_corners",
+   "selection": "under 11.5",
+   "probability": 0.743,
+   "fair_odds": 1.35,
+   "model": "corners-A-1.0",
+   "status": "RESEARCH \u2014 NOT MONEY ELIGIBLE",
+   "evidence": "validated vs non-market baseline only (holdout \u0394 \u22120.0038); no market comparison yet"
+  },
+  {
+   "sport": "football",
+   "competition": "P1",
+   "event_name": "Sp Braga v Academico Viseu",
+   "event_start": "2026-12-22T18:45:00+00:00",
+   "market": "total_corners",
+   "selection": "under 10.5",
+   "probability": 0.6527,
+   "fair_odds": 1.53,
+   "model": "corners-A-1.0",
+   "status": "RESEARCH \u2014 NOT MONEY ELIGIBLE",
+   "evidence": "validated vs non-market baseline only (holdout \u0394 \u22120.0038); no market comparison yet"
+  },
+  {
+   "sport": "football",
+   "competition": "P1",
+   "event_name": "Sp Lisbon v Estoril",
+   "event_start": "2026-12-22T20:45:00+00:00",
+   "market": "total_corners",
+   "selection": "under 10.5",
+   "probability": 0.642,
+   "fair_odds": 1.56,
+   "model": "corners-A-1.0",
+   "status": "RESEARCH \u2014 NOT MONEY ELIGIBLE",
+   "evidence": "validated vs non-market baseline only (holdout \u0394 \u22120.0038); no market comparison yet"
+  },
+  {
+   "sport": "football",
+   "competition": "P1",
+   "event_name": "Sp Lisbon v Estoril",
+   "event_start": "2026-12-22T20:45:00+00:00",
+   "market": "total_corners",
+   "selection": "over 8.5",
+   "probability": 0.596,
+   "fair_odds": 1.68,
+   "model": "corners-A-1.0",
+   "status": "RESEARCH \u2014 NOT MONEY ELIGIBLE",
+   "evidence": "validated vs non-market baseline only (holdout \u0394 \u22120.0038); no market comparison yet"
+  },
+  {
+   "sport": "football",
+   "competition": "P1",
+   "event_name": "Sp Braga v Academico Viseu",
+   "event_start": "2026-12-22T18:45:00+00:00",
+   "market": "total_corners",
+   "selection": "over 8.5",
+   "probability": 0.5853,
+   "fair_odds": 1.71,
+   "model": "corners-A-1.0",
+   "status": "RESEARCH \u2014 NOT MONEY ELIGIBLE",
+   "evidence": "validated vs non-market baseline only (holdout \u0394 \u22120.0038); no market comparison yet"
+  },
+  {
+   "sport": "football",
+   "competition": "P1",
+   "event_name": "Sp Braga v Academico Viseu",
+   "event_start": "2026-12-22T18:45:00+00:00",
+   "market": "total_corners",
+   "selection": "under 9.5",
+   "probability": 0.5392,
+   "fair_odds": 1.85,
+   "model": "corners-A-1.0",
+   "status": "RESEARCH \u2014 NOT MONEY ELIGIBLE",
+   "evidence": "validated vs non-market baseline only (holdout \u0394 \u22120.0038); no market comparison yet"
+  },
+  {
+   "sport": "football",
+   "competition": "P1",
+   "event_name": "Sp Lisbon v Estoril",
+   "event_start": "2026-12-22T20:45:00+00:00",
+   "market": "total_corners",
+   "selection": "under 9.5",
+   "probability": 0.5261,
+   "fair_odds": 1.9,
+   "model": "corners-A-1.0",
+   "status": "RESEARCH \u2014 NOT MONEY ELIGIBLE",
+   "evidence": "validated vs non-market baseline only (holdout \u0394 \u22120.0038); no market comparison yet"
+  }
+ ],
  "live_policy": {
   "real_money_enabled": false,
   "money_eligibility": "registry",
