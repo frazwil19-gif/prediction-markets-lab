@@ -4,13 +4,29 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-23T07:16Z · events scanned 0 · valid predictions 0 · high-P (≥70%) 0 · priced 0 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 0 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-23T14:13Z · events scanned 15 · valid predictions 15 · high-P (≥70%) 5 · priced 3 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 15 · new paper bets 0 · Money Card qualified 0
+
+Reason codes (latest run): COMMISSION_UNKNOWN 12 · NET_EV_NOT_POSITIVE 3
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| — | no upcoming prediction | | | | | | | |
+| San Antonio Spurs @ Brooklyn Nets | 2026-12-24T00:40 | San Antonio Spurs | 80.2% | 1.25 | 1.21 (matchbook) | — | — | REJECT |
+| Minnesota Timberwolves @ Milwaukee Bucks | 2026-12-24T01:10 | Minnesota Timberwolves | 78.5% | 1.27 | 1.25 (matchbook) | — | — | REJECT |
+| Portland Trail Blazers @ Boston Celtics | 2026-12-24T00:40 | Boston Celtics | 77.3% | 1.29 | 1.27 (matchbook) | — | — | REJECT |
+| Chicago Bulls @ Miami Heat | 2026-12-24T00:40 | Miami Heat | 74.0% | 1.35 | 1.32 (matchbook) | — | — | REJECT |
+| Cleveland Cavaliers @ Washington Wizards | 2026-12-24T00:10 | Cleveland Cavaliers | 72.3% | 1.38 | 1.37 (matchbook) | — | — | REJECT |
+| Toronto Raptors @ Memphis Grizzlies | 2026-12-24T01:10 | Memphis Grizzlies | 69.4% | 1.44 | 1.42 (matchbook) | — | — | REJECT |
+| Utah Jazz @ New York Knicks | 2026-12-24T00:40 | New York Knicks | 69.2% | 1.45 | 1.44 (matchbook) | — | — | REJECT |
+| Dallas Mavericks @ Sacramento Kings | 2026-12-24T03:10 | Dallas Mavericks | 66.9% | 1.49 | 1.45 (matchbook) | — | — | REJECT |
+| Houston Rockets @ Philadelphia 76ers | 2026-12-24T00:40 | Houston Rockets | 66.8% | 1.50 | 1.48 (smarkets) | 68.0% | -1.8% | REJECT |
+| Denver Nuggets @ Los Angeles Lakers | 2026-12-24T03:10 | Los Angeles Lakers | 62.7% | 1.59 | 1.57 (smarkets) | 64.2% | -2.3% | REJECT |
+| Golden State Warriors @ Los Angeles Clippers | 2026-12-24T03:40 | Golden State Warriors | 62.0% | 1.61 | 1.58 (matchbook) | — | — | REJECT |
+| Charlotte Hornets @ Orlando Magic | 2026-12-24T00:10 | Orlando Magic | 57.9% | 1.73 | 1.68 (matchbook) | — | — | REJECT |
+| Indiana Pacers @ Phoenix Suns | 2026-12-24T02:10 | Phoenix Suns | 56.6% | 1.77 | 1.76 (matchbook) | — | — | REJECT |
+| Detroit Pistons @ Atlanta Hawks | 2026-12-24T00:10 | Atlanta Hawks | 54.5% | 1.83 | 1.80 (williamhill) | 55.6% | -1.8% | REJECT |
+| Oklahoma City Thunder @ New Orleans Pelicans | 2026-12-24T01:10 | New Orleans Pelicans | 51.5% | 1.94 | 1.98 (matchbook) | — | — | REJECT |
 
 ## Paper results (all time)
 
