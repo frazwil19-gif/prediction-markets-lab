@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T02:42:20.744186+00:00",
+ "generated_at": "2026-12-23T07:16:36.829527+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 266,
+  "runs": 267,
   "totals_over_runs": {
    "events_scanned": 7936,
    "valid_predictions": 31513,
@@ -19,7 +19,7 @@
    "money_card_qualified": 18
   },
   "note": "per-run counts summed; a prediction re-evaluated in several runs is counted in each run",
-  "days_evaluated": 85,
+  "days_evaluated": 86,
   "no_bet_days": [
    "2026-09-30",
    "2026-10-01",
@@ -101,7 +101,8 @@
    "2026-12-19",
    "2026-12-20",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ],
   "bet_days": {
    "2026-09-29": 10,
@@ -111,40 +112,23 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-22T16:16:42.366922+00:00",
+  "run_at": "2026-12-23T07:16:36.829527+00:00",
   "trigger": "workflow_dispatch",
   "rule_version": "bsv2-4",
-  "events_scanned": "3",
-  "valid_predictions": "3",
+  "events_scanned": "0",
+  "valid_predictions": "0",
   "high_p_candidates": "0",
   "priced_candidates": "0",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
   "WATCH": "0",
-  "REJECT": "3",
+  "REJECT": "0",
   "paper_bets_added": "0",
   "snapshots_added": "0",
   "money_card_qualified": "0",
   "football_fixtures_on_card": "0"
  },
- "latest_decisions": {
-  "decisions": {
-   "REJECT": 3
-  },
-  "reason_counts": {
-   "COMMISSION_UNKNOWN": 3
-  },
-  "by_sport": {
-   "basketball": {
-    "REJECT": 3
-   }
-  },
-  "by_engine": {
-   "nba_moneyline.market": {
-    "REJECT": 3
-   }
-  }
- },
+ "latest_decisions": {},
  "paper_results": {
   "overall": {
    "selections": 4,
