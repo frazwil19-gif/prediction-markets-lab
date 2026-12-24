@@ -4,15 +4,36 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-24T07:18Z · events scanned 1 · valid predictions 1 · high-P (≥70%) 0 · priced 1 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 1 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-24T14:43Z · events scanned 4 · valid predictions 22 · high-P (≥70%) 5 · priced 9 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 22 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): NET_EV_NOT_POSITIVE 1
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 21 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9 · NET_EV_NOT_POSITIVE 8 · COMMISSION_UNKNOWN 4 · PRICE_STALE 1
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
+| Bolton Wanderers v Burnley | 2026-12-26T12:30 | 12 | 74.0% | 1.35 | — | — | — | REJECT |
+| Sheffield United v Middlesbrough | 2026-12-26T12:30 | 12 | 73.2% | 1.37 | — | — | — | REJECT |
+| Aston Villa v Leeds United | 2026-12-26T12:30 | 12 | 72.8% | 1.37 | — | — | — | REJECT |
+| Aston Villa v Leeds United | 2026-12-26T12:30 | 1X | 70.9% | 1.41 | — | — | — | REJECT |
+| Sheffield United v Middlesbrough | 2026-12-26T12:30 | X2 | 70.1% | 1.43 | — | — | — | REJECT |
+| Bolton Wanderers v Burnley | 2026-12-26T12:30 | 1X | 67.7% | 1.48 | — | — | — | REJECT |
 | San Antonio Spurs @ New York Knicks | 2026-12-25T17:00 | San Antonio Spurs | 61.3% | 1.63 | 1.62 (williamhill) | 61.7% | -0.7% | REJECT |
+| Bolton Wanderers v Burnley | 2026-12-26T12:30 | X2 | 58.4% | 1.71 | — | — | — | REJECT |
+| Bolton Wanderers v Burnley | 2026-12-26T12:30 | over | 57.4% | 1.74 | 1.62 (grosvenor) | 61.7% | -7.1% | REJECT |
+| Sheffield United v Middlesbrough | 2026-12-26T12:30 | 1X | 56.7% | 1.76 | — | — | — | REJECT |
+| Aston Villa v Leeds United | 2026-12-26T12:30 | X2 | 56.3% | 1.78 | — | — | — | REJECT |
+| Sheffield United v Middlesbrough | 2026-12-26T12:30 | over | 51.0% | 1.96 | 1.91 (matchbook) | — | — | REJECT |
+| Aston Villa v Leeds United | 2026-12-26T12:30 | over | 50.3% | 1.99 | 1.94 (matchbook) | — | — | REJECT |
+| Aston Villa v Leeds United | 2026-12-26T12:30 | home | 43.8% | 2.28 | 2.26 (smarkets) | 44.7% | -2.1% | REJECT |
+| Sheffield United v Middlesbrough | 2026-12-26T12:30 | away | 43.3% | 2.31 | 2.28 (betfair) | 45.1% | -4.0% | REJECT |
+| Bolton Wanderers v Burnley | 2026-12-26T12:30 | home | 41.6% | 2.40 | 2.38 (betfair) | 43.3% | -3.8% | REJECT |
+| Bolton Wanderers v Burnley | 2026-12-26T12:30 | away | 32.3% | 3.09 | 3.10 (matchbook) | — | — | REJECT |
+| Sheffield United v Middlesbrough | 2026-12-26T12:30 | home | 29.9% | 3.35 | 3.30 (betfair) | 31.4% | -4.9% | REJECT |
+| Aston Villa v Leeds United | 2026-12-26T12:30 | away | 29.2% | 3.43 | 3.55 (smarkets) | 28.6% | 2.0% | REJECT |
+| Aston Villa v Leeds United | 2026-12-26T12:30 | draw | 27.3% | 3.66 | 3.55 (smarkets) | 28.6% | -4.5% | REJECT |
+| Sheffield United v Middlesbrough | 2026-12-26T12:30 | draw | 26.8% | 3.73 | 3.70 (matchbook) | — | — | REJECT |
+| Bolton Wanderers v Burnley | 2026-12-26T12:30 | draw | 26.0% | 3.84 | 3.80 (smarkets) | 26.7% | -2.5% | REJECT |
 
 ## Paper results (all time)
 
