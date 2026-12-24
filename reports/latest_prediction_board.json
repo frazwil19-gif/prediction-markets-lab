@@ -1,11 +1,11 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-24T01:20:31.895788+00:00",
+ "generated_at": "2026-12-24T02:51:43.682889+00:00",
  "date": "2026-12-24",
  "summary": {
-  "upcoming_events": 4,
-  "valid_predictions": 4,
+  "upcoming_events": 3,
+  "valid_predictions": 3,
   "sports_active": [
    "basketball"
   ],
@@ -28,35 +28,35 @@
    ">=95": 0
   },
   "settled_yesterday": 17,
-  "system": "DEGRADED",
+  "system": "HEALTHY",
   "api_credits_last_observed": 157
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-24T01:20:31.895788+00:00",
-  "overall": "DEGRADED",
+  "generated_at": "2026-12-24T02:51:43.682889+00:00",
+  "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
    "daily_scan": {
     "last": "2026-12-23T07:16:35.204984+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 18.1
+    "age_hours": 19.6
    },
    "settlement": {
-    "last": "2026-12-22T02:38:49.237973+00:00",
+    "last": "2026-12-24T01:20:33.463111+00:00",
     "status": "success",
-    "flag": "STALE",
-    "age_hours": 46.7
+    "flag": "OK",
+    "age_hours": 1.5
    },
    "tennis_board": {
     "last": "2026-12-23T16:16:39.113571+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 9.1
+    "age_hours": 10.6
    },
    "ci_tests": {
-    "last": "2026-12-24T01:20:12.681399+00:00",
+    "last": "2026-12-24T02:51:30.817304+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
@@ -68,10 +68,8 @@
    "source": "credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
-  "warnings": [
-   "settlement: STALE (last 2026-12-22T02:38:49.237973+00:00)"
-  ],
-  "stale_data_warning": true
+  "warnings": [],
+  "stale_data_warning": false
  },
  "prospective_evidence": {
   "football_1x2.market_consensus": {
@@ -196,11 +194,11 @@
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 4,
-   "EXCLUDED": 6307
+   "ELIGIBLE": 3,
+   "EXCLUDED": 6308
   },
   "exclusion_reason": {
-   "EVENT_STARTED": 6307
+   "EVENT_STARTED": 6308
   },
   "start_time_status": {
    "LEDGER_ONLY": 5803,
@@ -334,48 +332,6 @@
    "correct": "",
    "settlement_timestamp": "",
    "event_start_original": "2026-12-24T03:40:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
-   "prediction_id": "d28d1a057e408ff7",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "e98182283bdfd957bebeb75f998a8bd0",
-   "event_key": "nba|e98182283bdfd957bebeb75f998a8bd0",
-   "event_name": "Indiana Pacers @ Phoenix Suns",
-   "event_start": "2026-12-24T02:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Phoenix Suns",
-   "estimated_probability": "0.5659632609685745",
-   "fair_odds": "1.766899141630901",
-   "probability_band": "55-59.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-23T06:30:00+00:00",
-   "actual_workflow_start": "2026-12-23T14:12:00Z",
-   "prediction_timestamp": "2026-12-23T14:13:17.108624+00:00",
-   "minutes_to_event": "716.7",
-   "live_price": "1.76",
-   "live_price_source": "odds_api:matchbook",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "True",
-   "single_ineligible_reason": "",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-24T02:10:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   }
