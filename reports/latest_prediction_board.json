@@ -1,11 +1,11 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-24T02:51:43.682889+00:00",
+ "generated_at": "2026-12-24T07:18:21.170696+00:00",
  "date": "2026-12-24",
  "summary": {
-  "upcoming_events": 3,
-  "valid_predictions": 3,
+  "upcoming_events": 1,
+  "valid_predictions": 1,
   "sports_active": [
    "basketball"
   ],
@@ -29,11 +29,11 @@
   },
   "settled_yesterday": 17,
   "system": "HEALTHY",
-  "api_credits_last_observed": 157
+  "api_credits_last_observed": 156
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-24T02:51:43.682889+00:00",
+  "generated_at": "2026-12-24T07:18:21.170696+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
@@ -41,31 +41,31 @@
     "last": "2026-12-23T07:16:35.204984+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 19.6
+    "age_hours": 24.0
    },
    "settlement": {
     "last": "2026-12-24T01:20:33.463111+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 1.5
+    "age_hours": 6.0
    },
    "tennis_board": {
-    "last": "2026-12-23T16:16:39.113571+00:00",
+    "last": "2026-12-24T07:18:18.105931+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 10.6
+    "age_hours": 0.0
    },
    "ci_tests": {
-    "last": "2026-12-24T02:51:30.817304+00:00",
+    "last": "2026-12-24T07:18:18.835239+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 157,
-   "observed_at": "2026-12-23T16:16:39.113498+00:00",
-   "source": "credit_log.csv",
+   "remaining": 156,
+   "observed_at": "2026-12-24T07:18:19.915885+00:00",
+   "source": "nba_credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
   "warnings": [],
@@ -136,7 +136,7 @@
    "status": "VALIDATED_HISTORICAL",
    "prospective_status": "AWAITING_SEASON",
    "money_eligible": true,
-   "predictions": 376,
+   "predictions": 377,
    "settled_rows": 342,
    "maturity": "EARLY",
    "ge80_settled": 42,
@@ -188,20 +188,20 @@
   "football": {},
   "icehockey_nhl": {},
   "nba": {
-   "nba_moneyline.market: OUTSIDE_36H_WINDOW": 5
+   "nba_moneyline.market: OUTSIDE_36H_WINDOW": 4
   },
   "tennis": {}
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 3,
-   "EXCLUDED": 6308
+   "ELIGIBLE": 1,
+   "EXCLUDED": 6311
   },
   "exclusion_reason": {
-   "EVENT_STARTED": 6308
+   "EVENT_STARTED": 6311
   },
   "start_time_status": {
-   "LEDGER_ONLY": 5803,
+   "LEDGER_ONLY": 5804,
    "RESCHEDULED": 276,
    "UNCHANGED": 232
   },
@@ -210,73 +210,31 @@
  },
  "predictions": [
   {
-   "prediction_id": "1e05577962f46d68",
+   "prediction_id": "825621b3d10ecbc6",
    "engine_id": "nba_moneyline.market",
    "engine_version": "1",
    "sport": "basketball",
    "competition": "NBA",
-   "event_id": "7ad4333a30fe80a84de777d5dd36bf15",
-   "event_key": "nba|7ad4333a30fe80a84de777d5dd36bf15",
-   "event_name": "Dallas Mavericks @ Sacramento Kings",
-   "event_start": "2026-12-24T03:10:00+00:00",
+   "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+   "event_key": "nba|a6555e8b7252dfb32f1817fc8c59ad83",
+   "event_name": "San Antonio Spurs @ New York Knicks",
+   "event_start": "2026-12-25T17:00:00+00:00",
    "market": "moneyline",
-   "selection": "Dallas Mavericks",
-   "estimated_probability": "0.6694635488308116",
-   "fair_odds": "1.4937333059379494",
-   "probability_band": "65-69.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-23T06:30:00+00:00",
-   "actual_workflow_start": "2026-12-23T14:12:00Z",
-   "prediction_timestamp": "2026-12-23T14:13:17.108624+00:00",
-   "minutes_to_event": "776.7",
-   "live_price": "1.45",
-   "live_price_source": "odds_api:matchbook",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "True",
-   "single_ineligible_reason": "",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-24T03:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
-   "prediction_id": "98ca17567adb0a34",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "1331ce0cfba4f97459eee111124cdf66",
-   "event_key": "nba|1331ce0cfba4f97459eee111124cdf66",
-   "event_name": "Denver Nuggets @ Los Angeles Lakers",
-   "event_start": "2026-12-24T03:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Los Angeles Lakers",
-   "estimated_probability": "0.6271579863629768",
-   "fair_odds": "1.594494563960213",
+   "selection": "San Antonio Spurs",
+   "estimated_probability": "0.6131460110386352",
+   "fair_odds": "1.6309328968903438",
    "probability_band": "60-64.9%",
    "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
    "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
    "engine_status": "VALIDATED_HISTORICAL",
    "data_quality": "OK",
    "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-23T06:30:00+00:00",
-   "actual_workflow_start": "2026-12-23T14:12:00Z",
-   "prediction_timestamp": "2026-12-23T14:13:17.108624+00:00",
-   "minutes_to_event": "776.7",
-   "live_price": "1.57",
-   "live_price_source": "odds_api:smarkets",
+   "configured_scan_time": "MANUAL:workflow_dispatch",
+   "actual_workflow_start": "2026-12-24T07:17:07Z",
+   "prediction_timestamp": "2026-12-24T07:18:19.543108+00:00",
+   "minutes_to_event": "2021.7",
+   "live_price": "1.62",
+   "live_price_source": "odds_api:williamhill",
    "paper_status": "PAPER",
    "prediction_valid": "True",
    "single_eligible": "True",
@@ -289,49 +247,7 @@
    "result": "",
    "correct": "",
    "settlement_timestamp": "",
-   "event_start_original": "2026-12-24T03:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
-   "prediction_id": "a9760a51af74534e",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "869555c0d043b4f1e82dd6bba2a02ee4",
-   "event_key": "nba|869555c0d043b4f1e82dd6bba2a02ee4",
-   "event_name": "Golden State Warriors @ Los Angeles Clippers",
-   "event_start": "2026-12-24T03:40:00+00:00",
-   "market": "moneyline",
-   "selection": "Golden State Warriors",
-   "estimated_probability": "0.620245757753072",
-   "fair_odds": "1.6122641509433961",
-   "probability_band": "60-64.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-23T06:30:00+00:00",
-   "actual_workflow_start": "2026-12-23T14:12:00Z",
-   "prediction_timestamp": "2026-12-23T14:13:17.108624+00:00",
-   "minutes_to_event": "806.7",
-   "live_price": "1.58",
-   "live_price_source": "odds_api:matchbook",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "True",
-   "single_ineligible_reason": "",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-24T03:40:00+00:00",
+   "event_start_original": "2026-12-25T17:00:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   }
