@@ -1,18 +1,18 @@
-# DAILY PREDICTION BOARD — 2026-12-23
+# DAILY PREDICTION BOARD — 2026-12-24
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
 > **SYSTEM DEGRADED: settlement: STALE (last 2026-12-22T02:38:49.237973+00:00).** Predictions below may be incomplete or stale.
 
-Upcoming events: 15 · Valid predictions: 15 · Sports: basketball
-Counts: >=70: 5 · >=75: 3 · >=80: 1 · >=85: 0 · >=90: 0 · >=95: 0
-Settled yesterday: 187 · System: **DEGRADED** · API credits (last observed): 157
+Upcoming events: 4 · Valid predictions: 4 · Sports: basketball
+Counts: >=70: 0 · >=75: 0 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
+Settled yesterday: 17 · System: **DEGRADED** · API credits (last observed): 157
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| basketball | San Antonio Spurs @ Brooklyn Nets | 2026-12-24T00:40 | moneyline | San Antonio Spurs | 80.2% | 1.25 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.21 (odds_api:matchbook) | no | yes |
+| — | no upcoming prediction at this level | | | | | | | | | | | |
 
 ## Prospective evidence
 
@@ -33,7 +33,7 @@ Settled yesterday: 187 · System: **DEGRADED** · API credits (last observed): 1
 - daily_scan: OK (last 2026-12-23T07:16:35.204984+00:00)
 - settlement: STALE (last 2026-12-22T02:38:49.237973+00:00)
 - tennis_board: OK (last 2026-12-23T16:16:39.113571+00:00)
-- ci_tests: OK (last 2026-12-23T16:16:39.830060+00:00)
+- ci_tests: OK (last 2026-12-24T01:20:12.681399+00:00)
 - Warnings: settlement: STALE (last 2026-12-22T02:38:49.237973+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
