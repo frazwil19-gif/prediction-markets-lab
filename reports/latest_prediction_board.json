@@ -1,7 +1,7 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-25T01:13:48.764666+00:00",
+ "generated_at": "2026-12-25T02:42:54.591744+00:00",
  "date": "2026-12-25",
  "summary": {
   "upcoming_events": 4,
@@ -30,11 +30,11 @@
   },
   "settled_yesterday": 0,
   "system": "HEALTHY",
-  "api_credits_last_observed": 152
+  "api_credits_last_observed": 150
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-25T01:13:48.764666+00:00",
+  "generated_at": "2026-12-25T02:42:54.591744+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
@@ -42,31 +42,31 @@
     "last": "2026-12-24T14:43:38.572999+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 10.5
+    "age_hours": 12.0
    },
    "settlement": {
-    "last": "2026-12-24T01:20:33.463111+00:00",
+    "last": "2026-12-25T01:13:50.986581+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 23.9
+    "age_hours": 1.5
    },
    "tennis_board": {
     "last": "2026-12-24T16:16:43.654546+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 9.0
+    "age_hours": 10.4
    },
    "ci_tests": {
-    "last": "2026-12-25T01:13:35.307142+00:00",
+    "last": "2026-12-25T02:42:33.863266+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 152,
-   "observed_at": "2026-12-24T16:16:43.654478+00:00",
-   "source": "credit_log.csv",
+   "remaining": 150,
+   "observed_at": "2026-12-25T02:42:54.103995+00:00",
+   "source": "nba_credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
   "warnings": [],
@@ -138,11 +138,11 @@
    "prospective_status": "AWAITING_SEASON",
    "money_eligible": true,
    "predictions": 377,
-   "settled_rows": 342,
+   "settled_rows": 359,
    "maturity": "EARLY",
-   "ge80_settled": 42,
-   "ge80_mean_pred": 0.8390070019216699,
-   "ge80_actual": 0.9047619047619048,
+   "ge80_settled": 43,
+   "ge80_mean_pred": 0.8381435575743407,
+   "ge80_actual": 0.9069767441860465,
    "alarm_review_required": false
   },
   "nhl_moneyline.market": {
