@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-25T07:16:50.270484+00:00",
+ "generated_at": "2026-12-25T14:12:05.287287+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 273,
+  "runs": 274,
   "totals_over_runs": {
-   "events_scanned": 8000,
-   "valid_predictions": 31753,
-   "high_p_candidates": 8949,
-   "priced_candidates": 15900,
+   "events_scanned": 8029,
+   "valid_predictions": 31922,
+   "high_p_candidates": 8991,
+   "priced_candidates": 15977,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 253,
    "WATCH": 82,
-   "REJECT": 31799,
+   "REJECT": 31968,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
@@ -114,37 +114,37 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-25T07:16:50.270484+00:00",
-  "trigger": "workflow_dispatch",
+  "run_at": "2026-12-25T14:12:05.287287+00:00",
+  "trigger": "schedule",
   "rule_version": "bsv2-4",
-  "events_scanned": "25",
-  "valid_predictions": "165",
+  "events_scanned": "29",
+  "valid_predictions": "169",
   "high_p_candidates": "42",
-  "priced_candidates": "76",
+  "priced_candidates": "77",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
   "WATCH": "0",
-  "REJECT": "165",
+  "REJECT": "169",
   "paper_bets_added": "0",
-  "snapshots_added": "92",
+  "snapshots_added": "4",
   "money_card_qualified": "0",
   "football_fixtures_on_card": "57"
  },
  "latest_decisions": {
   "decisions": {
-   "REJECT": 165
+   "REJECT": 169
   },
   "reason_counts": {
    "ENGINE_STATUS_INELIGIBLE": 164,
+   "PRICE_STALE": 93,
    "P_BELOW_FLOOR": 72,
    "NO_EXECUTABLE_PRICE": 72,
-   "NET_EV_NOT_POSITIVE": 67,
-   "COMMISSION_UNKNOWN": 17,
-   "PRICE_STALE": 2
+   "NET_EV_NOT_POSITIVE": 68,
+   "COMMISSION_UNKNOWN": 20
   },
   "by_sport": {
    "basketball": {
-    "REJECT": 1
+    "REJECT": 5
    },
    "football": {
     "REJECT": 164
@@ -161,7 +161,7 @@
     "REJECT": 20
    },
    "nba_moneyline.market": {
-    "REJECT": 1
+    "REJECT": 5
    }
   }
  },

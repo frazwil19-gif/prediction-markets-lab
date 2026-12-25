@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2026-12-25T07:16Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-25T14:12Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 165 · strong (P ≥ 70%): 42 on 24 events · strong by price status: POOR_PAYOUT 2 · PRICE_UNAVAILABLE 40
+Predictions: 169 · strong (P ≥ 70%): 42 on 24 events · strong by price status: PRICE_QUALITY_FAIL 2 · PRICE_UNAVAILABLE 40
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Predictions: 165 · strong (P ≥ 70%): 42 on 24 events · strong by price statu
 | 7 | football | Queens Park Rangers v Bristol City | 2026-12-26T15:00 | double_chance | 1X | 80.2% | 80.2% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 8 | football | Ipswich Town v Brentford | 2026-12-26T15:00 | double_chance | X2 | 79.1% | 79.1% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 9 | football | Hull City v Liverpool | 2026-12-26T17:30 | double_chance | 12 | 78.7% | 78.7% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 10 | football | Celtic v Motherwell | 2026-12-26T15:00 | 1x2 | home | 78.7% | 78.7% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.22 (ladbrokes) | -4.7% |
+| 10 | football | Celtic v Motherwell | 2026-12-26T15:00 | 1x2 | home | 78.7% | 78.7% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 | 11 | football | West Ham United v Norwich City | 2026-12-26T15:00 | double_chance | 1X | 78.7% | 78.7% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 12 | football | Everton v Sunderland | 2026-12-26T15:00 | double_chance | 1X | 78.3% | 78.3% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 13 | football | Wolverhampton Wanderers v Swansea City | 2026-12-26T15:00 | double_chance | 12 | 78.3% | 78.3% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
@@ -41,7 +41,7 @@ Predictions: 165 · strong (P ≥ 70%): 42 on 24 events · strong by price statu
 | 33 | football | St Johnstone v Aberdeen | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 72.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 34 | football | Tottenham Hotspur v Bournemouth | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 72.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 35 | football | Aston Villa v Leeds United | 2026-12-26T12:30 | double_chance | 12 | 72.8% | 72.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 36 | football | Kilmarnock v Rangers | 2026-12-26T17:45 | 1x2 | away | 72.5% | 72.5% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.33 (coral) | -3.4% |
+| 36 | football | Kilmarnock v Rangers | 2026-12-26T17:45 | 1x2 | away | 72.5% | 72.5% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 | 37 | football | Everton v Sunderland | 2026-12-26T15:00 | double_chance | 12 | 72.4% | 72.4% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 38 | football | Blackburn Rovers v Birmingham City | 2026-12-26T15:00 | double_chance | X2 | 72.2% | 72.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 39 | football | Lincoln City v West Bromwich Albion | 2026-12-26T15:00 | double_chance | 12 | 71.8% | 71.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |

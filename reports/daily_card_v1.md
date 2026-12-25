@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-25T07:16Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-25T14:12Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 159 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 40 · research predictions: 152
+Predictions in the next window: 169 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 42 · research predictions: 152
 
 ## 1. Best predictions today
 
@@ -19,37 +19,37 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 7 | football | Queens Park Rangers v Bristol City | 2026-12-26T15:00 | double_chance | 1X | 80.2% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.25 | no price | no |
 | 8 | football | Ipswich Town v Brentford | 2026-12-26T15:00 | double_chance | X2 | 79.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.26 | no price | no |
 | 9 | football | Hull City v Liverpool | 2026-12-26T17:30 | double_chance | 12 | 78.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 10 | football | Celtic v Motherwell | 2026-12-26T15:00 | 1x2 | home | 78.7% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | 1.22 (ladbrokes) | no |
+| 10 | football | Celtic v Motherwell | 2026-12-26T15:00 | 1x2 | home | 78.7% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | price not usable (stale/wide/unknown commission) | no |
 | 11 | football | West Ham United v Norwich City | 2026-12-26T15:00 | double_chance | 1X | 78.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
 | 12 | football | Everton v Sunderland | 2026-12-26T15:00 | double_chance | 1X | 78.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
 | 13 | football | Wolverhampton Wanderers v Swansea City | 2026-12-26T15:00 | double_chance | 12 | 78.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
 | 14 | football | Ipswich Town v Brentford | 2026-12-26T15:00 | double_chance | 12 | 77.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
 | 15 | football | Fulham v Brighton and Hove Albion | 2026-12-26T15:00 | double_chance | X2 | 76.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
 | 16 | football | Queens Park Rangers v Bristol City | 2026-12-26T15:00 | double_chance | 12 | 76.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 17 | football | West Ham United v Norwich City | 2026-12-26T15:00 | double_chance | 12 | 76.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 18 | football | Portsmouth v Watford | 2026-12-26T15:00 | double_chance | 1X | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 19 | football | Lincoln City v West Bromwich Albion | 2026-12-26T15:00 | double_chance | X2 | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 20 | football | Cardiff City v Millwall | 2026-12-26T15:00 | double_chance | 12 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
-| 21 | football | Charlton Athletic v Southampton | 2026-12-26T15:00 | double_chance | 12 | 75.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 22 | football | Charlton Athletic v Southampton | 2026-12-26T15:00 | double_chance | X2 | 74.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 23 | football | Fulham v Brighton and Hove Albion | 2026-12-26T15:00 | double_chance | 12 | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 24 | football | Falkirk F.C. v Dundee United | 2026-12-26T15:00 | double_chance | 12 | 74.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 25 | football | Bolton Wanderers v Burnley | 2026-12-26T12:30 | double_chance | 12 | 74.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 26 | football | Blackburn Rovers v Birmingham City | 2026-12-26T15:00 | double_chance | 12 | 73.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 27 | football | Sheffield United v Middlesbrough | 2026-12-26T12:30 | double_chance | 12 | 73.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 28 | football | Portsmouth v Watford | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 29 | football | Dundee FC v St Mirren | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 30 | football | Stoke City v Wrexham AFC | 2026-12-26T15:00 | double_chance | 1X | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 31 | football | St Johnstone v Aberdeen | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 32 | football | Tottenham Hotspur v Bournemouth | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 33 | football | Aston Villa v Leeds United | 2026-12-26T12:30 | double_chance | 12 | 72.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 34 | football | Kilmarnock v Rangers | 2026-12-26T17:45 | 1x2 | away | 72.5% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | 1.33 (coral) | no |
-| 35 | football | Everton v Sunderland | 2026-12-26T15:00 | double_chance | 12 | 72.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
-| 36 | football | Blackburn Rovers v Birmingham City | 2026-12-26T15:00 | double_chance | X2 | 72.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
-| 37 | football | Lincoln City v West Bromwich Albion | 2026-12-26T15:00 | double_chance | 12 | 71.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
-| 38 | football | Preston North End v Derby County | 2026-12-26T15:00 | double_chance | 12 | 71.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
-| 39 | football | Aston Villa v Leeds United | 2026-12-26T12:30 | double_chance | 1X | 70.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.41 | no price | no |
-| 40 | football | Sheffield United v Middlesbrough | 2026-12-26T12:30 | double_chance | X2 | 70.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.43 | no price | no |
+| 17 | football | Newcastle United v Manchester City | 2026-12-26T20:00 | double_chance | 12 | 76.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 18 | football | West Ham United v Norwich City | 2026-12-26T15:00 | double_chance | 12 | 76.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 19 | football | Portsmouth v Watford | 2026-12-26T15:00 | double_chance | 1X | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 20 | football | Lincoln City v West Bromwich Albion | 2026-12-26T15:00 | double_chance | X2 | 75.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 21 | football | Cardiff City v Millwall | 2026-12-26T15:00 | double_chance | 12 | 75.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 22 | football | Charlton Athletic v Southampton | 2026-12-26T15:00 | double_chance | 12 | 75.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
+| 23 | football | Newcastle United v Manchester City | 2026-12-26T20:00 | double_chance | X2 | 74.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 24 | football | Charlton Athletic v Southampton | 2026-12-26T15:00 | double_chance | X2 | 74.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
+| 25 | football | Fulham v Brighton and Hove Albion | 2026-12-26T15:00 | double_chance | 12 | 74.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 26 | football | Falkirk F.C. v Dundee United | 2026-12-26T15:00 | double_chance | 12 | 74.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 27 | football | Bolton Wanderers v Burnley | 2026-12-26T12:30 | double_chance | 12 | 74.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 28 | football | Blackburn Rovers v Birmingham City | 2026-12-26T15:00 | double_chance | 12 | 73.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 29 | football | Sheffield United v Middlesbrough | 2026-12-26T12:30 | double_chance | 12 | 73.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 30 | football | Portsmouth v Watford | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 31 | football | Dundee FC v St Mirren | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 32 | football | Stoke City v Wrexham AFC | 2026-12-26T15:00 | double_chance | 1X | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 33 | football | St Johnstone v Aberdeen | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 34 | football | Tottenham Hotspur v Bournemouth | 2026-12-26T15:00 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 35 | football | Aston Villa v Leeds United | 2026-12-26T12:30 | double_chance | 12 | 72.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 36 | football | Kilmarnock v Rangers | 2026-12-26T17:45 | 1x2 | away | 72.5% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | price not usable (stale/wide/unknown commission) | no |
+| 37 | football | Everton v Sunderland | 2026-12-26T15:00 | double_chance | 12 | 72.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
+| 38 | football | Blackburn Rovers v Birmingham City | 2026-12-26T15:00 | double_chance | X2 | 72.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
+| 39 | football | Lincoln City v West Bromwich Albion | 2026-12-26T15:00 | double_chance | 12 | 71.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
+| 40 | football | Preston North End v Derby County | 2026-12-26T15:00 | double_chance | 12 | 71.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -74,18 +74,20 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Queens Park Rangers v Bristol City (2026-12-26T15:00) | double_chance: 1X | 80.2% | 1.25 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Ipswich Town v Brentford (2026-12-26T15:00) | double_chance: X2 | 79.1% | 1.26 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Hull City v Liverpool (2026-12-26T17:30) | double_chance: 12 | 78.7% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Celtic v Motherwell (2026-12-26T15:00) | 1x2: home | 78.7% | 1.27 | 1.22 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
+| Celtic v Motherwell (2026-12-26T15:00) | 1x2: home | 78.7% | 1.27 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | West Ham United v Norwich City (2026-12-26T15:00) | double_chance: 1X | 78.7% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Everton v Sunderland (2026-12-26T15:00) | double_chance: 1X | 78.3% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Wolverhampton Wanderers v Swansea City (2026-12-26T15:00) | double_chance: 12 | 78.3% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Ipswich Town v Brentford (2026-12-26T15:00) | double_chance: 12 | 77.3% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Fulham v Brighton and Hove Albion (2026-12-26T15:00) | double_chance: X2 | 76.6% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Queens Park Rangers v Bristol City (2026-12-26T15:00) | double_chance: 12 | 76.3% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Newcastle United v Manchester City (2026-12-26T20:00) | double_chance: 12 | 76.2% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | West Ham United v Norwich City (2026-12-26T15:00) | double_chance: 12 | 76.2% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Portsmouth v Watford (2026-12-26T15:00) | double_chance: 1X | 75.9% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Lincoln City v West Bromwich Albion (2026-12-26T15:00) | double_chance: X2 | 75.9% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Cardiff City v Millwall (2026-12-26T15:00) | double_chance: 12 | 75.7% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Charlton Athletic v Southampton (2026-12-26T15:00) | double_chance: 12 | 75.1% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Newcastle United v Manchester City (2026-12-26T20:00) | double_chance: X2 | 74.9% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Charlton Athletic v Southampton (2026-12-26T15:00) | double_chance: X2 | 74.6% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Fulham v Brighton and Hove Albion (2026-12-26T15:00) | double_chance: 12 | 74.2% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Falkirk F.C. v Dundee United (2026-12-26T15:00) | double_chance: 12 | 74.1% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -98,7 +100,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | St Johnstone v Aberdeen (2026-12-26T15:00) | double_chance: 12 | 72.9% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Tottenham Hotspur v Bournemouth (2026-12-26T15:00) | double_chance: 12 | 72.9% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Aston Villa v Leeds United (2026-12-26T12:30) | double_chance: 12 | 72.8% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Kilmarnock v Rangers (2026-12-26T17:45) | 1x2: away | 72.5% | 1.38 | 1.33 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
+| Kilmarnock v Rangers (2026-12-26T17:45) | 1x2: away | 72.5% | 1.38 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | Everton v Sunderland (2026-12-26T15:00) | double_chance: 12 | 72.4% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Blackburn Rovers v Birmingham City (2026-12-26T15:00) | double_chance: X2 | 72.2% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Lincoln City v West Bromwich Albion (2026-12-26T15:00) | double_chance: 12 | 71.8% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -108,7 +110,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 158 · NO_EXECUTABLE_PRICE 69 · P_BELOW_FLOOR 69 · NET_EV_NOT_POSITIVE 64 · COMMISSION_UNKNOWN 17 · PRICE_STALE 2
+ENGINE_STATUS_INELIGIBLE 164 · PRICE_STALE 93 · NO_EXECUTABLE_PRICE 72 · P_BELOW_FLOOR 72 · NET_EV_NOT_POSITIVE 68 · COMMISSION_UNKNOWN 20
 
 ## 4. Research predictions — not money eligible
 
