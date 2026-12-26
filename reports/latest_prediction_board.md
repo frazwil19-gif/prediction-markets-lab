@@ -1,10 +1,10 @@
-# DAILY PREDICTION BOARD — 2026-12-25
+# DAILY PREDICTION BOARD — 2026-12-26
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 29 · Valid predictions: 169 · Sports: basketball, football
+Upcoming events: 25 · Valid predictions: 165 · Sports: basketball, football
 Counts: >=70: 42 · >=75: 22 · >=80: 7 · >=85: 3 · >=90: 1 · >=95: 0
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 142
+Settled yesterday: 17 · System: **HEALTHY** · API credits (last observed): 142
 
 ## Top predictions (P ≥ 80%)
 
@@ -37,7 +37,7 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 142
 - daily_scan: OK (last 2026-12-25T07:16:48.579891+00:00)
 - settlement: OK (last 2026-12-25T01:13:50.986581+00:00)
 - tennis_board: OK (last 2026-12-25T16:16:42.917804+00:00)
-- ci_tests: OK (last 2026-12-25T16:16:43.826200+00:00)
+- ci_tests: OK (last 2026-12-26T01:02:35.132181+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
