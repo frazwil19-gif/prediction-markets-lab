@@ -4,54 +4,54 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-26T13:37Z · events scanned 33 · valid predictions 177 · high-P (≥70%) 46 · priced 86 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 177 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-26T16:16Z · events scanned 15 · valid predictions 53 · high-P (≥70%) 16 · priced 26 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 53 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 169 · PRICE_STALE 94 · P_BELOW_FLOOR 77 · NO_EXECUTABLE_PRICE 75 · NET_EV_NOT_POSITIVE 71 · COMMISSION_UNKNOWN 16
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 45 · PRICE_STALE 24 · P_BELOW_FLOOR 22 · NET_EV_NOT_POSITIVE 21 · NO_EXECUTABLE_PRICE 21 · COMMISSION_UNKNOWN 6
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| Celtic v Motherwell | 2026-12-26T15:00 | 1X | 91.4% | 1.09 | — | — | — | REJECT |
 | Kilmarnock v Rangers | 2026-12-26T17:45 | X2 | 88.7% | 1.13 | — | — | — | REJECT |
 | Crystal Palace v Arsenal | 2026-12-27T19:00 | X2 | 87.4% | 1.14 | — | — | — | REJECT |
-| Celtic v Motherwell | 2026-12-26T15:00 | 12 | 87.2% | 1.15 | — | — | — | REJECT |
 | Kilmarnock v Rangers | 2026-12-26T17:45 | 12 | 83.8% | 1.19 | — | — | — | REJECT |
-| Wolverhampton Wanderers v Swansea City | 2026-12-26T15:00 | 1X | 83.1% | 1.20 | — | — | — | REJECT |
 | Hull City v Liverpool | 2026-12-26T17:30 | X2 | 82.9% | 1.21 | — | — | — | REJECT |
 | Hearts v Hibernian | 2026-12-27T12:00 | 1X | 81.4% | 1.23 | — | — | — | REJECT |
 | Crystal Palace v Arsenal | 2026-12-27T19:00 | 12 | 80.9% | 1.24 | — | — | — | REJECT |
-| Queens Park Rangers v Bristol City | 2026-12-26T15:00 | 1X | 80.2% | 1.25 | — | — | — | REJECT |
 | Coventry City v Chelsea | 2026-12-27T14:00 | X2 | 79.8% | 1.25 | — | — | — | REJECT |
-| Ipswich Town v Brentford | 2026-12-26T15:00 | X2 | 79.1% | 1.26 | — | — | — | REJECT |
-| Celtic v Motherwell | 2026-12-26T15:00 | home | 78.8% | 1.27 | 1.22 (ladbrokes) | 82.0% | -3.9% | REJECT |
 | Hull City v Liverpool | 2026-12-26T17:30 | 12 | 78.7% | 1.27 | — | — | — | REJECT |
-| West Ham United v Norwich City | 2026-12-26T15:00 | 1X | 78.7% | 1.27 | — | — | — | REJECT |
-| Everton v Sunderland | 2026-12-26T15:00 | 1X | 78.3% | 1.28 | — | — | — | REJECT |
-| Wolverhampton Wanderers v Swansea City | 2026-12-26T15:00 | 12 | 78.3% | 1.28 | — | — | — | REJECT |
 | Hearts v Hibernian | 2026-12-27T12:00 | 12 | 77.9% | 1.28 | — | — | — | REJECT |
 | Coventry City v Chelsea | 2026-12-27T14:00 | 12 | 77.8% | 1.29 | — | — | — | REJECT |
-| Ipswich Town v Brentford | 2026-12-26T15:00 | 12 | 77.3% | 1.29 | — | — | — | REJECT |
-| Fulham v Brighton and Hove Albion | 2026-12-26T15:00 | X2 | 76.6% | 1.31 | — | — | — | REJECT |
-| Queens Park Rangers v Bristol City | 2026-12-26T15:00 | 12 | 76.3% | 1.31 | — | — | — | REJECT |
 | Newcastle United v Manchester City | 2026-12-26T20:00 | 12 | 76.2% | 1.31 | — | — | — | REJECT |
-| West Ham United v Norwich City | 2026-12-26T15:00 | 12 | 76.2% | 1.31 | — | — | — | REJECT |
-| Portsmouth v Watford | 2026-12-26T15:00 | 1X | 75.9% | 1.32 | — | — | — | REJECT |
-| Lincoln City v West Bromwich Albion | 2026-12-26T15:00 | X2 | 75.9% | 1.32 | — | — | — | REJECT |
-| Cardiff City v Millwall | 2026-12-26T15:00 | 12 | 75.7% | 1.32 | — | — | — | REJECT |
-| Charlton Athletic v Southampton | 2026-12-26T15:00 | 12 | 75.1% | 1.33 | — | — | — | REJECT |
 | Newcastle United v Manchester City | 2026-12-26T20:00 | X2 | 74.9% | 1.34 | — | — | — | REJECT |
-| Charlton Athletic v Southampton | 2026-12-26T15:00 | X2 | 74.6% | 1.34 | — | — | — | REJECT |
 | Manchester United v Nottingham Forest | 2026-12-27T16:30 | 12 | 74.5% | 1.34 | — | — | — | REJECT |
-| Fulham v Brighton and Hove Albion | 2026-12-26T15:00 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
-| Falkirk F.C. v Dundee United | 2026-12-26T15:00 | 12 | 74.1% | 1.35 | — | — | — | REJECT |
 | Memphis Grizzlies @ Los Angeles Clippers | 2026-12-27T03:40 | Memphis Grizzlies | 74.1% | 1.35 | 1.31 (matchbook) | — | — | REJECT |
 | Kilmarnock v Rangers | 2026-12-26T17:45 | away | 73.9% | 1.35 | 1.31 (smarkets) | 76.7% | -3.6% | REJECT |
-| Blackburn Rovers v Birmingham City | 2026-12-26T15:00 | 12 | 73.4% | 1.36 | — | — | — | REJECT |
-| Portsmouth v Watford | 2026-12-26T15:00 | 12 | 72.9% | 1.37 | — | — | — | REJECT |
-| Dundee FC v St Mirren | 2026-12-26T15:00 | 12 | 72.9% | 1.37 | — | — | — | REJECT |
-| Stoke City v Wrexham AFC | 2026-12-26T15:00 | 1X | 72.9% | 1.37 | — | — | — | REJECT |
-| St Johnstone v Aberdeen | 2026-12-26T15:00 | 12 | 72.9% | 1.37 | — | — | — | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | 1X | 71.9% | 1.39 | — | — | — | REJECT |
+| Crystal Palace v Arsenal | 2026-12-27T19:00 | away | 68.2% | 1.47 | 1.43 (smarkets) | 70.4% | -3.1% | REJECT |
+| Portland Trail Blazers @ Washington Wizards | 2026-12-26T18:10 | Portland Trail Blazers | 66.5% | 1.50 | 1.45 (unibet_uk) | 69.0% | -3.6% | REJECT |
+| Charlotte Hornets @ Atlanta Hawks | 2026-12-26T20:40 | Atlanta Hawks | 65.1% | 1.54 | 1.50 (skybet) | 66.7% | -2.4% | REJECT |
+| Hull City v Liverpool | 2026-12-26T17:30 | away | 63.1% | 1.59 | 1.55 (betfair) | 65.7% | -4.0% | REJECT |
+| Hull City v Liverpool | 2026-12-26T17:30 | over | 59.7% | 1.68 | 1.63 (matchbook) | — | — | REJECT |
+| Hearts v Hibernian | 2026-12-27T12:00 | over | 59.4% | 1.68 | 1.64 (matchbook) | — | — | REJECT |
+| Detroit Pistons @ Chicago Bulls | 2026-12-27T01:10 | Detroit Pistons | 59.4% | 1.68 | 1.68 (matchbook) | — | — | REJECT |
+| Hearts v Hibernian | 2026-12-27T12:00 | home | 59.2% | 1.69 | 1.63 (betfair) | 62.6% | -5.3% | REJECT |
+| Toronto Raptors @ Orlando Magic | 2026-12-27T00:10 | Orlando Magic | 59.1% | 1.69 | 1.64 (unibet_uk) | 61.0% | -3.1% | REJECT |
+| Phoenix Suns @ Dallas Mavericks | 2026-12-27T01:10 | Dallas Mavericks | 58.3% | 1.71 | 1.70 (matchbook) | — | — | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | over | 58.0% | 1.72 | 1.63 (grosvenor) | 61.3% | -5.5% | REJECT |
+| Coventry City v Chelsea | 2026-12-27T14:00 | away | 57.4% | 1.74 | 1.71 (smarkets) | 59.0% | -2.6% | REJECT |
+| Indiana Pacers @ Utah Jazz | 2026-12-26T22:10 | Indiana Pacers | 57.1% | 1.75 | 1.74 (matchbook) | — | — | REJECT |
+| New Orleans Pelicans @ Brooklyn Nets | 2026-12-26T23:10 | Brooklyn Nets | 55.0% | 1.82 | 1.78 (unibet_uk) | 56.2% | -2.1% | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | X2 | 53.6% | 1.87 | — | — | — | REJECT |
+| Newcastle United v Manchester City | 2026-12-26T20:00 | away | 49.7% | 2.01 | 1.99 (betfair) | 51.5% | -3.6% | REJECT |
+| Newcastle United v Manchester City | 2026-12-26T20:00 | 1X | 48.9% | 2.05 | — | — | — | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | home | 46.4% | 2.16 | 2.12 (smarkets) | 47.7% | -2.8% | REJECT |
+| Coventry City v Chelsea | 2026-12-27T14:00 | 1X | 42.4% | 2.36 | — | — | — | REJECT |
+| Hearts v Hibernian | 2026-12-27T12:00 | X2 | 40.8% | 2.45 | — | — | — | REJECT |
+| Hull City v Liverpool | 2026-12-26T17:30 | 1X | 38.3% | 2.61 | — | — | — | REJECT |
+| Crystal Palace v Arsenal | 2026-12-27T19:00 | 1X | 31.7% | 3.15 | — | — | — | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | away | 28.1% | 3.56 | 3.60 (smarkets) | 28.2% | -0.3% | REJECT |
+| Kilmarnock v Rangers | 2026-12-26T17:45 | 1X | 27.5% | 3.63 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
