@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-26T07:16Z · events scanned 28 · valid predictions 191 · high-P (≥70%) 50 · priced 93 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 191 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-26T13:37Z · events scanned 33 · valid predictions 177 · high-P (≥70%) 46 · priced 86 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 177 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 191 · P_BELOW_FLOOR 87 · NO_EXECUTABLE_PRICE 84 · NET_EV_NOT_POSITIVE 77 · COMMISSION_UNKNOWN 14 · PRICE_STALE 4
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 169 · PRICE_STALE 94 · P_BELOW_FLOOR 77 · NO_EXECUTABLE_PRICE 75 · NET_EV_NOT_POSITIVE 71 · COMMISSION_UNKNOWN 16
 
 ## Candidates (latest run, best price per prediction)
 
@@ -45,13 +45,13 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 191 · P_BELOW_FLOOR 87 · N
 | Manchester United v Nottingham Forest | 2026-12-27T16:30 | 12 | 74.5% | 1.34 | — | — | — | REJECT |
 | Fulham v Brighton and Hove Albion | 2026-12-26T15:00 | 12 | 74.2% | 1.35 | — | — | — | REJECT |
 | Falkirk F.C. v Dundee United | 2026-12-26T15:00 | 12 | 74.1% | 1.35 | — | — | — | REJECT |
-| Bolton Wanderers v Burnley | 2026-12-26T12:30 | 12 | 74.0% | 1.35 | — | — | — | REJECT |
+| Memphis Grizzlies @ Los Angeles Clippers | 2026-12-27T03:40 | Memphis Grizzlies | 74.1% | 1.35 | 1.31 (matchbook) | — | — | REJECT |
 | Kilmarnock v Rangers | 2026-12-26T17:45 | away | 73.9% | 1.35 | 1.31 (smarkets) | 76.7% | -3.6% | REJECT |
 | Blackburn Rovers v Birmingham City | 2026-12-26T15:00 | 12 | 73.4% | 1.36 | — | — | — | REJECT |
-| Sheffield United v Middlesbrough | 2026-12-26T12:30 | 12 | 73.2% | 1.37 | — | — | — | REJECT |
 | Portsmouth v Watford | 2026-12-26T15:00 | 12 | 72.9% | 1.37 | — | — | — | REJECT |
 | Dundee FC v St Mirren | 2026-12-26T15:00 | 12 | 72.9% | 1.37 | — | — | — | REJECT |
 | Stoke City v Wrexham AFC | 2026-12-26T15:00 | 1X | 72.9% | 1.37 | — | — | — | REJECT |
+| St Johnstone v Aberdeen | 2026-12-26T15:00 | 12 | 72.9% | 1.37 | — | — | — | REJECT |
 
 ## Paper results (all time)
 

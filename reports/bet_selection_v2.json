@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-26T07:16:40.992903+00:00",
+ "generated_at": "2026-12-26T13:37:25.599733+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 276,
+  "runs": 277,
   "totals_over_runs": {
-   "events_scanned": 8086,
-   "valid_predictions": 32282,
-   "high_p_candidates": 9083,
-   "priced_candidates": 16147,
+   "events_scanned": 8119,
+   "valid_predictions": 32459,
+   "high_p_candidates": 9129,
+   "priced_candidates": 16233,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 253,
    "WATCH": 82,
-   "REJECT": 32328,
+   "REJECT": 32505,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
@@ -115,48 +115,54 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-26T07:16:40.992903+00:00",
-  "trigger": "workflow_dispatch",
+  "run_at": "2026-12-26T13:37:25.599733+00:00",
+  "trigger": "schedule",
   "rule_version": "bsv2-4",
-  "events_scanned": "28",
-  "valid_predictions": "191",
-  "high_p_candidates": "50",
-  "priced_candidates": "93",
+  "events_scanned": "33",
+  "valid_predictions": "177",
+  "high_p_candidates": "46",
+  "priced_candidates": "86",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
   "WATCH": "0",
-  "REJECT": "191",
+  "REJECT": "177",
   "paper_bets_added": "0",
-  "snapshots_added": "106",
+  "snapshots_added": "8",
   "money_card_qualified": "0",
   "football_fixtures_on_card": "69"
  },
  "latest_decisions": {
   "decisions": {
-   "REJECT": 191
+   "REJECT": 177
   },
   "reason_counts": {
-   "ENGINE_STATUS_INELIGIBLE": 191,
-   "P_BELOW_FLOOR": 87,
-   "NO_EXECUTABLE_PRICE": 84,
-   "NET_EV_NOT_POSITIVE": 77,
-   "COMMISSION_UNKNOWN": 14,
-   "PRICE_STALE": 4
+   "ENGINE_STATUS_INELIGIBLE": 169,
+   "PRICE_STALE": 94,
+   "P_BELOW_FLOOR": 77,
+   "NO_EXECUTABLE_PRICE": 75,
+   "NET_EV_NOT_POSITIVE": 71,
+   "COMMISSION_UNKNOWN": 16
   },
   "by_sport": {
+   "basketball": {
+    "REJECT": 8
+   },
    "football": {
-    "REJECT": 191
+    "REJECT": 169
    }
   },
   "by_engine": {
    "football_1x2.market_consensus": {
-    "REJECT": 84
+    "REJECT": 75
    },
    "football_double_chance.derived_1x2": {
-    "REJECT": 84
+    "REJECT": 75
    },
    "football_ou25.market": {
-    "REJECT": 23
+    "REJECT": 19
+   },
+   "nba_moneyline.market": {
+    "REJECT": 8
    }
   }
  },
