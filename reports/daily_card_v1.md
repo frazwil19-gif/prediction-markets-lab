@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-27T14:49Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-27T16:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 25 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 11 · research predictions: 36
+Predictions in the next window: 25 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 11 · research predictions: 28
 
 ## 1. Best predictions today
 
@@ -68,10 +68,8 @@ _Model probabilities from research engines. Shown for information and to build a
 |---|---|---|---|---|---|---|---|
 | Maritimo v Sp Braga (P1) | 2026-12-28 | total_corners | under 11.5 | 80.5% | 1.24 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Gil Vicente v Arouca (P1) | 2026-12-28 | total_corners | under 11.5 | 76.1% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Santa Clara v Estrela (P1) | 2026-12-27 | total_corners | under 11.5 | 73.4% | 1.36 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Maritimo v Sp Braga (P1) | 2026-12-28 | total_corners | under 10.5 | 71.3% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Man United v Nott'm Forest (E0) | 2026-12-27 | total_corners | under 11.5 | 70.9% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Genk v Lommel SK (B1) | 2026-12-27 | total_corners | over 8.5 | 70.8% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Crystal Palace v Arsenal (E0) | 2026-12-27 | total_corners | under 11.5 | 70.7% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Mechelen v Waregem (B1) | 2026-12-27 | total_corners | under 11.5 | 70.1% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Porto v Nacional (P1) | 2026-12-28 | total_corners | over 8.5 | 67.8% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -80,16 +78,12 @@ _Model probabilities from research engines. Shown for information and to build a
 | Gil Vicente v Arouca (P1) | 2026-12-28 | total_corners | under 10.5 | 66.1% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Porto v Nacional (P1) | 2026-12-28 | total_corners | under 11.5 | 65.2% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Mechelen v Waregem (B1) | 2026-12-27 | total_corners | over 8.5 | 63.8% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Santa Clara v Estrela (P1) | 2026-12-27 | total_corners | under 10.5 | 63.4% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Crystal Palace v Arsenal (E0) | 2026-12-27 | total_corners | over 8.5 | 63.2% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Man United v Nott'm Forest (E0) | 2026-12-27 | total_corners | over 8.5 | 63.1% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Genk v Lommel SK (B1) | 2026-12-27 | total_corners | under 11.5 | 62.6% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Crystal Palace v Arsenal (E0) | 2026-12-27 | total_corners | under 10.5 | 60.7% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Man United v Nott'm Forest (E0) | 2026-12-27 | total_corners | under 10.5 | 60.7% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Santa Clara v Estrela (P1) | 2026-12-27 | total_corners | over 8.5 | 60.7% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Maritimo v Sp Braga (P1) | 2026-12-28 | total_corners | under 9.5 | 60.5% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Mechelen v Waregem (B1) | 2026-12-27 | total_corners | under 10.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Genk v Lommel SK (B1) | 2026-12-27 | total_corners | over 9.5 | 59.8% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Gil Vicente v Arouca (P1) | 2026-12-28 | total_corners | over 8.5 | 57.7% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Porto v Nacional (P1) | 2026-12-28 | total_corners | over 9.5 | 56.9% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Gent v Antwerp (B1) | 2026-12-27 | total_corners | under 10.5 | 56.4% | 1.77 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -98,7 +92,5 @@ _Model probabilities from research engines. Shown for information and to build a
 | Porto v Nacional (P1) | 2026-12-28 | total_corners | under 10.5 | 54.5% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Mechelen v Waregem (B1) | 2026-12-27 | total_corners | over 9.5 | 52.1% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Maritimo v Sp Braga (P1) | 2026-12-28 | total_corners | over 8.5 | 52.1% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Santa Clara v Estrela (P1) | 2026-12-27 | total_corners | under 9.5 | 51.6% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Genk v Lommel SK (B1) | 2026-12-27 | total_corners | under 10.5 | 51.5% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Man United v Nott'm Forest (E0) | 2026-12-27 | total_corners | over 9.5 | 51.2% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Crystal Palace v Arsenal (E0) | 2026-12-27 | total_corners | over 9.5 | 51.2% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
