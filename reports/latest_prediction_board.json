@@ -1,11 +1,11 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-27T00:32:52.758018+00:00",
+ "generated_at": "2026-12-27T01:46:27.402755+00:00",
  "date": "2026-12-27",
  "summary": {
-  "upcoming_events": 7,
-  "valid_predictions": 29,
+  "upcoming_events": 5,
+  "valid_predictions": 27,
   "sports_active": [
    "basketball",
    "football"
@@ -30,11 +30,11 @@
   },
   "settled_yesterday": 0,
   "system": "HEALTHY",
-  "api_credits_last_observed": 134
+  "api_credits_last_observed": 126
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-27T00:32:52.758018+00:00",
+  "generated_at": "2026-12-27T01:46:27.402755+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
@@ -42,31 +42,31 @@
     "last": "2026-12-26T07:16:39.210056+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 17.3
+    "age_hours": 18.5
    },
    "settlement": {
-    "last": "2026-12-26T01:02:51.106695+00:00",
+    "last": "2026-12-27T00:32:54.875492+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 23.5
+    "age_hours": 1.2
    },
    "tennis_board": {
     "last": "2026-12-26T16:16:41.840171+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 8.3
+    "age_hours": 9.5
    },
    "ci_tests": {
-    "last": "2026-12-27T00:32:37.923348+00:00",
+    "last": "2026-12-27T01:46:09.349237+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
    }
   },
   "api_credits": {
-   "remaining": 134,
-   "observed_at": "2026-12-26T16:16:41.840070+00:00",
-   "source": "credit_log.csv",
+   "remaining": 126,
+   "observed_at": "2026-12-27T01:46:27.096422+00:00",
+   "source": "nba_credit_log.csv",
    "note": "last value seen by a logging consumer; daily_scan does not log credits"
   },
   "warnings": [],
@@ -138,7 +138,7 @@
    "prospective_status": "AWAITING_SEASON",
    "money_eligible": true,
    "predictions": 389,
-   "settled_rows": 359,
+   "settled_rows": 368,
    "maturity": "EARLY",
    "ge80_settled": 43,
    "ge80_mean_pred": 0.8381435575743407,
@@ -195,11 +195,11 @@
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 29,
-   "EXCLUDED": 6486
+   "ELIGIBLE": 27,
+   "EXCLUDED": 6488
   },
   "exclusion_reason": {
-   "EVENT_STARTED": 6486
+   "EVENT_STARTED": 6488
   },
   "start_time_status": {
    "LEDGER_ONLY": 6007,
@@ -673,48 +673,6 @@
    "start_time_source": "unified_ledger.event_start"
   },
   {
-   "prediction_id": "12ffd9f84bee4b5a",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "3301eda55963f5f3b07831c63daf38c8",
-   "event_key": "nba|3301eda55963f5f3b07831c63daf38c8",
-   "event_name": "Detroit Pistons @ Chicago Bulls",
-   "event_start": "2026-12-27T01:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Detroit Pistons",
-   "estimated_probability": "0.5940412312905958",
-   "fair_odds": "1.6833848347991445",
-   "probability_band": "55-59.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-26T06:30:00+00:00",
-   "actual_workflow_start": "2026-12-26T13:36:19Z",
-   "prediction_timestamp": "2026-12-26T13:37:22.835986+00:00",
-   "minutes_to_event": "692.6",
-   "live_price": "1.68",
-   "live_price_source": "odds_api:matchbook",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "True",
-   "single_ineligible_reason": "",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-27T01:10:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
    "prediction_id": "7df8754c2893d978",
    "engine_id": "football_1x2.market_consensus",
    "engine_version": "1",
@@ -753,48 +711,6 @@
    "correct": "",
    "settlement_timestamp": "",
    "event_start_original": "2026-12-27T12:00:00+00:00",
-   "start_time_status": "LEDGER_ONLY",
-   "start_time_source": "unified_ledger.event_start"
-  },
-  {
-   "prediction_id": "45bf156a01cef2e5",
-   "engine_id": "nba_moneyline.market",
-   "engine_version": "1",
-   "sport": "basketball",
-   "competition": "NBA",
-   "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
-   "event_key": "nba|c93e7c4124dedbbbdae8c014f49b46ce",
-   "event_name": "Phoenix Suns @ Dallas Mavericks",
-   "event_start": "2026-12-27T01:10:00+00:00",
-   "market": "moneyline",
-   "selection": "Dallas Mavericks",
-   "estimated_probability": "0.5832384746727376",
-   "fair_odds": "1.7145645279336423",
-   "probability_band": "55-59.9%",
-   "probability_source": "Odds API basketball_nba h2h: mean decimal odds per side over >=3 books, proportional",
-   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
-   "engine_status": "VALIDATED_HISTORICAL",
-   "data_quality": "OK",
-   "current_context_status": "NOT_MODELLED",
-   "configured_scan_time": "2026-12-26T06:30:00+00:00",
-   "actual_workflow_start": "2026-12-26T13:36:19Z",
-   "prediction_timestamp": "2026-12-26T13:37:22.835986+00:00",
-   "minutes_to_event": "692.6",
-   "live_price": "1.7",
-   "live_price_source": "odds_api:matchbook",
-   "paper_status": "PAPER",
-   "prediction_valid": "True",
-   "single_eligible": "True",
-   "single_ineligible_reason": "",
-   "multi_research_eligible": "False",
-   "snapshot_rule": "FIRST_SCAN_WITHIN_36H",
-   "origin": "odds_api:basketball_nba",
-   "origin_prediction_id": "",
-   "settlement_status": "",
-   "result": "",
-   "correct": "",
-   "settlement_timestamp": "",
-   "event_start_original": "2026-12-27T01:10:00+00:00",
    "start_time_status": "LEDGER_ONLY",
    "start_time_source": "unified_ledger.event_start"
   },

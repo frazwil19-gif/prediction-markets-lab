@@ -2,9 +2,9 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 7 · Valid predictions: 29 · Sports: basketball, football
+Upcoming events: 5 · Valid predictions: 27 · Sports: basketball, football
 Counts: >=70: 9 · >=75: 6 · >=80: 3 · >=85: 1 · >=90: 0 · >=95: 0
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 134
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 126
 
 ## Top predictions (P ≥ 80%)
 
@@ -23,7 +23,7 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 134
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
-| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 389 | 359 | EARLY | 43 | 83.8% → 90.7% |
+| nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 389 | 368 | EARLY | 43 | 83.8% → 90.7% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 237 | 196 | EARLY | 0 | — → — |
 | nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2466 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
@@ -31,9 +31,9 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 134
 ## System health
 
 - daily_scan: OK (last 2026-12-26T07:16:39.210056+00:00)
-- settlement: OK (last 2026-12-26T01:02:51.106695+00:00)
+- settlement: OK (last 2026-12-27T00:32:54.875492+00:00)
 - tennis_board: OK (last 2026-12-26T16:16:41.840171+00:00)
-- ci_tests: OK (last 2026-12-27T00:32:37.923348+00:00)
+- ci_tests: OK (last 2026-12-27T01:46:09.349237+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
