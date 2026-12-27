@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-27T01:46Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-27T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 27 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 9 · research predictions: 48
+Predictions in the next window: 26 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 8 · research predictions: 48
 
 ## 1. Best predictions today
 
@@ -17,14 +17,13 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 5 | football | Hearts v Hibernian | 2026-12-27T12:00 | double_chance | 12 | 77.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
 | 6 | football | Coventry City v Chelsea | 2026-12-27T14:00 | double_chance | 12 | 77.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
 | 7 | football | Manchester United v Nottingham Forest | 2026-12-27T16:30 | double_chance | 12 | 74.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 8 | basketball | Memphis Grizzlies @ Los Angeles Clippers | 2026-12-27T03:40 | moneyline | Memphis Grizzlies | 74.1% | 70%+ | 1.4% | VALIDATED | 1.35 | price not usable (stale/wide/unknown commission) | no |
-| 9 | football | Manchester United v Nottingham Forest | 2026-12-27T16:30 | double_chance | 1X | 71.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
-| 10 | football | Crystal Palace v Arsenal | 2026-12-27T19:00 | 1x2 | away | 68.3% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.46 | price not usable (stale/wide/unknown commission) | no |
-| 11 | football | Hearts v Hibernian | 2026-12-27T12:00 | over_under_2_5 | over | 59.4% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.68 | price not usable (stale/wide/unknown commission) | no |
-| 12 | football | Hearts v Hibernian | 2026-12-27T12:00 | 1x2 | home | 59.2% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.69 | price not usable (stale/wide/unknown commission) | no |
-| 13 | football | Manchester United v Nottingham Forest | 2026-12-27T16:30 | over_under_2_5 | over | 58.0% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.72 | price not usable (stale/wide/unknown commission) | no |
-| 14 | football | Coventry City v Chelsea | 2026-12-27T14:00 | 1x2 | away | 57.6% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.74 | price not usable (stale/wide/unknown commission) | no |
-| 15 | football | Manchester United v Nottingham Forest | 2026-12-27T16:30 | double_chance | X2 | 53.6% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.87 | no price | no |
+| 8 | football | Manchester United v Nottingham Forest | 2026-12-27T16:30 | double_chance | 1X | 71.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
+| 9 | football | Crystal Palace v Arsenal | 2026-12-27T19:00 | 1x2 | away | 68.3% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.46 | price not usable (stale/wide/unknown commission) | no |
+| 10 | football | Hearts v Hibernian | 2026-12-27T12:00 | over_under_2_5 | over | 59.4% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.68 | price not usable (stale/wide/unknown commission) | no |
+| 11 | football | Hearts v Hibernian | 2026-12-27T12:00 | 1x2 | home | 59.2% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.69 | price not usable (stale/wide/unknown commission) | no |
+| 12 | football | Manchester United v Nottingham Forest | 2026-12-27T16:30 | over_under_2_5 | over | 58.0% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.72 | price not usable (stale/wide/unknown commission) | no |
+| 13 | football | Coventry City v Chelsea | 2026-12-27T14:00 | 1x2 | away | 57.6% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.74 | price not usable (stale/wide/unknown commission) | no |
+| 14 | football | Manchester United v Nottingham Forest | 2026-12-27T16:30 | double_chance | X2 | 53.6% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.87 | no price | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -47,12 +46,11 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Hearts v Hibernian (2026-12-27T12:00) | double_chance: 12 | 77.9% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Coventry City v Chelsea (2026-12-27T14:00) | double_chance: 12 | 77.8% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Manchester United v Nottingham Forest (2026-12-27T16:30) | double_chance: 12 | 74.5% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Memphis Grizzlies @ Los Angeles Clippers (2026-12-27T03:40) | moneyline: Memphis Grizzlies | 74.1% | 1.35 | — | COMMISSION_UNKNOWN |
 | Manchester United v Nottingham Forest (2026-12-27T16:30) | double_chance: 1X | 71.9% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 26 · PRICE_STALE 14 · NO_EXECUTABLE_PRICE 12 · NET_EV_NOT_POSITIVE 12 · P_BELOW_FLOOR 12 · COMMISSION_UNKNOWN 2
+ENGINE_STATUS_INELIGIBLE 26 · PRICE_STALE 14 · NO_EXECUTABLE_PRICE 12 · NET_EV_NOT_POSITIVE 12 · P_BELOW_FLOOR 12 · COMMISSION_UNKNOWN 1
 
 ## 4. Research predictions — not money eligible
 
