@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-27T13:50Z · events scanned 15 · valid predictions 31 · high-P (≥70%) 13 · priced 13 · PAPER_BET 0 · MULTI-research 2 · WATCH 0 · REJECT 29 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-27T14:18Z · events scanned 14 · valid predictions 25 · high-P (≥70%) 11 · priced 10 · PAPER_BET 0 · MULTI-research 2 · WATCH 0 · REJECT 23 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 12 · PRICE_STALE 10 · P_BELOW_FLOOR 9 · NO_EXECUTABLE_PRICE 9 · COMMISSION_UNKNOWN 9
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 13 · COMMISSION_UNKNOWN 9 · NET_EV_NOT_POSITIVE 8 · P_BELOW_FLOOR 6 · NO_EXECUTABLE_PRICE 6
 
 ## Candidates (latest run, best price per prediction)
 
@@ -17,32 +17,26 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 19 · NET_EV_NOT_POSITIVE 12
 | Crystal Palace v Arsenal | 2026-12-27T19:00 | 12 | 80.9% | 1.24 | — | — | — | REJECT |
 | Washington Wizards @ Cleveland Cavaliers | 2026-12-27T23:10 | Cleveland Cavaliers | 80.2% | 1.25 | 1.23 (smarkets) | 81.6% | -1.8% | MULTI_RESEARCH_ELIGIBLE |
 | Brooklyn Nets @ New York Knicks | 2026-12-27T23:10 | New York Knicks | 80.0% | 1.25 | 1.22 (matchbook) | — | — | REJECT |
-| Coventry City v Chelsea | 2026-12-27T14:00 | X2 | 79.8% | 1.25 | — | — | — | REJECT |
-| Coventry City v Chelsea | 2026-12-27T14:00 | 12 | 77.8% | 1.29 | — | — | — | REJECT |
 | Indiana Pacers @ Denver Nuggets | 2026-12-28T01:10 | Denver Nuggets | 77.2% | 1.29 | 1.27 (matchbook) | — | — | REJECT |
 | Charlotte Hornets @ Miami Heat | 2026-12-27T23:10 | Miami Heat | 76.2% | 1.31 | 1.28 (matchbook) | — | — | REJECT |
 | Philadelphia 76ers @ Los Angeles Clippers | 2026-12-28T02:10 | Philadelphia 76ers | 74.8% | 1.34 | 1.31 (matchbook) | — | — | REJECT |
 | Manchester United v Nottingham Forest | 2026-12-27T16:30 | 12 | 74.5% | 1.34 | — | — | — | REJECT |
 | Milwaukee Bucks @ Orlando Magic | 2026-12-27T23:10 | Orlando Magic | 72.1% | 1.39 | 1.36 (matchbook) | — | — | REJECT |
 | Manchester United v Nottingham Forest | 2026-12-27T16:30 | 1X | 71.9% | 1.39 | — | — | — | REJECT |
-| Crystal Palace v Arsenal | 2026-12-27T19:00 | away | 68.2% | 1.47 | 1.43 (smarkets) | 70.4% | -3.1% | REJECT |
+| Crystal Palace v Arsenal | 2026-12-27T19:00 | away | 68.7% | 1.46 | 1.41 (smarkets) | 71.3% | -3.7% | REJECT |
 | Atlanta Hawks @ San Antonio Spurs | 2026-12-28T00:10 | San Antonio Spurs | 66.1% | 1.51 | 1.50 (matchbook) | — | — | REJECT |
 | Portland Trail Blazers @ Detroit Pistons | 2026-12-28T00:10 | Detroit Pistons | 58.5% | 1.71 | 1.71 (matchbook) | — | — | REJECT |
-| Manchester United v Nottingham Forest | 2026-12-27T16:30 | over | 58.0% | 1.72 | 1.63 (grosvenor) | 61.3% | -5.5% | REJECT |
-| Coventry City v Chelsea | 2026-12-27T14:00 | away | 57.4% | 1.74 | 1.71 (smarkets) | 59.0% | -2.6% | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | over | 57.1% | 1.75 | 1.65 (grosvenor) | 60.6% | -5.7% | REJECT |
 | Memphis Grizzlies @ Los Angeles Lakers | 2026-12-28T02:10 | Los Angeles Lakers | 55.2% | 1.81 | 1.80 (matchbook) | — | — | REJECT |
 | Utah Jazz @ Sacramento Kings | 2026-12-27T23:10 | Utah Jazz | 54.1% | 1.85 | 1.83 (matchbook) | — | — | REJECT |
 | Manchester United v Nottingham Forest | 2026-12-27T16:30 | X2 | 53.6% | 1.87 | — | — | — | REJECT |
 | Minnesota Timberwolves @ Golden State Warriors | 2026-12-28T01:40 | Minnesota Timberwolves | 52.4% | 1.91 | 1.92 (smarkets) | 52.6% | -0.3% | REJECT |
-| Manchester United v Nottingham Forest | 2026-12-27T16:30 | home | 46.4% | 2.16 | 2.12 (smarkets) | 47.7% | -2.8% | REJECT |
-| Coventry City v Chelsea | 2026-12-27T14:00 | 1X | 42.4% | 2.36 | — | — | — | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | home | 46.3% | 2.16 | 2.14 (smarkets) | 47.2% | -2.1% | REJECT |
 | Crystal Palace v Arsenal | 2026-12-27T19:00 | 1X | 31.7% | 3.15 | — | — | — | REJECT |
-| Manchester United v Nottingham Forest | 2026-12-27T16:30 | away | 28.1% | 3.56 | 3.60 (smarkets) | 28.2% | -0.3% | REJECT |
-| Manchester United v Nottingham Forest | 2026-12-27T16:30 | draw | 25.5% | 3.93 | 3.90 (smarkets) | 26.0% | -2.2% | REJECT |
-| Coventry City v Chelsea | 2026-12-27T14:00 | draw | 22.1% | 4.52 | 4.40 (smarkets) | 23.1% | -4.1% | REJECT |
-| Coventry City v Chelsea | 2026-12-27T14:00 | home | 20.2% | 4.95 | 5.10 (betfair) | 20.4% | -1.1% | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | away | 27.6% | 3.62 | 3.70 (smarkets) | 27.4% | 0.7% | REJECT |
+| Manchester United v Nottingham Forest | 2026-12-27T16:30 | draw | 26.2% | 3.82 | 3.80 (smarkets) | 26.7% | -1.9% | REJECT |
 | Crystal Palace v Arsenal | 2026-12-27T19:00 | draw | 19.1% | 5.24 | 5.30 (smarkets) | 19.2% | -0.5% | REJECT |
-| Crystal Palace v Arsenal | 2026-12-27T19:00 | home | 12.6% | 7.93 | 8.80 (smarkets) | 11.6% | 8.9% | REJECT |
+| Crystal Palace v Arsenal | 2026-12-27T19:00 | home | 11.8% | 8.48 | 9.40 (smarkets) | 10.8% | 8.9% | REJECT |
 
 ## Paper results (all time)
 
