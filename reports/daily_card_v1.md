@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-28T16:16Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-28T17:35Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 103 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 26 · research predictions: 12
+Predictions in the next window: 104 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 26 · research predictions: 12
 
 ## 1. Best predictions today
 
@@ -37,17 +37,17 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 25 | football | Derby County v Sheffield United | 2026-12-29T19:45 | double_chance | X2 | 70.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.41 | no price | no |
 | 26 | football | Burnley v Lincoln City | 2026-12-29T19:45 | double_chance | 1X | 70.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.43 | no price | no |
 | 27 | football | Bristol City v Stoke City | 2026-12-29T19:45 | double_chance | X2 | 69.6% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | no price | no |
-| 28 | football | Middlesbrough v Bolton Wanderers | 2026-12-29T19:45 | 1x2 | home | 68.8% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | price not usable (stale/wide/unknown commission) | no |
+| 28 | football | Middlesbrough v Bolton Wanderers | 2026-12-29T19:45 | 1x2 | home | 68.8% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | 1.42 (smarkets) | no |
 | 29 | football | Swansea City v Queens Park Rangers | 2026-12-29T19:45 | double_chance | 1X | 68.7% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.46 | no price | no |
-| 30 | football | West Bromwich Albion v Preston North End | 2026-12-29T19:45 | 1x2 | home | 68.1% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.47 | price not usable (stale/wide/unknown commission) | no |
+| 30 | football | West Bromwich Albion v Preston North End | 2026-12-29T19:45 | 1x2 | home | 68.1% | 60%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.47 | 1.43 (betfair) | no |
 | 31 | football | Tottenham Hotspur v Brighton and Hove Albion | 2026-12-29T19:30 | double_chance | X2 | 67.0% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.49 | no price | no |
 | 32 | football | Southampton v West Ham United | 2026-12-29T20:15 | double_chance | X2 | 63.7% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.57 | no price | no |
-| 33 | football | Norwich City v Charlton Athletic | 2026-12-29T19:45 | 1x2 | home | 62.5% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.60 | price not usable (stale/wide/unknown commission) | no |
-| 34 | football | Watford v Wolverhampton Wanderers | 2026-12-29T19:45 | 1x2 | away | 62.2% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.61 | price not usable (stale/wide/unknown commission) | no |
+| 33 | football | Norwich City v Charlton Athletic | 2026-12-29T19:45 | 1x2 | home | 62.5% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.60 | 1.56 (betfair) | no |
+| 34 | football | Watford v Wolverhampton Wanderers | 2026-12-29T19:45 | 1x2 | away | 62.2% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.61 | 1.60 (betfair) | no |
 | 35 | football | Southampton v West Ham United | 2026-12-29T20:15 | double_chance | 1X | 61.7% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.62 | no price | no |
 | 36 | football | Tottenham Hotspur v Brighton and Hove Albion | 2026-12-29T19:30 | double_chance | 1X | 61.4% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.63 | no price | no |
 | 37 | football | Norwich City v Charlton Athletic | 2026-12-29T19:45 | over_under_2_5 | over | 60.1% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.67 | price not usable (stale/wide/unknown commission) | no |
-| 38 | football | Southampton v West Ham United | 2026-12-29T20:15 | over_under_2_5 | over | 59.6% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.68 | price not usable (stale/wide/unknown commission) | no |
+| 38 | football | Southampton v West Ham United | 2026-12-29T20:15 | over_under_2_5 | over | 59.6% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.68 | 1.55 (grosvenor) | no |
 | 39 | football | Bristol City v Stoke City | 2026-12-29T19:45 | double_chance | 1X | 58.8% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.70 | no price | no |
 | 40 | football | Everton v Manchester City | 2026-12-29T20:15 | over_under_2_5 | over | 58.4% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.71 | price not usable (stale/wide/unknown commission) | no |
 
@@ -94,7 +94,7 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 103 · PRICE_STALE 58 · NO_EXECUTABLE_PRICE 45 · P_BELOW_FLOOR 45 · NET_EV_NOT_POSITIVE 40 · COMMISSION_UNKNOWN 12
+ENGINE_STATUS_INELIGIBLE 104 · P_BELOW_FLOOR 46 · NO_EXECUTABLE_PRICE 45 · NET_EV_NOT_POSITIVE 42 · COMMISSION_UNKNOWN 8 · PRICE_STALE 2
 
 ## 4. Research predictions — not money eligible
 

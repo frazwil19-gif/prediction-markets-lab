@@ -1,11 +1,11 @@
 {
  "board_schema_version": 2,
  "product": "PREDICTION_BOARD (paper; not a betting card)",
- "generated_at": "2026-12-28T16:16:33.616949+00:00",
+ "generated_at": "2026-12-28T17:35:29.232576+00:00",
  "date": "2026-12-28",
  "summary": {
   "upcoming_events": 15,
-  "valid_predictions": 103,
+  "valid_predictions": 104,
   "sports_active": [
    "football"
   ],
@@ -33,30 +33,30 @@
  },
  "default_view_min_probability": 0.8,
  "health": {
-  "generated_at": "2026-12-28T16:16:33.616949+00:00",
+  "generated_at": "2026-12-28T17:35:29.232576+00:00",
   "overall": "HEALTHY",
   "outage_flag": false,
   "components": {
    "daily_scan": {
-    "last": "2026-12-28T07:16:35.305012+00:00",
+    "last": "2026-12-28T17:35:28.608207+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 9.0
+    "age_hours": 0.0
    },
    "settlement": {
     "last": "2026-12-28T00:53:28.670539+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 15.4
+    "age_hours": 16.7
    },
    "tennis_board": {
     "last": "2026-12-28T16:16:31.761653+00:00",
     "status": "success",
     "flag": "OK",
-    "age_hours": 0.0
+    "age_hours": 1.3
    },
    "ci_tests": {
-    "last": "2026-12-28T16:16:32.326405+00:00",
+    "last": "2026-12-28T17:35:29.082039+00:00",
     "status": "success",
     "flag": "OK",
     "age_hours": 0.0
@@ -88,7 +88,7 @@
    "status": "VALIDATED_HISTORICAL",
    "prospective_status": "COLLECTING",
    "money_eligible": true,
-   "predictions": 377,
+   "predictions": 378,
    "settled_rows": 341,
    "maturity": "EARLY",
    "ge80_settled": 0,
@@ -194,14 +194,14 @@
  },
  "start_time_resolution": {
   "eligibility": {
-   "ELIGIBLE": 103,
+   "ELIGIBLE": 104,
    "EXCLUDED": 6527
   },
   "exclusion_reason": {
    "EVENT_STARTED": 6527
   },
   "start_time_status": {
-   "LEDGER_ONLY": 6122,
+   "LEDGER_ONLY": 6123,
    "RESCHEDULED": 276,
    "UNCHANGED": 232
   },
@@ -2628,6 +2628,48 @@
    "prediction_timestamp": "2026-12-28T07:16:31.723203+00:00",
    "minutes_to_event": "2188.5",
    "live_price": "1.93",
+   "live_price_source": "odds_api:Matchbook",
+   "paper_status": "PAPER",
+   "prediction_valid": "True",
+   "single_eligible": "False",
+   "single_ineligible_reason": "prospective shadow league (not paper/money eligible)",
+   "multi_research_eligible": "False",
+   "snapshot_rule": "FIRST_SCAN_WITHIN_48H",
+   "origin": "daily_cards/2026-12-28/card.json",
+   "origin_prediction_id": "",
+   "settlement_status": "",
+   "result": "",
+   "correct": "",
+   "settlement_timestamp": "",
+   "event_start_original": "2026-12-29T19:45:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "start_time_source": "unified_ledger.event_start"
+  },
+  {
+   "prediction_id": "ac6fcf59cbb19390",
+   "engine_id": "football_ou25.market",
+   "engine_version": "1",
+   "sport": "football",
+   "competition": "Championship",
+   "event_id": "",
+   "event_key": "football|Championship|Burnley v Lincoln City|2026-12-29T19:45:00+00:00",
+   "event_name": "Burnley v Lincoln City",
+   "event_start": "2026-12-29T19:45:00+00:00",
+   "market": "over_under_2_5",
+   "selection": "under",
+   "estimated_probability": "0.503175963330205",
+   "fair_odds": "1.987376331296967",
+   "probability_band": "50-54.9%",
+   "probability_source": "daily_scan totals 2.5 consensus",
+   "historical_support": "hist n=4640; holdout DONE; >=80% coverage 0.001; good | PENDING FIRST-ROW PASS E1 (Tier 1; recorded as shadow until verified): V2-18 reference",
+   "engine_status": "PROSPECTIVE_SHADOW_LEAGUE",
+   "data_quality": "OK",
+   "current_context_status": "NOT_MODELLED",
+   "configured_scan_time": "2026-12-28T07:00:00+00:00",
+   "actual_workflow_start": "2026-12-28T17:34:12Z",
+   "prediction_timestamp": "2026-12-28T17:35:25.052466+00:00",
+   "minutes_to_event": "1569.6",
+   "live_price": "1.91",
    "live_price_source": "odds_api:Matchbook",
    "paper_status": "PAPER",
    "prediction_valid": "True",

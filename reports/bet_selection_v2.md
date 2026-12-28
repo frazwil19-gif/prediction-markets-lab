@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-28T16:16Z · events scanned 15 · valid predictions 103 · high-P (≥70%) 26 · priced 46 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 103 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-28T17:35Z · events scanned 15 · valid predictions 104 · high-P (≥70%) 26 · priced 51 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 104 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 103 · PRICE_STALE 58 · P_BELOW_FLOOR 45 · NO_EXECUTABLE_PRICE 45 · NET_EV_NOT_POSITIVE 40 · COMMISSION_UNKNOWN 12
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 104 · P_BELOW_FLOOR 46 · NO_EXECUTABLE_PRICE 45 · NET_EV_NOT_POSITIVE 42 · COMMISSION_UNKNOWN 8 · PRICE_STALE 2
 
 ## Candidates (latest run, best price per prediction)
 
@@ -40,18 +40,18 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 103 · PRICE_STALE 58 · P_B
 | Burnley v Lincoln City | 2026-12-29T19:45 | 1X | 70.0% | 1.43 | — | — | — | REJECT |
 | Bristol City v Stoke City | 2026-12-29T19:45 | X2 | 69.6% | 1.44 | — | — | — | REJECT |
 | Swansea City v Queens Park Rangers | 2026-12-29T19:45 | 1X | 68.7% | 1.46 | — | — | — | REJECT |
-| Middlesbrough v Bolton Wanderers | 2026-12-29T19:45 | home | 68.6% | 1.46 | 1.41 (betfair) | 72.0% | -4.6% | REJECT |
-| West Bromwich Albion v Preston North End | 2026-12-29T19:45 | home | 68.2% | 1.47 | 1.42 (betfair) | 71.5% | -4.6% | REJECT |
+| Middlesbrough v Bolton Wanderers | 2026-12-29T19:45 | home | 68.7% | 1.46 | 1.42 (smarkets) | 70.8% | -3.0% | REJECT |
+| West Bromwich Albion v Preston North End | 2026-12-29T19:45 | home | 68.2% | 1.47 | 1.43 (betfair) | 71.0% | -4.0% | REJECT |
 | Tottenham Hotspur v Brighton and Hove Albion | 2026-12-29T19:30 | X2 | 67.0% | 1.49 | — | — | — | REJECT |
 | Southampton v West Ham United | 2026-12-29T20:15 | X2 | 63.7% | 1.57 | — | — | — | REJECT |
-| Norwich City v Charlton Athletic | 2026-12-29T19:45 | home | 62.4% | 1.60 | 1.56 (betfair) | 65.3% | -4.4% | REJECT |
-| Watford v Wolverhampton Wanderers | 2026-12-29T19:45 | away | 62.3% | 1.61 | 1.58 (betfair) | 64.5% | -3.4% | REJECT |
+| Norwich City v Charlton Athletic | 2026-12-29T19:45 | home | 62.6% | 1.60 | 1.56 (betfair) | 65.3% | -4.1% | REJECT |
 | Southampton v West Ham United | 2026-12-29T20:15 | 1X | 61.7% | 1.62 | — | — | — | REJECT |
+| Watford v Wolverhampton Wanderers | 2026-12-29T19:45 | away | 61.5% | 1.63 | 1.60 (betfair) | 63.7% | -3.5% | REJECT |
 | Tottenham Hotspur v Brighton and Hove Albion | 2026-12-29T19:30 | 1X | 61.4% | 1.63 | — | — | — | REJECT |
 | Norwich City v Charlton Athletic | 2026-12-29T19:45 | over | 60.1% | 1.67 | 1.55 (grosvenor) | 64.5% | -6.9% | REJECT |
-| Southampton v West Ham United | 2026-12-29T20:15 | over | 59.6% | 1.68 | 1.56 (grosvenor) | 64.1% | -7.0% | REJECT |
+| Southampton v West Ham United | 2026-12-29T20:15 | over | 59.9% | 1.67 | 1.55 (grosvenor) | 64.5% | -7.1% | REJECT |
 | Bristol City v Stoke City | 2026-12-29T19:45 | 1X | 58.8% | 1.70 | — | — | — | REJECT |
-| Everton v Manchester City | 2026-12-29T20:15 | over | 58.4% | 1.71 | 1.71 (matchbook) | — | — | REJECT |
+| Everton v Manchester City | 2026-12-29T20:15 | over | 58.7% | 1.70 | 1.69 (matchbook) | — | — | REJECT |
 
 ## Paper results (all time)
 
