@@ -1,13 +1,12 @@
-# STAGE A PREDICTION BOARD — 2026-12-28T00:53Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-28T02:17Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 4 · strong (P ≥ 70%): 2 on 2 events · strong by price status: PRICE_QUALITY_FAIL 2
+Predictions: 0 · strong (P ≥ 70%): 0 on 0 events · strong by price status: —
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | basketball | Indiana Pacers @ Denver Nuggets | 2026-12-28T01:10 | moneyline | Denver Nuggets | 77.2% | 77.2% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
-| 2 | basketball | Philadelphia 76ers @ Los Angeles Clippers | 2026-12-28T02:10 | moneyline | Philadelphia 76ers | 74.8% | 74.8% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
+| — | | no strong prediction | | | | | | | | | | | | | |
 
 P = P current scan when one exists, else P first snapshot (football 1X2: normalised H/D/A triplet; raw kept in the ledger). Ranking uses P only.
 ⟳ = start time rescheduled since first observation (est-1: the current provider start is used).
