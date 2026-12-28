@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-28T02:17Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-28T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 0 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 0 · research predictions: 12
+Predictions in the next window: 7 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 2 · research predictions: 12
 
 ## 1. Best predictions today
 
@@ -10,7 +10,10 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | Band | σ | Evidence | Fair odds | Best price | Bet? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| — | | no predictions in the window | | | | | | | | | | |
+| 1 | football | Wrexham AFC v Blackburn Rovers | 2026-12-29T18:00 | double_chance | 1X | 79.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 2 | football | Wrexham AFC v Blackburn Rovers | 2026-12-29T18:00 | double_chance | 12 | 73.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
+| 3 | football | Wrexham AFC v Blackburn Rovers | 2026-12-29T18:00 | 1x2 | home | 52.7% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.90 | 1.86 (betfair) | no |
+| 4 | football | Wrexham AFC v Blackburn Rovers | 2026-12-29T18:00 | over_under_2_5 | under | 52.7% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.90 | 1.77 (leovegas) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -24,7 +27,14 @@ No Big Card today — it needs at least 3 qualifying legs on different events. N
 
 _Not qualified: the price is below fair after costs. Never rescued with other prices — that would bias the record._
 
-None in the window.
+| Event | Selection | P | Fair odds | Best clean price | Why no bet |
+|---|---|---|---|---|---|
+| Wrexham AFC v Blackburn Rovers (2026-12-29T18:00) | double_chance: 1X | 79.0% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Wrexham AFC v Blackburn Rovers (2026-12-29T18:00) | double_chance: 12 | 73.7% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+
+### Why predictions in the window were not bets
+
+ENGINE_STATUS_INELIGIBLE 7 · NO_EXECUTABLE_PRICE 3 · NET_EV_NOT_POSITIVE 3 · P_BELOW_FLOOR 3
 
 ## 4. Research predictions — not money eligible
 
