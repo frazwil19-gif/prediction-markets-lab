@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-29T07:16:56.989618+00:00",
+ "generated_at": "2026-12-29T15:20:41.186754+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 287,
+  "runs": 288,
   "totals_over_runs": {
-   "events_scanned": 8269,
-   "valid_predictions": 33225,
-   "high_p_candidates": 9343,
-   "priced_candidates": 16593,
+   "events_scanned": 8297,
+   "valid_predictions": 33417,
+   "high_p_candidates": 9394,
+   "priced_candidates": 16687,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 259,
    "WATCH": 82,
-   "REJECT": 33265,
+   "REJECT": 33457,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
@@ -118,8 +118,8 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-29T07:16:56.989618+00:00",
-  "trigger": "workflow_dispatch",
+  "run_at": "2026-12-29T15:20:41.186754+00:00",
+  "trigger": "schedule",
   "rule_version": "bsv2-4",
   "events_scanned": "28",
   "valid_predictions": "192",
@@ -130,7 +130,7 @@
   "WATCH": "0",
   "REJECT": "192",
   "paper_bets_added": "0",
-  "snapshots_added": "108",
+  "snapshots_added": "0",
   "money_card_qualified": "0",
   "football_fixtures_on_card": "56"
  },
@@ -140,11 +140,11 @@
   },
   "reason_counts": {
    "ENGINE_STATUS_INELIGIBLE": 192,
+   "PRICE_STALE": 108,
    "P_BELOW_FLOOR": 85,
    "NO_EXECUTABLE_PRICE": 84,
    "NET_EV_NOT_POSITIVE": 72,
-   "COMMISSION_UNKNOWN": 14,
-   "PRICE_STALE": 4
+   "COMMISSION_UNKNOWN": 14
   },
   "by_sport": {
    "football": {

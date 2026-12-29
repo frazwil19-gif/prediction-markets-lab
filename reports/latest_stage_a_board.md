@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2026-12-29T07:16Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-29T15:20Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 192 · strong (P ≥ 70%): 51 on 28 events · strong by price status: POOR_PAYOUT 1 · PRICE_UNAVAILABLE 50
+Predictions: 192 · strong (P ≥ 70%): 51 on 28 events · strong by price status: PRICE_QUALITY_FAIL 1 · PRICE_UNAVAILABLE 50
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Predictions: 192 · strong (P ≥ 70%): 51 on 28 events · strong by price statu
 | 5 | football | Fulham v Arsenal | 2026-12-30T19:30 | double_chance | X2 | 85.4% | 85.4% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 6 | football | Watford v Wolverhampton Wanderers | 2026-12-29T19:45 | double_chance | X2 | 83.7% | 83.7% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 7 | football | Norwich City v Charlton Athletic | 2026-12-29T19:45 | double_chance | 1X | 83.5% | 83.5% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 8 | football | Rangers v Dundee FC | 2026-12-30T19:45 | 1x2 | home | 82.4% | 82.4% | — | 2.2% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.17 (coral) | -3.7% |
+| 8 | football | Rangers v Dundee FC | 2026-12-30T19:45 | 1x2 | home | 82.4% | 82.4% | — | 2.2% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 | 9 | football | Manchester United v Sunderland | 2026-12-30T19:30 | double_chance | 1X | 82.3% | 82.3% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 10 | football | Dundee United v Celtic | 2026-12-30T19:45 | double_chance | X2 | 82.2% | 82.2% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 11 | football | Middlesbrough v Bolton Wanderers | 2026-12-29T19:45 | double_chance | 12 | 82.1% | 82.1% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
