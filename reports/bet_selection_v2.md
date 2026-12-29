@@ -4,54 +4,54 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-29T00:18Z · events scanned 15 · valid predictions 104 · high-P (≥70%) 26 · priced 51 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 104 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-29T07:16Z · events scanned 28 · valid predictions 192 · high-P (≥70%) 51 · priced 94 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 192 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 104 · PRICE_STALE 59 · P_BELOW_FLOOR 46 · NO_EXECUTABLE_PRICE 45 · NET_EV_NOT_POSITIVE 42 · COMMISSION_UNKNOWN 8
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 192 · P_BELOW_FLOOR 85 · NO_EXECUTABLE_PRICE 84 · NET_EV_NOT_POSITIVE 72 · COMMISSION_UNKNOWN 14 · PRICE_STALE 4
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
+| Rangers v Dundee FC | 2026-12-30T19:45 | 1X | 93.8% | 1.07 | — | — | — | REJECT |
+| Rangers v Dundee FC | 2026-12-30T19:45 | 12 | 88.6% | 1.13 | — | — | — | REJECT |
 | West Bromwich Albion v Preston North End | 2026-12-29T19:45 | 1X | 87.9% | 1.14 | — | — | — | REJECT |
 | Middlesbrough v Bolton Wanderers | 2026-12-29T19:45 | 1X | 86.7% | 1.15 | — | — | — | REJECT |
+| Fulham v Arsenal | 2026-12-30T19:30 | X2 | 85.4% | 1.17 | — | — | — | REJECT |
 | Watford v Wolverhampton Wanderers | 2026-12-29T19:45 | X2 | 83.7% | 1.19 | — | — | — | REJECT |
 | Norwich City v Charlton Athletic | 2026-12-29T19:45 | 1X | 83.5% | 1.20 | — | — | — | REJECT |
+| Rangers v Dundee FC | 2026-12-30T19:45 | home | 82.3% | 1.21 | 1.17 (coral) | 85.5% | -3.7% | REJECT |
+| Manchester United v Sunderland | 2026-12-30T19:30 | 1X | 82.3% | 1.22 | — | — | — | REJECT |
+| Dundee United v Celtic | 2026-12-30T19:45 | X2 | 82.2% | 1.22 | — | — | — | REJECT |
 | Middlesbrough v Bolton Wanderers | 2026-12-29T19:45 | 12 | 82.1% | 1.22 | — | — | — | REJECT |
+| Ipswich Town v Chelsea | 2026-12-30T20:15 | X2 | 81.0% | 1.23 | — | — | — | REJECT |
 | Everton v Manchester City | 2026-12-29T20:15 | X2 | 80.8% | 1.24 | — | — | — | REJECT |
+| St Johnstone v Hearts | 2026-12-30T19:45 | X2 | 80.7% | 1.24 | — | — | — | REJECT |
+| Dundee United v Celtic | 2026-12-30T19:45 | 12 | 80.4% | 1.24 | — | — | — | REJECT |
 | West Bromwich Albion v Preston North End | 2026-12-29T19:45 | 12 | 80.2% | 1.25 | — | — | — | REJECT |
+| Hibernian v St Mirren | 2026-12-30T19:45 | 1X | 79.3% | 1.26 | — | — | — | REJECT |
 | Norwich City v Charlton Athletic | 2026-12-29T19:45 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
 | Wrexham AFC v Blackburn Rovers | 2026-12-29T18:00 | 1X | 79.0% | 1.27 | — | — | — | REJECT |
+| Fulham v Arsenal | 2026-12-30T19:30 | 12 | 78.7% | 1.27 | — | — | — | REJECT |
 | Hull City v Leeds United | 2026-12-29T19:30 | X2 | 78.6% | 1.27 | — | — | — | REJECT |
 | Watford v Wolverhampton Wanderers | 2026-12-29T19:45 | 12 | 78.4% | 1.28 | — | — | — | REJECT |
+| Manchester United v Sunderland | 2026-12-30T19:30 | 12 | 78.2% | 1.28 | — | — | — | REJECT |
+| St Johnstone v Hearts | 2026-12-30T19:45 | 12 | 78.2% | 1.28 | — | — | — | REJECT |
+| Ipswich Town v Chelsea | 2026-12-30T20:15 | 12 | 77.8% | 1.28 | — | — | — | REJECT |
+| Coventry City v Brentford | 2026-12-30T19:30 | X2 | 77.7% | 1.29 | — | — | — | REJECT |
 | Everton v Manchester City | 2026-12-29T20:15 | 12 | 77.7% | 1.29 | — | — | — | REJECT |
 | Birmingham City v Cardiff City | 2026-12-29T20:00 | 12 | 76.5% | 1.31 | — | — | — | REJECT |
+| Coventry City v Brentford | 2026-12-30T19:30 | 12 | 76.3% | 1.31 | — | — | — | REJECT |
+| Hibernian v St Mirren | 2026-12-30T19:45 | 12 | 76.2% | 1.31 | — | — | — | REJECT |
+| Aston Villa v Liverpool | 2026-12-30T20:15 | 12 | 75.4% | 1.33 | — | — | — | REJECT |
 | Southampton v West Ham United | 2026-12-29T20:15 | 12 | 74.6% | 1.34 | — | — | — | REJECT |
 | Birmingham City v Cardiff City | 2026-12-29T20:00 | 1X | 74.5% | 1.34 | — | — | — | REJECT |
+| Crystal Palace v Bournemouth | 2026-12-30T19:30 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
+| Kilmarnock v Falkirk F.C. | 2026-12-30T19:45 | 12 | 74.0% | 1.35 | — | — | — | REJECT |
 | Millwall v Portsmouth | 2026-12-29T19:45 | 1X | 73.9% | 1.35 | — | — | — | REJECT |
 | Wrexham AFC v Blackburn Rovers | 2026-12-29T18:00 | 12 | 73.7% | 1.36 | — | — | — | REJECT |
+| Aberdeen v Motherwell | 2026-12-30T19:45 | 12 | 73.5% | 1.36 | — | — | — | REJECT |
 | Swansea City v Queens Park Rangers | 2026-12-29T19:45 | 12 | 73.2% | 1.37 | — | — | — | REJECT |
 | Hull City v Leeds United | 2026-12-29T19:30 | 12 | 73.1% | 1.37 | — | — | — | REJECT |
-| Burnley v Lincoln City | 2026-12-29T19:45 | 12 | 72.2% | 1.39 | — | — | — | REJECT |
-| Derby County v Sheffield United | 2026-12-29T19:45 | 12 | 71.9% | 1.39 | — | — | — | REJECT |
-| Millwall v Portsmouth | 2026-12-29T19:45 | 12 | 71.8% | 1.39 | — | — | — | REJECT |
-| Tottenham Hotspur v Brighton and Hove Albion | 2026-12-29T19:30 | 12 | 71.7% | 1.40 | — | — | — | REJECT |
-| Bristol City v Stoke City | 2026-12-29T19:45 | 12 | 71.6% | 1.40 | — | — | — | REJECT |
-| Derby County v Sheffield United | 2026-12-29T19:45 | X2 | 70.8% | 1.41 | — | — | — | REJECT |
-| Burnley v Lincoln City | 2026-12-29T19:45 | 1X | 70.0% | 1.43 | — | — | — | REJECT |
-| Bristol City v Stoke City | 2026-12-29T19:45 | X2 | 69.6% | 1.44 | — | — | — | REJECT |
-| Swansea City v Queens Park Rangers | 2026-12-29T19:45 | 1X | 68.7% | 1.46 | — | — | — | REJECT |
-| Middlesbrough v Bolton Wanderers | 2026-12-29T19:45 | home | 68.7% | 1.46 | 1.42 (smarkets) | 70.8% | -3.0% | REJECT |
-| West Bromwich Albion v Preston North End | 2026-12-29T19:45 | home | 68.2% | 1.47 | 1.43 (betfair) | 71.0% | -4.0% | REJECT |
-| Tottenham Hotspur v Brighton and Hove Albion | 2026-12-29T19:30 | X2 | 67.0% | 1.49 | — | — | — | REJECT |
-| Southampton v West Ham United | 2026-12-29T20:15 | X2 | 63.7% | 1.57 | — | — | — | REJECT |
-| Norwich City v Charlton Athletic | 2026-12-29T19:45 | home | 62.6% | 1.60 | 1.56 (betfair) | 65.3% | -4.1% | REJECT |
-| Southampton v West Ham United | 2026-12-29T20:15 | 1X | 61.7% | 1.62 | — | — | — | REJECT |
-| Watford v Wolverhampton Wanderers | 2026-12-29T19:45 | away | 61.5% | 1.63 | 1.60 (betfair) | 63.7% | -3.5% | REJECT |
-| Tottenham Hotspur v Brighton and Hove Albion | 2026-12-29T19:30 | 1X | 61.4% | 1.63 | — | — | — | REJECT |
-| Norwich City v Charlton Athletic | 2026-12-29T19:45 | over | 60.1% | 1.67 | 1.55 (grosvenor) | 64.5% | -6.9% | REJECT |
-| Southampton v West Ham United | 2026-12-29T20:15 | over | 59.9% | 1.67 | 1.55 (grosvenor) | 64.5% | -7.1% | REJECT |
-| Bristol City v Stoke City | 2026-12-29T19:45 | 1X | 58.8% | 1.70 | — | — | — | REJECT |
-| Everton v Manchester City | 2026-12-29T20:15 | over | 58.7% | 1.70 | 1.69 (matchbook) | — | — | REJECT |
 
 ## Paper results (all time)
 
