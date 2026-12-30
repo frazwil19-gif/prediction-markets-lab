@@ -1,15 +1,15 @@
-# STAGE A PREDICTION BOARD — 2026-12-30T02:53Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-30T07:16Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 88 · strong (P ≥ 70%): 25 on 13 events · strong by price status: PRICE_QUALITY_FAIL 1 · PRICE_UNAVAILABLE 24
+Predictions: 88 · strong (P ≥ 70%): 25 on 13 events · strong by price status: POOR_PAYOUT 1 · PRICE_UNAVAILABLE 24
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | football | Rangers v Dundee FC | 2026-12-30T19:45 | double_chance | 1X | 93.8% | 93.8% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 2 | football | Rangers v Dundee FC | 2026-12-30T19:45 | double_chance | 12 | 88.6% | 88.6% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 3 | football | Fulham v Arsenal | 2026-12-30T19:30 | double_chance | X2 | 85.4% | 85.4% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 4 | football | Rangers v Dundee FC | 2026-12-30T19:45 | 1x2 | home | 82.4% | 82.4% | — | 2.2% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
+| 4 | football | Rangers v Dundee FC | 2026-12-30T19:45 | 1x2 | home | 82.4% | 82.4% | — | 2.2% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.16 (smarkets) | -4.1% |
 | 5 | football | Manchester United v Sunderland | 2026-12-30T19:30 | double_chance | 1X | 82.3% | 82.3% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 6 | football | Dundee United v Celtic | 2026-12-30T19:45 | double_chance | X2 | 82.2% | 82.2% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 7 | football | Ipswich Town v Chelsea | 2026-12-30T20:15 | double_chance | X2 | 81.0% | 81.0% | — | 0.6% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
