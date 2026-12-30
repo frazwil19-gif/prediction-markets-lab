@@ -4,7 +4,7 @@ _Paper research board: what is most likely to happen. Not a betting card (see th
 
 Upcoming events: 13 · Valid predictions: 88 · Sports: football
 Counts: >=70: 25 · >=75: 18 · >=80: 9 · >=85: 3 · >=90: 1 · >=95: 0
-Settled yesterday: 191 · System: **HEALTHY** · API credits (last observed): 100
+Settled yesterday: 191 · System: **HEALTHY** · API credits (last observed): 92
 
 ## Top predictions (P ≥ 80%)
 
@@ -38,8 +38,8 @@ Settled yesterday: 191 · System: **HEALTHY** · API credits (last observed): 10
 
 - daily_scan: OK (last 2026-12-30T07:16:46.698923+00:00)
 - settlement: OK (last 2026-12-30T01:50:55.646901+00:00)
-- tennis_board: OK (last 2026-12-29T16:16:41.475676+00:00)
-- ci_tests: OK (last 2026-12-30T07:16:47.600341+00:00)
+- tennis_board: OK (last 2026-12-30T14:39:17.497589+00:00)
+- ci_tests: OK (last 2026-12-30T14:39:18.359657+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
