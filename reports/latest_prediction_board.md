@@ -1,24 +1,16 @@
-# DAILY PREDICTION BOARD — 2026-12-30
+# DAILY PREDICTION BOARD — 2026-12-31
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 13 · Valid predictions: 88 · Sports: football
-Counts: >=70: 25 · >=75: 18 · >=80: 9 · >=85: 3 · >=90: 1 · >=95: 0
-Settled yesterday: 191 · System: **HEALTHY** · API credits (last observed): 92
+Upcoming events: 0 · Valid predictions: 0 · Sports: —
+Counts: >=70: 0 · >=75: 0 · >=80: 0 · >=85: 0 · >=90: 0 · >=95: 0
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 92
 
 ## Top predictions (P ≥ 80%)
 
 | Sport | Event | Start (UTC) | Market | Selection | P | Fair | Band | Engine | Evidence | Price (source) | Single | Multi-research |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | Rangers v Dundee FC | 2026-12-30T19:45 | double_chance | 1X | 93.8% | 1.07 | 90-94.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.05 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Rangers v Dundee FC | 2026-12-30T19:45 | double_chance | 12 | 88.6% | 1.13 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Fulham v Arsenal | 2026-12-30T19:30 | double_chance | X2 | 85.4% | 1.17 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.14 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Rangers v Dundee FC | 2026-12-30T19:45 | 1x2 | home | 82.3% | 1.21 | 80-84.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.17 (odds_api:Coral) | no | yes |
-| football | Manchester United v Sunderland | 2026-12-30T19:30 | double_chance | 1X | 82.3% | 1.22 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Dundee United v Celtic | 2026-12-30T19:45 | double_chance | X2 | 82.2% | 1.22 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.18 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Ipswich Town v Chelsea | 2026-12-30T20:15 | double_chance | X2 | 81.0% | 1.23 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | St Johnstone v Hearts | 2026-12-30T19:45 | double_chance | X2 | 80.7% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| football | Dundee United v Celtic | 2026-12-30T19:45 | double_chance | 12 | 80.4% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
+| — | no upcoming prediction at this level | | | | | | | | | | | |
 
 ## Prospective evidence
 
@@ -39,7 +31,7 @@ Settled yesterday: 191 · System: **HEALTHY** · API credits (last observed): 92
 - daily_scan: OK (last 2026-12-30T07:16:46.698923+00:00)
 - settlement: OK (last 2026-12-30T01:50:55.646901+00:00)
 - tennis_board: OK (last 2026-12-30T16:16:40.207083+00:00)
-- ci_tests: OK (last 2026-12-30T16:16:41.014631+00:00)
+- ci_tests: OK (last 2026-12-31T01:37:26.359955+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 

@@ -1,10 +1,10 @@
-# Paper performance report (2026-12-30T01:50Z)
+# Paper performance report (2026-12-31T01:37Z)
 
 **PAPER — unattended prospective validation; stakes SIMULATED**
 
 ## Weekly
 
-Candidates evaluated 423 · qualified 0 (rate 0.0) · paper orders 0 (settled 0, open 0) · unique events 0
+Candidates evaluated 408 · qualified 0 (rate 0.0) · paper orders 0 (settled 0, open 0) · unique events 0
 
 Expected wins 0 vs actual 0 · expected profit £0 vs realised £0 (£1 simulated) · ROI None · max drawdown £0.0 · Brier None · log loss None
 
@@ -15,12 +15,12 @@ Avg odds {'n': 0} · EV {'n': 0}
 Hypothetical (labelled, not live): £1: turnover £0, exp £0, realised £0 · £5: turnover £0, exp £0, realised £0 · £10: turnover £0, exp £0, realised £0
 
 
-Rejections: ENGINE_STATUS_INELIGIBLE 383 · P_BELOW_FLOOR 172 · NO_EXECUTABLE_PRICE 168 · NET_EV_NOT_POSITIVE 160 · COMMISSION_UNKNOWN 56
+Rejections: ENGINE_STATUS_INELIGIBLE 383 · P_BELOW_FLOOR 172 · NO_EXECUTABLE_PRICE 168 · NET_EV_NOT_POSITIVE 157 · COMMISSION_UNKNOWN 44
 Data/settlement flags: none
 
 ## Monthly
 
-Candidates evaluated 2020 · qualified 0 (rate 0.0) · paper orders 0 (settled 0, open 0) · unique events 0
+Candidates evaluated 1985 · qualified 0 (rate 0.0) · paper orders 0 (settled 0, open 0) · unique events 0
 
 Expected wins 0 vs actual 0 · expected profit £0 vs realised £0 (£1 simulated) · ROI None · max drawdown £0.0 · Brier None · log loss None
 
@@ -31,7 +31,7 @@ Avg odds {'n': 0} · EV {'n': 0}
 Hypothetical (labelled, not live): £1: turnover £0, exp £0, realised £0 · £5: turnover £0, exp £0, realised £0 · £10: turnover £0, exp £0, realised £0
 
 
-Rejections: ENGINE_STATUS_INELIGIBLE 1762 · P_BELOW_FLOOR 822 · NO_EXECUTABLE_PRICE 810 · NET_EV_NOT_POSITIVE 773 · COMMISSION_UNKNOWN 254 · PRICE_STALE 7
+Rejections: ENGINE_STATUS_INELIGIBLE 1727 · P_BELOW_FLOOR 816 · NO_EXECUTABLE_PRICE 777 · NET_EV_NOT_POSITIVE 771 · COMMISSION_UNKNOWN 254 · PRICE_STALE 7
 Data/settlement flags: none
 
 ## All
