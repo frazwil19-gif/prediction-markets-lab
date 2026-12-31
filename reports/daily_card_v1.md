@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-30T16:16Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-31T02:54Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 88 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 25 · research predictions: 56
+Predictions in the next window: 0 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 0 · research predictions: 0
 
 ## 1. Best predictions today
 
@@ -10,46 +10,7 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | Band | σ | Evidence | Fair odds | Best price | Bet? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | football | Rangers v Dundee FC | 2026-12-30T19:45 | double_chance | 1X | 93.8% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.07 | no price | no |
-| 2 | football | Rangers v Dundee FC | 2026-12-30T19:45 | double_chance | 12 | 88.6% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.13 | no price | no |
-| 3 | football | Fulham v Arsenal | 2026-12-30T19:30 | double_chance | X2 | 85.4% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.17 | no price | no |
-| 4 | football | Rangers v Dundee FC | 2026-12-30T19:45 | 1x2 | home | 82.4% | 80%+ | 2.2% | PROSPECTIVE_SHADOW_LEAGUE | 1.21 | price not usable (stale/wide/unknown commission) | no |
-| 5 | football | Manchester United v Sunderland | 2026-12-30T19:30 | double_chance | 1X | 82.3% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.22 | no price | no |
-| 6 | football | Dundee United v Celtic | 2026-12-30T19:45 | double_chance | X2 | 82.2% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.22 | no price | no |
-| 7 | football | Ipswich Town v Chelsea | 2026-12-30T20:15 | double_chance | X2 | 81.0% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | no price | no |
-| 8 | football | St Johnstone v Hearts | 2026-12-30T19:45 | double_chance | X2 | 80.7% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.24 | no price | no |
-| 9 | football | Dundee United v Celtic | 2026-12-30T19:45 | double_chance | 12 | 80.4% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.24 | no price | no |
-| 10 | football | Hibernian v St Mirren | 2026-12-30T19:45 | double_chance | 1X | 79.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.26 | no price | no |
-| 11 | football | Fulham v Arsenal | 2026-12-30T19:30 | double_chance | 12 | 78.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 12 | football | Manchester United v Sunderland | 2026-12-30T19:30 | double_chance | 12 | 78.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
-| 13 | football | St Johnstone v Hearts | 2026-12-30T19:45 | double_chance | 12 | 78.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
-| 14 | football | Ipswich Town v Chelsea | 2026-12-30T20:15 | double_chance | 12 | 77.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.28 | no price | no |
-| 15 | football | Coventry City v Brentford | 2026-12-30T19:30 | double_chance | X2 | 77.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
-| 16 | football | Coventry City v Brentford | 2026-12-30T19:30 | double_chance | 12 | 76.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 17 | football | Hibernian v St Mirren | 2026-12-30T19:45 | double_chance | 12 | 76.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 18 | football | Aston Villa v Liverpool | 2026-12-30T20:15 | double_chance | 12 | 75.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
-| 19 | football | Crystal Palace v Bournemouth | 2026-12-30T19:30 | double_chance | 12 | 74.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.34 | no price | no |
-| 20 | football | Kilmarnock v Falkirk F.C. | 2026-12-30T19:45 | double_chance | 12 | 74.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
-| 21 | football | Aberdeen v Motherwell | 2026-12-30T19:45 | double_chance | 12 | 73.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.36 | no price | no |
-| 22 | football | Newcastle United v Nottingham Forest | 2026-12-30T19:30 | double_chance | 12 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 23 | football | Crystal Palace v Bournemouth | 2026-12-30T19:30 | double_chance | X2 | 72.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
-| 24 | football | Newcastle United v Nottingham Forest | 2026-12-30T19:30 | double_chance | 1X | 72.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.39 | no price | no |
-| 25 | football | Kilmarnock v Falkirk F.C. | 2026-12-30T19:45 | double_chance | 1X | 70.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.42 | no price | no |
-| 26 | football | Aberdeen v Motherwell | 2026-12-30T19:45 | double_chance | 1X | 68.8% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.45 | no price | no |
-| 27 | football | Fulham v Arsenal | 2026-12-30T19:30 | 1x2 | away | 64.1% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.56 | price not usable (stale/wide/unknown commission) | no |
-| 28 | football | Aston Villa v Liverpool | 2026-12-30T20:15 | double_chance | X2 | 62.8% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.59 | no price | no |
-| 29 | football | Dundee United v Celtic | 2026-12-30T19:45 | 1x2 | away | 62.6% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.60 | price not usable (stale/wide/unknown commission) | no |
-| 30 | football | Aston Villa v Liverpool | 2026-12-30T20:15 | double_chance | 1X | 61.8% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.62 | no price | no |
-| 31 | football | St Johnstone v Hearts | 2026-12-30T19:45 | over_under_2_5 | over | 61.7% | 60%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.62 | price not usable (stale/wide/unknown commission) | no |
-| 32 | football | Manchester United v Sunderland | 2026-12-30T19:30 | 1x2 | home | 60.5% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.65 | price not usable (stale/wide/unknown commission) | no |
-| 33 | football | Coventry City v Brentford | 2026-12-30T19:30 | over_under_2_5 | over | 59.6% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.68 | price not usable (stale/wide/unknown commission) | no |
-| 34 | football | Ipswich Town v Chelsea | 2026-12-30T20:15 | over_under_2_5 | over | 59.2% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.69 | price not usable (stale/wide/unknown commission) | no |
-| 35 | football | St Johnstone v Hearts | 2026-12-30T19:45 | 1x2 | away | 58.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.70 | price not usable (stale/wide/unknown commission) | no |
-| 36 | football | Ipswich Town v Chelsea | 2026-12-30T20:15 | 1x2 | away | 58.9% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.70 | price not usable (stale/wide/unknown commission) | no |
-| 37 | football | Aberdeen v Motherwell | 2026-12-30T19:45 | double_chance | X2 | 57.7% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.73 | no price | no |
-| 38 | football | Crystal Palace v Bournemouth | 2026-12-30T19:30 | over_under_2_5 | over | 57.6% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.74 | price not usable (stale/wide/unknown commission) | no |
-| 39 | football | Kilmarnock v Falkirk F.C. | 2026-12-30T19:45 | over_under_2_5 | over | 57.5% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.74 | price not usable (stale/wide/unknown commission) | no |
-| 40 | football | Manchester United v Sunderland | 2026-12-30T19:30 | over_under_2_5 | over | 57.0% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.75 | price not usable (stale/wide/unknown commission) | no |
+| — | | no predictions in the window | | | | | | | | | | |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -63,97 +24,10 @@ No Big Card today — it needs at least 3 qualifying legs on different events. N
 
 _Not qualified: the price is below fair after costs. Never rescued with other prices — that would bias the record._
 
-| Event | Selection | P | Fair odds | Best clean price | Why no bet |
-|---|---|---|---|---|---|
-| Rangers v Dundee FC (2026-12-30T19:45) | double_chance: 1X | 93.8% | 1.07 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Rangers v Dundee FC (2026-12-30T19:45) | double_chance: 12 | 88.6% | 1.13 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Fulham v Arsenal (2026-12-30T19:30) | double_chance: X2 | 85.4% | 1.17 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Rangers v Dundee FC (2026-12-30T19:45) | 1x2: home | 82.4% | 1.21 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
-| Manchester United v Sunderland (2026-12-30T19:30) | double_chance: 1X | 82.3% | 1.22 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Dundee United v Celtic (2026-12-30T19:45) | double_chance: X2 | 82.2% | 1.22 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Ipswich Town v Chelsea (2026-12-30T20:15) | double_chance: X2 | 81.0% | 1.23 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| St Johnstone v Hearts (2026-12-30T19:45) | double_chance: X2 | 80.7% | 1.24 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Dundee United v Celtic (2026-12-30T19:45) | double_chance: 12 | 80.4% | 1.24 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Hibernian v St Mirren (2026-12-30T19:45) | double_chance: 1X | 79.3% | 1.26 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Fulham v Arsenal (2026-12-30T19:30) | double_chance: 12 | 78.7% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Manchester United v Sunderland (2026-12-30T19:30) | double_chance: 12 | 78.2% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| St Johnstone v Hearts (2026-12-30T19:45) | double_chance: 12 | 78.2% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Ipswich Town v Chelsea (2026-12-30T20:15) | double_chance: 12 | 77.8% | 1.28 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Coventry City v Brentford (2026-12-30T19:30) | double_chance: X2 | 77.7% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Coventry City v Brentford (2026-12-30T19:30) | double_chance: 12 | 76.3% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Hibernian v St Mirren (2026-12-30T19:45) | double_chance: 12 | 76.2% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Aston Villa v Liverpool (2026-12-30T20:15) | double_chance: 12 | 75.4% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Crystal Palace v Bournemouth (2026-12-30T19:30) | double_chance: 12 | 74.4% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Kilmarnock v Falkirk F.C. (2026-12-30T19:45) | double_chance: 12 | 74.0% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Aberdeen v Motherwell (2026-12-30T19:45) | double_chance: 12 | 73.5% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Newcastle United v Nottingham Forest (2026-12-30T19:30) | double_chance: 12 | 72.9% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Crystal Palace v Bournemouth (2026-12-30T19:30) | double_chance: X2 | 72.9% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Newcastle United v Nottingham Forest (2026-12-30T19:30) | double_chance: 1X | 72.1% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Kilmarnock v Falkirk F.C. (2026-12-30T19:45) | double_chance: 1X | 70.5% | 1.42 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-
-### Why predictions in the window were not bets
-
-ENGINE_STATUS_INELIGIBLE 88 · PRICE_STALE 49 · NO_EXECUTABLE_PRICE 39 · P_BELOW_FLOOR 39 · NET_EV_NOT_POSITIVE 31 · COMMISSION_UNKNOWN 7
+None in the window.
 
 ## 4. Research predictions — not money eligible
 
 _Model probabilities from research engines. Shown for information and to build a prospective record; they are NOT betting recommendations._
 
-| Event | Start | Market | Selection | P | Model fair odds | Model | Status |
-|---|---|---|---|---|---|---|---|
-| Dundee United v Celtic (SC0) | 2026-12-30 | total_corners | over 8.5 | 77.4% | 1.29 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Rangers v Dundee (SC0) | 2026-12-30 | total_corners | over 8.5 | 74.4% | 1.34 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Estoril v Alverca (P1) | 2026-12-30 | total_corners | under 11.5 | 74.4% | 1.34 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Ipswich v Chelsea (E0) | 2026-12-30 | total_corners | under 11.5 | 74.1% | 1.35 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Aberdeen v Motherwell (SC0) | 2026-12-30 | total_corners | over 8.5 | 74.0% | 1.35 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Coventry v Brentford (E0) | 2026-12-30 | total_corners | under 11.5 | 73.9% | 1.35 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Kilmarnock v Falkirk (SC0) | 2026-12-30 | total_corners | over 8.5 | 73.9% | 1.35 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Newcastle v Nott'm Forest (E0) | 2026-12-30 | total_corners | under 11.5 | 73.6% | 1.36 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| St Johnstone v Hearts (SC0) | 2026-12-30 | total_corners | over 8.5 | 71.5% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Hibernian v St Mirren (SC0) | 2026-12-30 | total_corners | over 8.5 | 71.5% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Fulham v Arsenal (E0) | 2026-12-30 | total_corners | under 11.5 | 71.0% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Aston Villa v Liverpool (E0) | 2026-12-30 | total_corners | under 11.5 | 68.5% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Crystal Palace v Bournemouth (E0) | 2026-12-30 | total_corners | under 11.5 | 68.4% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Man United v Sunderland (E0) | 2026-12-30 | total_corners | over 8.5 | 67.8% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Dundee United v Celtic (SC0) | 2026-12-30 | total_corners | over 9.5 | 67.7% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Aston Villa v Liverpool (E0) | 2026-12-30 | total_corners | over 8.5 | 65.8% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Man United v Sunderland (E0) | 2026-12-30 | total_corners | under 11.5 | 65.7% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Crystal Palace v Bournemouth (E0) | 2026-12-30 | total_corners | over 8.5 | 65.5% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Estoril v Alverca (P1) | 2026-12-30 | total_corners | under 10.5 | 64.4% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Rangers v Dundee (SC0) | 2026-12-30 | total_corners | over 9.5 | 64.2% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Ipswich v Chelsea (E0) | 2026-12-30 | total_corners | under 10.5 | 64.1% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Coventry v Brentford (E0) | 2026-12-30 | total_corners | under 10.5 | 63.9% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Newcastle v Nott'm Forest (E0) | 2026-12-30 | total_corners | under 10.5 | 63.4% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Aberdeen v Motherwell (SC0) | 2026-12-30 | total_corners | over 9.5 | 63.4% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Fulham v Arsenal (E0) | 2026-12-30 | total_corners | over 8.5 | 63.3% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Kilmarnock v Falkirk (SC0) | 2026-12-30 | total_corners | over 9.5 | 63.2% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Hibernian v St Mirren (SC0) | 2026-12-30 | total_corners | under 11.5 | 62.0% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| St Johnstone v Hearts (SC0) | 2026-12-30 | total_corners | under 11.5 | 62.0% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Fulham v Arsenal (E0) | 2026-12-30 | total_corners | under 10.5 | 60.8% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Newcastle v Nott'm Forest (E0) | 2026-12-30 | total_corners | over 8.5 | 60.5% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| St Johnstone v Hearts (SC0) | 2026-12-30 | total_corners | over 9.5 | 60.5% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Hibernian v St Mirren (SC0) | 2026-12-30 | total_corners | over 9.5 | 60.5% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Coventry v Brentford (E0) | 2026-12-30 | total_corners | over 8.5 | 60.1% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Ipswich v Chelsea (E0) | 2026-12-30 | total_corners | over 8.5 | 59.9% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Estoril v Alverca (P1) | 2026-12-30 | total_corners | over 8.5 | 59.7% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Aberdeen v Motherwell (SC0) | 2026-12-30 | total_corners | under 11.5 | 59.3% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Kilmarnock v Falkirk (SC0) | 2026-12-30 | total_corners | under 11.5 | 58.9% | 1.70 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Crystal Palace v Bournemouth (E0) | 2026-12-30 | total_corners | under 10.5 | 58.2% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Aston Villa v Liverpool (E0) | 2026-12-30 | total_corners | under 10.5 | 58.1% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Rangers v Dundee (SC0) | 2026-12-30 | total_corners | under 11.5 | 57.3% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Dundee United v Celtic (SC0) | 2026-12-30 | total_corners | over 10.5 | 57.0% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Man United v Sunderland (E0) | 2026-12-30 | total_corners | over 9.5 | 56.6% | 1.77 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Man United v Sunderland (E0) | 2026-12-30 | total_corners | under 10.5 | 54.8% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Dundee United v Celtic (SC0) | 2026-12-30 | total_corners | under 11.5 | 54.1% | 1.85 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Crystal Palace v Bournemouth (E0) | 2026-12-30 | total_corners | over 9.5 | 53.8% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Aston Villa v Liverpool (E0) | 2026-12-30 | total_corners | over 9.5 | 53.8% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Rangers v Dundee (SC0) | 2026-12-30 | total_corners | over 10.5 | 53.4% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Estoril v Alverca (P1) | 2026-12-30 | total_corners | under 9.5 | 52.6% | 1.90 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Ipswich v Chelsea (E0) | 2026-12-30 | total_corners | under 9.5 | 52.3% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Coventry v Brentford (E0) | 2026-12-30 | total_corners | under 9.5 | 52.1% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Aberdeen v Motherwell (SC0) | 2026-12-30 | total_corners | over 10.5 | 52.1% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Kilmarnock v Falkirk (SC0) | 2026-12-30 | total_corners | over 10.5 | 52.0% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Newcastle v Nott'm Forest (E0) | 2026-12-30 | total_corners | under 9.5 | 51.6% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| St Johnstone v Hearts (SC0) | 2026-12-30 | total_corners | under 10.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Fulham v Arsenal (E0) | 2026-12-30 | total_corners | over 9.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Hibernian v St Mirren (SC0) | 2026-12-30 | total_corners | under 10.5 | 50.8% | 1.97 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+None in the window (corners collector lists no covered-league fixtures yet).
