@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2026-12-31T07:16Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2026-12-31T14:49Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 89 · strong (P ≥ 70%): 24 on 13 events · strong by price status: POOR_PAYOUT 1 · PRICE_UNAVAILABLE 23
+Predictions: 89 · strong (P ≥ 70%): 24 on 13 events · strong by price status: PRICE_QUALITY_FAIL 1 · PRICE_UNAVAILABLE 23
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Predictions: 89 · strong (P ≥ 70%): 24 on 13 events · strong by price status
 | 11 | football | Bristol City v West Ham United | 2027-01-01T15:00 | double_chance | 12 | 76.4% | 76.4% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 12 | football | Wrexham AFC v Bolton Wanderers | 2027-01-01T15:00 | double_chance | 1X | 75.6% | 75.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 13 | football | Birmingham City v Portsmouth | 2027-01-01T15:00 | double_chance | 12 | 73.9% | 73.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 14 | football | Middlesbrough v Preston North End | 2027-01-01T15:00 | 1x2 | home | 73.9% | 73.9% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_POOR_PAYOUT |  | 1.31 (betfair) | -4.2% |
+| 14 | football | Middlesbrough v Preston North End | 2027-01-01T15:00 | 1x2 | home | 73.9% | 73.9% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
 | 15 | football | Leeds United v Everton | 2027-01-01T20:00 | double_chance | 12 | 73.6% | 73.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 16 | football | Millwall v Wolverhampton Wanderers | 2027-01-01T12:30 | double_chance | 12 | 73.2% | 73.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 17 | football | Wrexham AFC v Bolton Wanderers | 2027-01-01T15:00 | double_chance | 12 | 73.1% | 73.1% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |

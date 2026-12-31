@@ -1,24 +1,25 @@
 {
  "card_version": "card-v1.2",
- "generated_at": "2026-12-31T07:16:41.620641+00:00",
- "stage_a_generated_at": "2026-12-31T07:16:40.383422+00:00",
+ "generated_at": "2026-12-31T14:49:59.081122+00:00",
+ "stage_a_generated_at": "2026-12-31T14:49:57.784707+00:00",
  "real_money_enabled": false,
  "mode": "PAPER \u2014 unattended prospective validation (real-money betting paused; nothing to place)",
  "summary": {
-  "predictions_in_window": 82,
+  "predictions_in_window": 89,
   "best_predictions_shown": 40,
   "bets": 0,
   "total_stake_gbp": 0.0,
   "exposure_pct_of_bankroll": 0.0,
-  "strong_price_too_low": 22,
+  "strong_price_too_low": 24,
   "research_predictions": 0
  },
  "rejection_reasons": {
-  "ENGINE_STATUS_INELIGIBLE": 82,
-  "NO_EXECUTABLE_PRICE": 36,
-  "P_BELOW_FLOOR": 36,
-  "NET_EV_NOT_POSITIVE": 33,
-  "COMMISSION_UNKNOWN": 8
+  "ENGINE_STATUS_INELIGIBLE": 89,
+  "PRICE_STALE": 50,
+  "NO_EXECUTABLE_PRICE": 39,
+  "P_BELOW_FLOOR": 39,
+  "NET_EV_NOT_POSITIVE": 34,
+  "COMMISSION_UNKNOWN": 11
  },
  "best_predictions": [
   {
@@ -47,7 +48,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -76,7 +77,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -105,7 +106,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -134,7 +135,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -163,7 +164,36 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
+   "min_bookmaker_odds": 1.33
+  },
+  {
+   "prediction_id": "4868a3bd6148413b",
+   "sport": "football",
+   "competition": "Premier League",
+   "event_key": "football|Premier League|Leeds United v Everton|2027-01-01T20:00:00+00:00",
+   "event_name": "Leeds United v Everton",
+   "event_start": "2027-01-01T20:00:00+00:00",
+   "market": "double_chance",
+   "selection": "1X",
+   "probability": 0.790677,
+   "band": "70%+",
+   "sigma": 0.003828,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_double_chance.derived_1x2",
+   "fair_odds": 1.26,
+   "price_status": "PRICE_UNAVAILABLE",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
+   "decision": "REJECT",
+   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "",
+   "decision_source": "",
+   "decision_net_ev": "",
+   "price_observed_at": "",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -192,7 +222,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -221,7 +251,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -250,7 +280,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -279,7 +309,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.34
   },
   {
@@ -308,7 +338,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.34
   },
   {
@@ -337,7 +367,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.35
   },
   {
@@ -366,7 +396,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.38
   },
   {
@@ -384,18 +414,47 @@
    "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
    "engine_id": "football_1x2.market_consensus",
    "fair_odds": 1.35,
-   "price_status": "POOR_PAYOUT",
-   "best_odds": 1.31,
-   "best_source": "betfair",
-   "best_net_ev": -0.041871,
+   "price_status": "PRICE_QUALITY_FAIL",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.31",
    "decision_source": "betfair",
    "decision_net_ev": "-0.04187148095312393",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
+   "min_bookmaker_odds": 1.39
+  },
+  {
+   "prediction_id": "c663807220bec687",
+   "sport": "football",
+   "competition": "Premier League",
+   "event_key": "football|Premier League|Leeds United v Everton|2027-01-01T20:00:00+00:00",
+   "event_name": "Leeds United v Everton",
+   "event_start": "2027-01-01T20:00:00+00:00",
+   "market": "double_chance",
+   "selection": "12",
+   "probability": 0.73562,
+   "band": "70%+",
+   "sigma": 0.003828,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_double_chance.derived_1x2",
+   "fair_odds": 1.36,
+   "price_status": "PRICE_UNAVAILABLE",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
+   "decision": "REJECT",
+   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "",
+   "decision_source": "",
+   "decision_net_ev": "",
+   "price_observed_at": "",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.39
   },
   {
@@ -424,7 +483,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.4
   },
   {
@@ -453,7 +512,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.4
   },
   {
@@ -482,7 +541,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.4
   },
   {
@@ -511,7 +570,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.41
   },
   {
@@ -540,7 +599,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.41
   },
   {
@@ -569,7 +628,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.42
   },
   {
@@ -598,7 +657,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.43
   },
   {
@@ -627,7 +686,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.44
   },
   {
@@ -656,7 +715,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.44
   },
   {
@@ -685,7 +744,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.48
   },
   {
@@ -714,7 +773,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.5
   },
   {
@@ -743,7 +802,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.53
   },
   {
@@ -761,18 +820,18 @@
    "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
    "engine_id": "football_1x2.market_consensus",
    "fair_odds": 1.65,
-   "price_status": "POOR_PAYOUT",
-   "best_odds": 1.59,
-   "best_source": "betfair",
-   "best_net_ev": -0.055694,
+   "price_status": "PRICE_QUALITY_FAIL",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.59",
    "decision_source": "betfair",
    "decision_net_ev": "-0.05569412875992569",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.69
   },
   {
@@ -801,7 +860,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.7
   },
   {
@@ -830,7 +889,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.73
   },
   {
@@ -859,7 +918,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.75
   },
   {
@@ -888,7 +947,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.78
   },
   {
@@ -906,18 +965,18 @@
    "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
    "engine_id": "football_1x2.market_consensus",
    "fair_odds": 1.74,
-   "price_status": "POOR_PAYOUT",
-   "best_odds": 1.67,
-   "best_source": "betfair",
-   "best_net_ev": -0.060832,
+   "price_status": "PRICE_QUALITY_FAIL",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.67",
    "decision_source": "betfair",
    "decision_net_ev": "-0.06083213773314211",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.78
   },
   {
@@ -940,13 +999,13 @@
    "best_source": "",
    "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "COMMISSION_UNKNOWN|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|COMMISSION_UNKNOWN|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.69",
    "decision_source": "matchbook",
    "decision_net_ev": "",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.79
   },
   {
@@ -964,18 +1023,18 @@
    "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
    "engine_id": "football_1x2.market_consensus",
    "fair_odds": 1.77,
-   "price_status": "POOR_PAYOUT",
-   "best_odds": 1.7,
-   "best_source": "smarkets",
-   "best_net_ev": -0.050539,
+   "price_status": "PRICE_QUALITY_FAIL",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.7",
    "decision_source": "smarkets",
    "decision_net_ev": "-0.050539083650203154",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.81
   },
   {
@@ -993,18 +1052,18 @@
    "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
    "engine_id": "football_ou25.market",
    "fair_odds": 1.8,
-   "price_status": "POOR_PAYOUT",
-   "best_odds": 1.73,
-   "best_source": "leovegas",
-   "best_net_ev": -0.03634,
+   "price_status": "PRICE_QUALITY_FAIL",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.73",
    "decision_source": "leovegas",
    "decision_net_ev": "-0.03633952254641898",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.84
   },
   {
@@ -1033,7 +1092,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.88
   },
   {
@@ -1056,13 +1115,13 @@
    "best_source": "",
    "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "COMMISSION_UNKNOWN|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|COMMISSION_UNKNOWN|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.81",
    "decision_source": "matchbook",
    "decision_net_ev": "",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.9
   },
   {
@@ -1085,101 +1144,43 @@
    "best_source": "",
    "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "COMMISSION_UNKNOWN|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|COMMISSION_UNKNOWN|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.81",
    "decision_source": "matchbook",
    "decision_net_ev": "",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.9
   },
   {
-   "prediction_id": "16626ae2a1b00419",
+   "prediction_id": "bb0088c1df03fe81",
    "sport": "football",
-   "competition": "Championship",
-   "event_key": "football|Championship|Birmingham City v Portsmouth|2027-01-01T15:00:00+00:00",
-   "event_name": "Birmingham City v Portsmouth",
-   "event_start": "2027-01-01T15:00:00+00:00",
-   "market": "1x2",
-   "selection": "home",
-   "probability": 0.527393,
-   "band": "50%+",
-   "sigma": 0.012567,
-   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
-   "engine_id": "football_1x2.market_consensus",
-   "fair_odds": 1.9,
-   "price_status": "POOR_PAYOUT",
-   "best_odds": 1.82,
-   "best_source": "betfair",
-   "best_net_ev": -0.062563,
-   "decision": "REJECT",
-   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "1.82",
-   "decision_source": "betfair",
-   "decision_net_ev": "-0.06256287425149692",
-   "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
-   "min_bookmaker_odds": 1.94
-  },
-  {
-   "prediction_id": "e24ae64463abe1e2",
-   "sport": "football",
-   "competition": "Championship",
-   "event_key": "football|Championship|Watford v Queens Park Rangers|2027-01-01T15:00:00+00:00",
-   "event_name": "Watford v Queens Park Rangers",
-   "event_start": "2027-01-01T15:00:00+00:00",
+   "competition": "Premier League",
+   "event_key": "football|Premier League|Leeds United v Everton|2027-01-01T20:00:00+00:00",
+   "event_name": "Leeds United v Everton",
+   "event_start": "2027-01-01T20:00:00+00:00",
    "market": "over_under_2_5",
-   "selection": "over",
-   "probability": 0.526724,
+   "selection": "under",
+   "probability": 0.527851,
    "band": "50%+",
    "sigma": null,
    "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
    "engine_id": "football_ou25.market",
-   "fair_odds": 1.9,
+   "fair_odds": 1.89,
    "price_status": "PRICE_QUALITY_FAIL",
    "best_odds": null,
    "best_source": "",
    "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "COMMISSION_UNKNOWN|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "1.83",
-   "decision_source": "matchbook",
-   "decision_net_ev": "",
+   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "1.81",
+   "decision_source": "grosvenor",
+   "decision_net_ev": "-0.04458885941644558",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.94
-  },
-  {
-   "prediction_id": "8bd412b41a18aeb8",
-   "sport": "football",
-   "competition": "Championship",
-   "event_key": "football|Championship|Millwall v Wolverhampton Wanderers|2027-01-01T12:30:00+00:00",
-   "event_name": "Millwall v Wolverhampton Wanderers",
-   "event_start": "2027-01-01T12:30:00+00:00",
-   "market": "over_under_2_5",
-   "selection": "over",
-   "probability": 0.524087,
-   "band": "50%+",
-   "sigma": null,
-   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
-   "engine_id": "football_ou25.market",
-   "fair_odds": 1.91,
-   "price_status": "PRICE_QUALITY_FAIL",
-   "best_odds": null,
-   "best_source": "",
-   "best_net_ev": null,
-   "decision": "REJECT",
-   "decision_reasons": "COMMISSION_UNKNOWN|ENGINE_STATUS_INELIGIBLE",
-   "decision_odds": "1.86",
-   "decision_source": "matchbook",
-   "decision_net_ev": "",
-   "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
-   "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
-   "min_bookmaker_odds": 1.95
   }
  ],
  "best_bets": [],
@@ -1211,7 +1212,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1240,7 +1241,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1269,7 +1270,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1298,7 +1299,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1327,7 +1328,36 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
+   "min_bookmaker_odds": 1.33
+  },
+  {
+   "prediction_id": "4868a3bd6148413b",
+   "sport": "football",
+   "competition": "Premier League",
+   "event_key": "football|Premier League|Leeds United v Everton|2027-01-01T20:00:00+00:00",
+   "event_name": "Leeds United v Everton",
+   "event_start": "2027-01-01T20:00:00+00:00",
+   "market": "double_chance",
+   "selection": "1X",
+   "probability": 0.790677,
+   "band": "70%+",
+   "sigma": 0.003828,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_double_chance.derived_1x2",
+   "fair_odds": 1.26,
+   "price_status": "PRICE_UNAVAILABLE",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
+   "decision": "REJECT",
+   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "",
+   "decision_source": "",
+   "decision_net_ev": "",
+   "price_observed_at": "",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1356,7 +1386,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1385,7 +1415,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1414,7 +1444,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.33
   },
   {
@@ -1443,7 +1473,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.34
   },
   {
@@ -1472,7 +1502,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.34
   },
   {
@@ -1501,7 +1531,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.35
   },
   {
@@ -1530,7 +1560,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.38
   },
   {
@@ -1548,18 +1578,47 @@
    "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
    "engine_id": "football_1x2.market_consensus",
    "fair_odds": 1.35,
-   "price_status": "POOR_PAYOUT",
-   "best_odds": 1.31,
-   "best_source": "betfair",
-   "best_net_ev": -0.041871,
+   "price_status": "PRICE_QUALITY_FAIL",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
    "decision": "REJECT",
-   "decision_reasons": "NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
+   "decision_reasons": "PRICE_STALE|NET_EV_NOT_POSITIVE|ENGINE_STATUS_INELIGIBLE",
    "decision_odds": "1.31",
    "decision_source": "betfair",
    "decision_net_ev": "-0.04187148095312393",
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
+   "min_bookmaker_odds": 1.39
+  },
+  {
+   "prediction_id": "c663807220bec687",
+   "sport": "football",
+   "competition": "Premier League",
+   "event_key": "football|Premier League|Leeds United v Everton|2027-01-01T20:00:00+00:00",
+   "event_name": "Leeds United v Everton",
+   "event_start": "2027-01-01T20:00:00+00:00",
+   "market": "double_chance",
+   "selection": "12",
+   "probability": 0.73562,
+   "band": "70%+",
+   "sigma": 0.003828,
+   "evidence": "PROSPECTIVE_SHADOW_LEAGUE",
+   "engine_id": "football_double_chance.derived_1x2",
+   "fair_odds": 1.36,
+   "price_status": "PRICE_UNAVAILABLE",
+   "best_odds": null,
+   "best_source": "",
+   "best_net_ev": null,
+   "decision": "REJECT",
+   "decision_reasons": "NO_EXECUTABLE_PRICE|ENGINE_STATUS_INELIGIBLE",
+   "decision_odds": "",
+   "decision_source": "",
+   "decision_net_ev": "",
+   "price_observed_at": "",
+   "engine_version": "1",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.39
   },
   {
@@ -1588,7 +1647,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.4
   },
   {
@@ -1617,7 +1676,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.4
   },
   {
@@ -1646,7 +1705,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.4
   },
   {
@@ -1675,7 +1734,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.41
   },
   {
@@ -1704,7 +1763,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.41
   },
   {
@@ -1733,7 +1792,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.42
   },
   {
@@ -1762,7 +1821,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.43
   },
   {
@@ -1791,7 +1850,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.44
   },
   {
@@ -1820,7 +1879,7 @@
    "decision_net_ev": "",
    "price_observed_at": "",
    "engine_version": "1",
-   "decision_evaluated_at": "2026-12-31T07:16:41.036350+00:00",
+   "decision_evaluated_at": "2026-12-31T14:49:58.456099+00:00",
    "min_bookmaker_odds": 1.44
   }
  ],
