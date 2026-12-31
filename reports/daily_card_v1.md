@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2026-12-31T02:54Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2026-12-31T07:16Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 0 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 0 · research predictions: 0
+Predictions in the next window: 82 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 22 · research predictions: 0
 
 ## 1. Best predictions today
 
@@ -10,7 +10,46 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | Band | σ | Evidence | Fair odds | Best price | Bet? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| — | | no predictions in the window | | | | | | | | | | |
+| 1 | football | Middlesbrough v Preston North End | 2027-01-01T15:00 | double_chance | 1X | 89.8% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.11 | no price | no |
+| 2 | football | Middlesbrough v Preston North End | 2027-01-01T15:00 | double_chance | 12 | 84.0% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.19 | no price | no |
+| 3 | football | Swansea City v Charlton Athletic | 2027-01-01T15:00 | double_chance | 1X | 82.9% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.21 | no price | no |
+| 4 | football | Bristol City v West Ham United | 2027-01-01T15:00 | double_chance | X2 | 81.0% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | no price | no |
+| 5 | football | Norwich City v Lincoln City | 2027-01-01T15:00 | double_chance | 1X | 79.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.25 | no price | no |
+| 6 | football | Birmingham City v Portsmouth | 2027-01-01T15:00 | double_chance | 1X | 78.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 7 | football | Swansea City v Charlton Athletic | 2027-01-01T15:00 | double_chance | 12 | 77.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
+| 8 | football | Southampton v Cardiff City | 2027-01-01T15:00 | double_chance | 12 | 76.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.30 | no price | no |
+| 9 | football | Norwich City v Lincoln City | 2027-01-01T15:00 | double_chance | 12 | 76.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 10 | football | Bristol City v West Ham United | 2027-01-01T15:00 | double_chance | 12 | 76.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 11 | football | Wrexham AFC v Bolton Wanderers | 2027-01-01T15:00 | double_chance | 1X | 75.6% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
+| 12 | football | Birmingham City v Portsmouth | 2027-01-01T15:00 | double_chance | 12 | 73.9% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | no price | no |
+| 13 | football | Middlesbrough v Preston North End | 2027-01-01T15:00 | 1x2 | home | 73.9% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.35 | 1.31 (betfair) | no |
+| 14 | football | Millwall v Wolverhampton Wanderers | 2027-01-01T12:30 | double_chance | 12 | 73.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 15 | football | Wrexham AFC v Bolton Wanderers | 2027-01-01T15:00 | double_chance | 12 | 73.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 16 | football | Watford v Queens Park Rangers | 2027-01-01T15:00 | double_chance | 12 | 73.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 17 | football | Derby County v Blackburn Rovers | 2027-01-01T15:00 | double_chance | 12 | 72.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.37 | no price | no |
+| 18 | football | Millwall v Wolverhampton Wanderers | 2027-01-01T12:30 | double_chance | X2 | 72.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
+| 19 | football | Burnley v Sheffield United | 2027-01-01T17:30 | double_chance | 12 | 72.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.38 | no price | no |
+| 20 | football | West Bromwich Albion v Stoke City | 2027-01-01T15:00 | double_chance | 12 | 71.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.40 | no price | no |
+| 21 | football | West Bromwich Albion v Stoke City | 2027-01-01T15:00 | double_chance | 1X | 71.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.41 | no price | no |
+| 22 | football | Southampton v Cardiff City | 2027-01-01T15:00 | double_chance | 1X | 71.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.41 | no price | no |
+| 23 | football | Burnley v Sheffield United | 2027-01-01T17:30 | double_chance | X2 | 69.3% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.44 | no price | no |
+| 24 | football | Derby County v Blackburn Rovers | 2027-01-01T15:00 | double_chance | 1X | 68.2% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.47 | no price | no |
+| 25 | football | Watford v Queens Park Rangers | 2027-01-01T15:00 | double_chance | X2 | 66.8% | 60%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.50 | no price | no |
+| 26 | football | Swansea City v Charlton Athletic | 2027-01-01T15:00 | 1x2 | home | 60.7% | 60%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.65 | 1.59 (betfair) | no |
+| 27 | football | Watford v Queens Park Rangers | 2027-01-01T15:00 | double_chance | 1X | 60.2% | 60%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.66 | no price | no |
+| 28 | football | Derby County v Blackburn Rovers | 2027-01-01T15:00 | double_chance | X2 | 59.1% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.69 | no price | no |
+| 29 | football | Burnley v Sheffield United | 2027-01-01T17:30 | double_chance | 1X | 58.5% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.71 | no price | no |
+| 30 | football | West Bromwich Albion v Stoke City | 2027-01-01T15:00 | double_chance | X2 | 57.4% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.74 | no price | no |
+| 31 | football | Bristol City v West Ham United | 2027-01-01T15:00 | 1x2 | away | 57.4% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.74 | 1.67 (betfair) | no |
+| 32 | football | Swansea City v Charlton Athletic | 2027-01-01T15:00 | over_under_2_5 | over | 57.3% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.75 | price not usable (stale/wide/unknown commission) | no |
+| 33 | football | Norwich City v Lincoln City | 2027-01-01T15:00 | 1x2 | home | 56.5% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.77 | 1.70 (smarkets) | no |
+| 34 | football | Norwich City v Lincoln City | 2027-01-01T15:00 | over_under_2_5 | over | 55.7% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.80 | 1.73 (leovegas) | no |
+| 35 | football | Millwall v Wolverhampton Wanderers | 2027-01-01T12:30 | double_chance | 1X | 54.4% | 50%+ | 0.8% | PROSPECTIVE_SHADOW_LEAGUE | 1.84 | no price | no |
+| 36 | football | Bristol City v West Ham United | 2027-01-01T15:00 | over_under_2_5 | over | 53.9% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.85 | price not usable (stale/wide/unknown commission) | no |
+| 37 | football | West Bromwich Albion v Stoke City | 2027-01-01T15:00 | over_under_2_5 | under | 53.7% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.86 | price not usable (stale/wide/unknown commission) | no |
+| 38 | football | Birmingham City v Portsmouth | 2027-01-01T15:00 | 1x2 | home | 52.7% | 50%+ | 1.3% | PROSPECTIVE_SHADOW_LEAGUE | 1.90 | 1.82 (betfair) | no |
+| 39 | football | Watford v Queens Park Rangers | 2027-01-01T15:00 | over_under_2_5 | over | 52.7% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.90 | price not usable (stale/wide/unknown commission) | no |
+| 40 | football | Millwall v Wolverhampton Wanderers | 2027-01-01T12:30 | over_under_2_5 | over | 52.4% | 50%+ | — | PROSPECTIVE_SHADOW_LEAGUE | 1.91 | price not usable (stale/wide/unknown commission) | no |
 
 ## 2. Qualified paper bets (simulated stakes, recorded automatically)
 
@@ -24,7 +63,34 @@ No Big Card today — it needs at least 3 qualifying legs on different events. N
 
 _Not qualified: the price is below fair after costs. Never rescued with other prices — that would bias the record._
 
-None in the window.
+| Event | Selection | P | Fair odds | Best clean price | Why no bet |
+|---|---|---|---|---|---|
+| Middlesbrough v Preston North End (2027-01-01T15:00) | double_chance: 1X | 89.8% | 1.11 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Middlesbrough v Preston North End (2027-01-01T15:00) | double_chance: 12 | 84.0% | 1.19 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Swansea City v Charlton Athletic (2027-01-01T15:00) | double_chance: 1X | 82.9% | 1.21 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Bristol City v West Ham United (2027-01-01T15:00) | double_chance: X2 | 81.0% | 1.23 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Norwich City v Lincoln City (2027-01-01T15:00) | double_chance: 1X | 79.9% | 1.25 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Birmingham City v Portsmouth (2027-01-01T15:00) | double_chance: 1X | 78.8% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Swansea City v Charlton Athletic (2027-01-01T15:00) | double_chance: 12 | 77.8% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Southampton v Cardiff City (2027-01-01T15:00) | double_chance: 12 | 76.7% | 1.30 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Norwich City v Lincoln City (2027-01-01T15:00) | double_chance: 12 | 76.6% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Bristol City v West Ham United (2027-01-01T15:00) | double_chance: 12 | 76.4% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Wrexham AFC v Bolton Wanderers (2027-01-01T15:00) | double_chance: 1X | 75.6% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Birmingham City v Portsmouth (2027-01-01T15:00) | double_chance: 12 | 73.9% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Middlesbrough v Preston North End (2027-01-01T15:00) | 1x2: home | 73.9% | 1.35 | 1.31 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
+| Millwall v Wolverhampton Wanderers (2027-01-01T12:30) | double_chance: 12 | 73.2% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Wrexham AFC v Bolton Wanderers (2027-01-01T15:00) | double_chance: 12 | 73.1% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Watford v Queens Park Rangers (2027-01-01T15:00) | double_chance: 12 | 73.1% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Derby County v Blackburn Rovers (2027-01-01T15:00) | double_chance: 12 | 72.7% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Millwall v Wolverhampton Wanderers (2027-01-01T12:30) | double_chance: X2 | 72.4% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Burnley v Sheffield United (2027-01-01T17:30) | double_chance: 12 | 72.3% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| West Bromwich Albion v Stoke City (2027-01-01T15:00) | double_chance: 12 | 71.4% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| West Bromwich Albion v Stoke City (2027-01-01T15:00) | double_chance: 1X | 71.1% | 1.41 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Southampton v Cardiff City (2027-01-01T15:00) | double_chance: 1X | 71.0% | 1.41 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+
+### Why predictions in the window were not bets
+
+ENGINE_STATUS_INELIGIBLE 82 · NO_EXECUTABLE_PRICE 36 · P_BELOW_FLOOR 36 · NET_EV_NOT_POSITIVE 33 · COMMISSION_UNKNOWN 8
 
 ## 4. Research predictions — not money eligible
 

@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-31T02:54:15.182697+00:00",
+ "generated_at": "2026-12-31T07:16:41.036350+00:00",
  "product": "BET-SELECTION V2 (PAPER research; not a betting card)",
  "rule_version": "bsv2-4",
  "real_money_enabled": false,
  "multis_enabled": false,
  "funnel": {
-  "runs": 292,
+  "runs": 293,
   "totals_over_runs": {
-   "events_scanned": 8364,
-   "valid_predictions": 33873,
-   "high_p_candidates": 9520,
-   "priced_candidates": 16907,
+   "events_scanned": 8377,
+   "valid_predictions": 33962,
+   "high_p_candidates": 9544,
+   "priced_candidates": 16946,
    "PAPER_BET": 23,
    "MULTI_RESEARCH_ELIGIBLE": 259,
    "WATCH": 82,
-   "REJECT": 33913,
+   "REJECT": 34002,
    "paper_bets_added": 13,
    "money_card_qualified": 18
   },
   "note": "per-run counts summed; a prediction re-evaluated in several runs is counted in each run",
-  "days_evaluated": 93,
+  "days_evaluated": 94,
   "no_bet_days": [
    "2026-09-30",
    "2026-10-01",
@@ -109,7 +109,8 @@
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "bet_days": {
    "2026-09-29": 10,
@@ -119,37 +120,36 @@
   }
  },
  "latest_run": {
-  "run_at": "2026-12-30T16:16:43.797734+00:00",
+  "run_at": "2026-12-31T07:16:41.036350+00:00",
   "trigger": "workflow_dispatch",
   "rule_version": "bsv2-4",
   "events_scanned": "13",
-  "valid_predictions": "88",
-  "high_p_candidates": "25",
-  "priced_candidates": "42",
+  "valid_predictions": "89",
+  "high_p_candidates": "24",
+  "priced_candidates": "39",
   "PAPER_BET": "0",
   "MULTI_RESEARCH_ELIGIBLE": "0",
   "WATCH": "0",
-  "REJECT": "88",
+  "REJECT": "89",
   "paper_bets_added": "0",
-  "snapshots_added": "0",
+  "snapshots_added": "50",
   "money_card_qualified": "0",
-  "football_fixtures_on_card": "29"
+  "football_fixtures_on_card": "31"
  },
  "latest_decisions": {
   "decisions": {
-   "REJECT": 88
+   "REJECT": 89
   },
   "reason_counts": {
-   "ENGINE_STATUS_INELIGIBLE": 88,
-   "PRICE_STALE": 49,
+   "ENGINE_STATUS_INELIGIBLE": 89,
    "P_BELOW_FLOOR": 39,
    "NO_EXECUTABLE_PRICE": 39,
-   "NET_EV_NOT_POSITIVE": 31,
-   "COMMISSION_UNKNOWN": 7
+   "NET_EV_NOT_POSITIVE": 34,
+   "COMMISSION_UNKNOWN": 11
   },
   "by_sport": {
    "football": {
-    "REJECT": 88
+    "REJECT": 89
    }
   },
   "by_engine": {
@@ -160,7 +160,7 @@
     "REJECT": 39
    },
    "football_ou25.market": {
-    "REJECT": 10
+    "REJECT": 11
    }
   }
  },

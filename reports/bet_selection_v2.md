@@ -4,60 +4,60 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2026-12-30T16:16Z · events scanned 13 · valid predictions 88 · high-P (≥70%) 25 · priced 42 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 88 · new paper bets 0 · Money Card qualified 0
+Run 2026-12-31T07:16Z · events scanned 13 · valid predictions 89 · high-P (≥70%) 24 · priced 39 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 89 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 88 · PRICE_STALE 49 · P_BELOW_FLOOR 39 · NO_EXECUTABLE_PRICE 39 · NET_EV_NOT_POSITIVE 31 · COMMISSION_UNKNOWN 7
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 89 · P_BELOW_FLOOR 39 · NO_EXECUTABLE_PRICE 39 · NET_EV_NOT_POSITIVE 34 · COMMISSION_UNKNOWN 11
 
 ## Candidates (latest run, best price per prediction)
 
 | Event | Start | Sel | P | Fair | Odds (source) | Break-even | Net EV | Decision |
 |---|---|---|---|---|---|---|---|---|
-| Rangers v Dundee FC | 2026-12-30T19:45 | 1X | 93.8% | 1.07 | — | — | — | REJECT |
-| Rangers v Dundee FC | 2026-12-30T19:45 | 12 | 88.6% | 1.13 | — | — | — | REJECT |
-| Fulham v Arsenal | 2026-12-30T19:30 | X2 | 85.4% | 1.17 | — | — | — | REJECT |
-| Rangers v Dundee FC | 2026-12-30T19:45 | home | 82.9% | 1.21 | 1.16 (smarkets) | 86.4% | -4.1% | REJECT |
-| Manchester United v Sunderland | 2026-12-30T19:30 | 1X | 82.3% | 1.22 | — | — | — | REJECT |
-| Dundee United v Celtic | 2026-12-30T19:45 | X2 | 82.2% | 1.22 | — | — | — | REJECT |
-| Ipswich Town v Chelsea | 2026-12-30T20:15 | X2 | 81.0% | 1.23 | — | — | — | REJECT |
-| St Johnstone v Hearts | 2026-12-30T19:45 | X2 | 80.7% | 1.24 | — | — | — | REJECT |
-| Dundee United v Celtic | 2026-12-30T19:45 | 12 | 80.4% | 1.24 | — | — | — | REJECT |
-| Hibernian v St Mirren | 2026-12-30T19:45 | 1X | 79.3% | 1.26 | — | — | — | REJECT |
-| Fulham v Arsenal | 2026-12-30T19:30 | 12 | 78.7% | 1.27 | — | — | — | REJECT |
-| Manchester United v Sunderland | 2026-12-30T19:30 | 12 | 78.2% | 1.28 | — | — | — | REJECT |
-| St Johnstone v Hearts | 2026-12-30T19:45 | 12 | 78.2% | 1.28 | — | — | — | REJECT |
-| Ipswich Town v Chelsea | 2026-12-30T20:15 | 12 | 77.8% | 1.28 | — | — | — | REJECT |
-| Coventry City v Brentford | 2026-12-30T19:30 | X2 | 77.7% | 1.29 | — | — | — | REJECT |
-| Coventry City v Brentford | 2026-12-30T19:30 | 12 | 76.3% | 1.31 | — | — | — | REJECT |
-| Hibernian v St Mirren | 2026-12-30T19:45 | 12 | 76.2% | 1.31 | — | — | — | REJECT |
-| Aston Villa v Liverpool | 2026-12-30T20:15 | 12 | 75.4% | 1.33 | — | — | — | REJECT |
-| Crystal Palace v Bournemouth | 2026-12-30T19:30 | 12 | 74.4% | 1.34 | — | — | — | REJECT |
-| Kilmarnock v Falkirk F.C. | 2026-12-30T19:45 | 12 | 74.0% | 1.35 | — | — | — | REJECT |
-| Aberdeen v Motherwell | 2026-12-30T19:45 | 12 | 73.5% | 1.36 | — | — | — | REJECT |
-| Newcastle United v Nottingham Forest | 2026-12-30T19:30 | 12 | 72.9% | 1.37 | — | — | — | REJECT |
-| Crystal Palace v Bournemouth | 2026-12-30T19:30 | X2 | 72.9% | 1.37 | — | — | — | REJECT |
-| Newcastle United v Nottingham Forest | 2026-12-30T19:30 | 1X | 72.1% | 1.39 | — | — | — | REJECT |
-| Kilmarnock v Falkirk F.C. | 2026-12-30T19:45 | 1X | 70.5% | 1.42 | — | — | — | REJECT |
-| Aberdeen v Motherwell | 2026-12-30T19:45 | 1X | 68.8% | 1.45 | — | — | — | REJECT |
-| Dundee United v Celtic | 2026-12-30T19:45 | away | 62.9% | 1.59 | 1.55 (betfair) | 65.7% | -4.3% | REJECT |
-| Aston Villa v Liverpool | 2026-12-30T20:15 | X2 | 62.8% | 1.59 | — | — | — | REJECT |
-| Fulham v Arsenal | 2026-12-30T19:30 | away | 62.2% | 1.61 | 1.56 (smarkets) | 64.6% | -3.6% | REJECT |
-| Aston Villa v Liverpool | 2026-12-30T20:15 | 1X | 61.8% | 1.62 | — | — | — | REJECT |
-| St Johnstone v Hearts | 2026-12-30T19:45 | over | 61.7% | 1.62 | 1.51 (grosvenor) | 66.2% | -6.9% | REJECT |
-| Coventry City v Brentford | 2026-12-30T19:30 | over | 59.3% | 1.69 | 1.60 (grosvenor) | 62.5% | -5.1% | REJECT |
-| Manchester United v Sunderland | 2026-12-30T19:30 | home | 59.2% | 1.69 | 1.62 (unibet (uk)) | 61.7% | -4.1% | REJECT |
-| St Johnstone v Hearts | 2026-12-30T19:45 | away | 58.4% | 1.71 | 1.65 (smarkets) | 61.1% | -4.3% | REJECT |
-| Kilmarnock v Falkirk F.C. | 2026-12-30T19:45 | over | 57.8% | 1.73 | 1.70 (matchbook) | — | — | REJECT |
-| Aberdeen v Motherwell | 2026-12-30T19:45 | X2 | 57.7% | 1.73 | — | — | — | REJECT |
-| Ipswich Town v Chelsea | 2026-12-30T20:15 | away | 56.8% | 1.76 | 1.71 (smarkets) | 59.0% | -3.6% | REJECT |
-| Hibernian v St Mirren | 2026-12-30T19:45 | over | 56.1% | 1.78 | 1.75 (matchbook) | — | — | REJECT |
-| Manchester United v Sunderland | 2026-12-30T19:30 | over | 55.6% | 1.80 | 1.79 (matchbook) | — | — | REJECT |
-| Kilmarnock v Falkirk F.C. | 2026-12-30T19:45 | X2 | 55.6% | 1.80 | — | — | — | REJECT |
+| Middlesbrough v Preston North End | 2027-01-01T15:00 | 1X | 89.8% | 1.11 | — | — | — | REJECT |
+| Middlesbrough v Preston North End | 2027-01-01T15:00 | 12 | 84.0% | 1.19 | — | — | — | REJECT |
+| Swansea City v Charlton Athletic | 2027-01-01T15:00 | 1X | 82.9% | 1.21 | — | — | — | REJECT |
+| Bristol City v West Ham United | 2027-01-01T15:00 | X2 | 81.0% | 1.23 | — | — | — | REJECT |
+| Norwich City v Lincoln City | 2027-01-01T15:00 | 1X | 79.9% | 1.25 | — | — | — | REJECT |
+| Leeds United v Everton | 2027-01-01T20:00 | 1X | 79.1% | 1.26 | — | — | — | REJECT |
+| Birmingham City v Portsmouth | 2027-01-01T15:00 | 1X | 78.8% | 1.27 | — | — | — | REJECT |
+| Swansea City v Charlton Athletic | 2027-01-01T15:00 | 12 | 77.8% | 1.29 | — | — | — | REJECT |
+| Southampton v Cardiff City | 2027-01-01T15:00 | 12 | 76.7% | 1.30 | — | — | — | REJECT |
+| Norwich City v Lincoln City | 2027-01-01T15:00 | 12 | 76.6% | 1.31 | — | — | — | REJECT |
+| Bristol City v West Ham United | 2027-01-01T15:00 | 12 | 76.4% | 1.31 | — | — | — | REJECT |
+| Wrexham AFC v Bolton Wanderers | 2027-01-01T15:00 | 1X | 75.6% | 1.32 | — | — | — | REJECT |
+| Middlesbrough v Preston North End | 2027-01-01T15:00 | home | 74.0% | 1.35 | 1.31 (betfair) | 77.2% | -4.2% | REJECT |
+| Birmingham City v Portsmouth | 2027-01-01T15:00 | 12 | 73.9% | 1.35 | — | — | — | REJECT |
+| Leeds United v Everton | 2027-01-01T20:00 | 12 | 73.6% | 1.36 | — | — | — | REJECT |
+| Millwall v Wolverhampton Wanderers | 2027-01-01T12:30 | 12 | 73.2% | 1.37 | — | — | — | REJECT |
+| Wrexham AFC v Bolton Wanderers | 2027-01-01T15:00 | 12 | 73.1% | 1.37 | — | — | — | REJECT |
+| Watford v Queens Park Rangers | 2027-01-01T15:00 | 12 | 73.1% | 1.37 | — | — | — | REJECT |
+| Derby County v Blackburn Rovers | 2027-01-01T15:00 | 12 | 72.7% | 1.37 | — | — | — | REJECT |
+| Millwall v Wolverhampton Wanderers | 2027-01-01T12:30 | X2 | 72.4% | 1.38 | — | — | — | REJECT |
+| Burnley v Sheffield United | 2027-01-01T17:30 | 12 | 72.3% | 1.38 | — | — | — | REJECT |
+| West Bromwich Albion v Stoke City | 2027-01-01T15:00 | 12 | 71.4% | 1.40 | — | — | — | REJECT |
+| West Bromwich Albion v Stoke City | 2027-01-01T15:00 | 1X | 71.1% | 1.41 | — | — | — | REJECT |
+| Southampton v Cardiff City | 2027-01-01T15:00 | 1X | 71.0% | 1.41 | — | — | — | REJECT |
+| Burnley v Sheffield United | 2027-01-01T17:30 | X2 | 69.3% | 1.44 | — | — | — | REJECT |
+| Derby County v Blackburn Rovers | 2027-01-01T15:00 | 1X | 68.2% | 1.47 | — | — | — | REJECT |
+| Watford v Queens Park Rangers | 2027-01-01T15:00 | X2 | 66.8% | 1.50 | — | — | — | REJECT |
+| Swansea City v Charlton Athletic | 2027-01-01T15:00 | home | 60.5% | 1.65 | 1.59 (betfair) | 64.1% | -5.6% | REJECT |
+| Watford v Queens Park Rangers | 2027-01-01T15:00 | 1X | 60.2% | 1.66 | — | — | — | REJECT |
+| Derby County v Blackburn Rovers | 2027-01-01T15:00 | X2 | 59.1% | 1.69 | — | — | — | REJECT |
+| Burnley v Sheffield United | 2027-01-01T17:30 | 1X | 58.5% | 1.71 | — | — | — | REJECT |
+| West Bromwich Albion v Stoke City | 2027-01-01T15:00 | X2 | 57.4% | 1.74 | — | — | — | REJECT |
+| Bristol City v West Ham United | 2027-01-01T15:00 | away | 57.4% | 1.74 | 1.67 (betfair) | 61.1% | -6.1% | REJECT |
+| Swansea City v Charlton Athletic | 2027-01-01T15:00 | over | 57.3% | 1.75 | 1.69 (matchbook) | — | — | REJECT |
+| Norwich City v Lincoln City | 2027-01-01T15:00 | home | 56.3% | 1.78 | 1.70 (smarkets) | 59.3% | -5.1% | REJECT |
+| Norwich City v Lincoln City | 2027-01-01T15:00 | over | 55.7% | 1.80 | 1.73 (leovegas) | 57.8% | -3.6% | REJECT |
+| Millwall v Wolverhampton Wanderers | 2027-01-01T12:30 | 1X | 54.4% | 1.84 | — | — | — | REJECT |
+| Bristol City v West Ham United | 2027-01-01T15:00 | over | 53.9% | 1.85 | 1.81 (matchbook) | — | — | REJECT |
+| West Bromwich Albion v Stoke City | 2027-01-01T15:00 | under | 53.7% | 1.86 | 1.81 (matchbook) | — | — | REJECT |
+| Leeds United v Everton | 2027-01-01T20:00 | under | 52.8% | 1.89 | 1.81 (grosvenor) | 55.2% | -4.5% | REJECT |
 
 ## Paper results (all time)
 
 Selections 4 · settled 4 · pending 0 · win rate 50.0% · avg P 64.3% · avg odds 1.60 · expected net +0.11u · realised net -0.85u · yield -21.2% · max DD 2.00u · longest losing streak 2
 
-Days evaluated 93 · no-bet days 89 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30)
+Days evaluated 94 · no-bet days 90 (2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-11, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-17, 2026-10-18, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-01, 2026-11-02, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-08, 2026-11-09, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-14, 2026-11-15, 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31)
 
 ## Bankroll simulations (descriptive; small samples prove nothing)
 
