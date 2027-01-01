@@ -2,26 +2,31 @@
  "board_version": "stage-a-2",
  "product": "STAGE A PREDICTION BOARD (probability first; NOT a betting card)",
  "principle": "STRONG PREDICTION != VALID BET. Stage B (bet-selection) alone decides bets.",
- "generated_at": "2027-01-01T03:00:52.853930+00:00",
+ "generated_at": "2027-01-01T07:18:17.976073+00:00",
  "strong_prediction_min_probability": 0.7,
  "summary": {
-  "predictions": 89,
-  "strong_predictions": 24,
-  "strong_unique_events": 13,
+  "predictions": 100,
+  "strong_predictions": 29,
+  "strong_unique_events": 18,
   "strong_by_price_status": {
-   "PRICE_QUALITY_FAIL": 1,
+   "POOR_PAYOUT": 2,
+   "PRICE_QUALITY_FAIL": 4,
    "PRICE_UNAVAILABLE": 23
   },
   "all_by_price_status": {
-   "PRICE_QUALITY_FAIL": 50,
+   "POOR_PAYOUT": 4,
+   "PRICE_QUALITY_FAIL": 57,
    "PRICE_UNAVAILABLE": 39
   },
   "duplicate_prediction_rows_collapsed": 0,
   "strong_by_sport": {
+   "basketball": 5,
    "football": 24
   },
   "all_by_sport": {
-   "football": 89
+   "basketball": 6,
+   "football": 89,
+   "icehockey": 5
   }
  },
  "predictions": [
@@ -72,6 +77,98 @@
    "rank": 1
   },
   {
+   "prediction_id": "3a5e7b102a265eea",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|73848306120bddb1683f27c1ce84357a",
+   "event_name": "Dallas Mavericks @ Houston Rockets",
+   "event_start": "2027-01-02T01:40:00+00:00",
+   "event_start_original": "2027-01-02T01:40:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Houston Rockets",
+   "probability": 0.863304,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "p_first_snapshot": 0.863304,
+   "p_current_scan": null,
+   "ledger_probability": 0.8633043478260869,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1101.7",
+   "sigma": 0.014137,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014137,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "85-89.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2027-01-01T07:18:15.202616+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "PRICE_QUALITY_FAIL",
+   "stage_a_label": "STRONG_PREDICTION_PRICE_QUALITY_FAIL",
+   "financially_assessable": false,
+   "price_status_reasons": "COMMISSION_UNKNOWN",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 2
+  },
+  {
+   "prediction_id": "753c1dc227d4b101",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|6aaf2faa33b42f9639075b084d480ddb",
+   "event_name": "San Antonio Spurs @ Washington Wizards",
+   "event_start": "2027-01-01T22:10:00+00:00",
+   "event_start_original": "2027-01-01T22:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "San Antonio Spurs",
+   "probability": 0.843975,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "p_first_snapshot": 0.843975,
+   "p_current_scan": null,
+   "ledger_probability": 0.8439749245414441,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "891.7",
+   "sigma": 0.014137,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014137,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "80-84.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2027-01-01T07:18:15.202616+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "PRICE_QUALITY_FAIL",
+   "stage_a_label": "STRONG_PREDICTION_PRICE_QUALITY_FAIL",
+   "financially_assessable": false,
+   "price_status_reasons": "COMMISSION_UNKNOWN",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 3
+  },
+  {
    "prediction_id": "01fd8c03293523c8",
    "sport": "football",
    "competition": "Championship",
@@ -115,7 +212,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 2
+   "rank": 4
   },
   {
    "prediction_id": "7e1ea8ccd7a3686d",
@@ -161,7 +258,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 3
+   "rank": 5
+  },
+  {
+   "prediction_id": "69aecd2bbce651f2",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|8e77ce35933c6111ecd32e5cfd7bf93f",
+   "event_name": "Philadelphia 76ers @ Milwaukee Bucks",
+   "event_start": "2027-01-02T01:10:00+00:00",
+   "event_start_original": "2027-01-02T01:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Philadelphia 76ers",
+   "probability": 0.814479,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "p_first_snapshot": 0.814479,
+   "p_current_scan": null,
+   "ledger_probability": 0.8144788331554607,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1071.7",
+   "sigma": 0.014137,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014137,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "80-84.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2027-01-01T07:18:15.202616+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "STRONG_PREDICTION_POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "virginbet",
+   "best_clean_odds": 1.19,
+   "best_clean_net_ev": -0.03077,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 6
   },
   {
    "prediction_id": "789ebc0ecfc0a788",
@@ -207,7 +350,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 4
+   "rank": 7
   },
   {
    "prediction_id": "5554af63f9505356",
@@ -253,7 +396,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 5
+   "rank": 8
   },
   {
    "prediction_id": "4868a3bd6148413b",
@@ -299,7 +442,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 6
+   "rank": 9
   },
   {
    "prediction_id": "c7a8b70de039c2fc",
@@ -345,7 +488,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 7
+   "rank": 10
   },
   {
    "prediction_id": "ee020e3c25c432fe",
@@ -391,7 +534,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 8
+   "rank": 11
   },
   {
    "prediction_id": "2fb0544e55183a3b",
@@ -437,7 +580,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 9
+   "rank": 12
   },
   {
    "prediction_id": "ca2d81f3592f8971",
@@ -483,7 +626,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 10
+   "rank": 13
   },
   {
    "prediction_id": "f0ca13909506baa0",
@@ -529,7 +672,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 11
+   "rank": 14
   },
   {
    "prediction_id": "7e4caa38be4eae40",
@@ -575,7 +718,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 12
+   "rank": 15
   },
   {
    "prediction_id": "4d65f5b5ca1cb5e2",
@@ -621,7 +764,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 13
+   "rank": 16
   },
   {
    "prediction_id": "3243bffa611ea85d",
@@ -667,7 +810,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 14
+   "rank": 17
   },
   {
    "prediction_id": "c663807220bec687",
@@ -713,7 +856,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 15
+   "rank": 18
   },
   {
    "prediction_id": "8e51687649f0758a",
@@ -759,7 +902,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 16
+   "rank": 19
+  },
+  {
+   "prediction_id": "3287594de5c81a96",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|4bf3ad85e25b0ca7e0a5a6931312fc6c",
+   "event_name": "Los Angeles Clippers @ Toronto Raptors",
+   "event_start": "2027-01-02T00:40:00+00:00",
+   "event_start_original": "2027-01-02T00:40:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Toronto Raptors",
+   "probability": 0.731693,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "p_first_snapshot": 0.731693,
+   "p_current_scan": null,
+   "ledger_probability": 0.7316932316932316,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1041.7",
+   "sigma": 0.014319,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014319,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "70-74.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2027-01-01T07:18:15.202616+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "STRONG_PREDICTION_POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.31,
+   "best_clean_net_ev": -0.046018,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 20
   },
   {
    "prediction_id": "8c582bfa102782dd",
@@ -805,7 +994,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 17
+   "rank": 21
   },
   {
    "prediction_id": "8807efa7294bfee7",
@@ -851,7 +1040,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 18
+   "rank": 22
+  },
+  {
+   "prediction_id": "9c92fad569ddc1db",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|1ab2241c43e97bc22420e000a1521e9e",
+   "event_name": "Boston Celtics @ Utah Jazz",
+   "event_start": "2027-01-02T02:40:00+00:00",
+   "event_start_original": "2027-01-02T02:40:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Boston Celtics",
+   "probability": 0.729868,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "p_first_snapshot": 0.729868,
+   "p_current_scan": null,
+   "ledger_probability": 0.7298677187282432,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1161.7",
+   "sigma": 0.014319,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014319,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "70-74.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2027-01-01T07:18:15.202616+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "STRONG_PREDICTION",
+   "price_status": "PRICE_QUALITY_FAIL",
+   "stage_a_label": "STRONG_PREDICTION_PRICE_QUALITY_FAIL",
+   "financially_assessable": false,
+   "price_status_reasons": "COMMISSION_UNKNOWN",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 23
   },
   {
    "prediction_id": "68a8285918854150",
@@ -897,7 +1132,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 19
+   "rank": 24
   },
   {
    "prediction_id": "0dc8d1a8042d1461",
@@ -943,7 +1178,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 20
+   "rank": 25
   },
   {
    "prediction_id": "c3dadf335fa9e869",
@@ -989,7 +1224,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 21
+   "rank": 26
   },
   {
    "prediction_id": "8f0d96f3da3a635a",
@@ -1035,7 +1270,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 22
+   "rank": 27
   },
   {
    "prediction_id": "6f12c13168331c4f",
@@ -1081,7 +1316,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 23
+   "rank": 28
   },
   {
    "prediction_id": "e682e71b3ad18b55",
@@ -1127,7 +1362,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 24
+   "rank": 29
   },
   {
    "prediction_id": "6558e0af49df6080",
@@ -1173,7 +1408,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 25
+   "rank": 30
+  },
+  {
+   "prediction_id": "ec3d29e193aa8072",
+   "sport": "basketball",
+   "competition": "NBA",
+   "event_key": "nba|fd7f1e2627194d4c3aac56e52b2313f2",
+   "event_name": "Orlando Magic @ Detroit Pistons",
+   "event_start": "2027-01-02T00:40:00+00:00",
+   "event_start_original": "2027-01-02T00:40:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Detroit Pistons",
+   "probability": 0.682983,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "p_first_snapshot": 0.682983,
+   "p_current_scan": null,
+   "ledger_probability": 0.682982791586998,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "1041.7",
+   "sigma": 0.014319,
+   "sigma_method": "HIST_BAND_WILSON_SE (closing estimator; early-snapshot bias excluded)",
+   "sigma_calibration": 0.014319,
+   "calibration_status": "HOLDOUT_PASSED on closing estimator (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "65-69.9%",
+   "engine_id": "nba_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "VALIDATED_HISTORICAL",
+   "prediction_timestamp": "2027-01-01T07:18:15.202616+00:00",
+   "historical_support": "hist n=12825; holdout DONE (2024-26, n=2629); >=80% coverage 0.209; slope 1.046; >=80% 85.5->87.5; >=90% small n, monitor; live estimator nba_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "PRICE_QUALITY_FAIL",
+   "stage_a_label": "PRICE_QUALITY_FAIL",
+   "financially_assessable": false,
+   "price_status_reasons": "COMMISSION_UNKNOWN",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "2027-01-01T07:18:15.202616+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 31
   },
   {
    "prediction_id": "dd0b03fdc7050984",
@@ -1219,7 +1500,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 26
+   "rank": 32
   },
   {
    "prediction_id": "0d1787bb3e3b2ba2",
@@ -1265,7 +1546,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 27
+   "rank": 33
+  },
+  {
+   "prediction_id": "b23e12eb48f93bda",
+   "sport": "icehockey",
+   "competition": "NHL",
+   "event_key": "nhl|ea45dd769f60f2e0e0770554f0f1d3fe",
+   "event_name": "Minnesota Wild @ Pittsburgh Penguins",
+   "event_start": "2027-01-01T23:10:00+00:00",
+   "event_start_original": "2027-01-01T23:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Minnesota Wild",
+   "probability": 0.638129,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "p_first_snapshot": 0.638129,
+   "p_current_scan": null,
+   "ledger_probability": 0.6381288614298323,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "951.7",
+   "sigma": null,
+   "sigma_method": "NOT_ESTIMATED",
+   "sigma_calibration": null,
+   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "60-64.9%",
+   "engine_id": "nhl_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "PROVISIONAL_PROSPECTIVE",
+   "prediction_timestamp": "2027-01-01T07:18:16.911204+00:00",
+   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "PRICE_QUALITY_FAIL",
+   "stage_a_label": "PRICE_QUALITY_FAIL",
+   "financially_assessable": false,
+   "price_status_reasons": "COMMISSION_UNKNOWN",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 34
   },
   {
    "prediction_id": "ad716196cc022da6",
@@ -1311,7 +1638,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 28
+   "rank": 35
   },
   {
    "prediction_id": "35d63f36c77e2de5",
@@ -1357,7 +1684,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 29
+   "rank": 36
   },
   {
    "prediction_id": "d1e1160bbf84264a",
@@ -1403,7 +1730,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 30
+   "rank": 37
   },
   {
    "prediction_id": "d3a7557c0fe997f9",
@@ -1449,7 +1776,53 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 31
+   "rank": 38
+  },
+  {
+   "prediction_id": "c2275fec94851f65",
+   "sport": "icehockey",
+   "competition": "NHL",
+   "event_key": "nhl|b602c18b40d6e46d9e9b4f1dff9b4d03",
+   "event_name": "Boston Bruins @ Chicago Blackhawks",
+   "event_start": "2027-01-01T20:10:00+00:00",
+   "event_start_original": "2027-01-01T20:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Boston Bruins",
+   "probability": 0.575496,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "p_first_snapshot": 0.575496,
+   "p_current_scan": null,
+   "ledger_probability": 0.5754959159859978,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "771.7",
+   "sigma": null,
+   "sigma_method": "NOT_ESTIMATED",
+   "sigma_calibration": null,
+   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "55-59.9%",
+   "engine_id": "nhl_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "PROVISIONAL_PROSPECTIVE",
+   "prediction_timestamp": "2027-01-01T07:18:16.911204+00:00",
+   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "PRICE_QUALITY_FAIL",
+   "stage_a_label": "PRICE_QUALITY_FAIL",
+   "financially_assessable": false,
+   "price_status_reasons": "COMMISSION_UNKNOWN",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 39
   },
   {
    "prediction_id": "4dc5ad207da96249",
@@ -1495,7 +1868,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 32
+   "rank": 40
   },
   {
    "prediction_id": "d9db984c3be4f26f",
@@ -1541,7 +1914,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 33
+   "rank": 41
   },
   {
    "prediction_id": "0decf5d9961489ed",
@@ -1587,7 +1960,53 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 34
+   "rank": 42
+  },
+  {
+   "prediction_id": "6c3ce5d4174f31d3",
+   "sport": "icehockey",
+   "competition": "NHL",
+   "event_key": "nhl|5ee4c90ae3b0e36645afdfc5b4e6ce29",
+   "event_name": "New Jersey Devils @ Anaheim Ducks",
+   "event_start": "2027-01-01T21:10:00+00:00",
+   "event_start_original": "2027-01-01T21:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "New Jersey Devils",
+   "probability": 0.567175,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "p_first_snapshot": 0.567175,
+   "p_current_scan": null,
+   "ledger_probability": 0.5671746776084408,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "831.7",
+   "sigma": null,
+   "sigma_method": "NOT_ESTIMATED",
+   "sigma_calibration": null,
+   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "55-59.9%",
+   "engine_id": "nhl_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "PROVISIONAL_PROSPECTIVE",
+   "prediction_timestamp": "2027-01-01T07:18:16.911204+00:00",
+   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "smarkets",
+   "best_clean_odds": 1.71,
+   "best_clean_net_ev": -0.038185,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 43
   },
   {
    "prediction_id": "65cb79604780a575",
@@ -1633,7 +2052,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 35
+   "rank": 44
   },
   {
    "prediction_id": "e07a3dacd278ee62",
@@ -1679,7 +2098,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 36
+   "rank": 45
   },
   {
    "prediction_id": "acb1c295b940e219",
@@ -1725,7 +2144,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 37
+   "rank": 46
   },
   {
    "prediction_id": "cab8937be0208936",
@@ -1771,7 +2190,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 38
+   "rank": 47
   },
   {
    "prediction_id": "d543ac8e1cafeafc",
@@ -1817,7 +2236,53 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 39
+   "rank": 48
+  },
+  {
+   "prediction_id": "961f1445f5d1465a",
+   "sport": "icehockey",
+   "competition": "NHL",
+   "event_key": "nhl|f40f7bd395573df6789eb2a286f9ea4f",
+   "event_name": "Florida Panthers @ Nashville Predators",
+   "event_start": "2027-01-01T19:10:00+00:00",
+   "event_start_original": "2027-01-01T19:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "Florida Panthers",
+   "probability": 0.532728,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "p_first_snapshot": 0.532728,
+   "p_current_scan": null,
+   "ledger_probability": 0.5327281414237937,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "711.7",
+   "sigma": null,
+   "sigma_method": "NOT_ESTIMATED",
+   "sigma_calibration": null,
+   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "50-54.9%",
+   "engine_id": "nhl_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "PROVISIONAL_PROSPECTIVE",
+   "prediction_timestamp": "2027-01-01T07:18:16.911204+00:00",
+   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "PRICE_QUALITY_FAIL",
+   "stage_a_label": "PRICE_QUALITY_FAIL",
+   "financially_assessable": false,
+   "price_status_reasons": "COMMISSION_UNKNOWN",
+   "best_clean_source": "",
+   "best_clean_odds": null,
+   "best_clean_net_ev": null,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 0,
+   "price_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 49
   },
   {
    "prediction_id": "bb0088c1df03fe81",
@@ -1863,7 +2328,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 40
+   "rank": 50
   },
   {
    "prediction_id": "16626ae2a1b00419",
@@ -1909,7 +2374,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 41
+   "rank": 51
   },
   {
    "prediction_id": "e24ae64463abe1e2",
@@ -1955,7 +2420,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 42
+   "rank": 52
   },
   {
    "prediction_id": "feefd6d42ffa1501",
@@ -2001,7 +2466,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 43
+   "rank": 53
   },
   {
    "prediction_id": "8bd412b41a18aeb8",
@@ -2047,7 +2512,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 44
+   "rank": 54
   },
   {
    "prediction_id": "6366a513459037d9",
@@ -2093,7 +2558,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 45
+   "rank": 55
   },
   {
    "prediction_id": "f09ee6ed4f751442",
@@ -2139,7 +2604,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 46
+   "rank": 56
   },
   {
    "prediction_id": "8298000c228f2853",
@@ -2185,7 +2650,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 47
+   "rank": 57
   },
   {
    "prediction_id": "a38d8a28cbd74d09",
@@ -2231,7 +2696,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 48
+   "rank": 58
   },
   {
    "prediction_id": "238a1280c22465aa",
@@ -2277,7 +2742,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 49
+   "rank": 59
   },
   {
    "prediction_id": "a23fad648f0454d7",
@@ -2323,7 +2788,53 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 50
+   "rank": 60
+  },
+  {
+   "prediction_id": "eafd7f39fd911ba2",
+   "sport": "icehockey",
+   "competition": "NHL",
+   "event_key": "nhl|641e60c8f48f57a221fc315cb5330534",
+   "event_name": "Philadelphia Flyers @ San Jose Sharks",
+   "event_start": "2027-01-01T21:10:00+00:00",
+   "event_start_original": "2027-01-01T21:10:00+00:00",
+   "start_time_status": "LEDGER_ONLY",
+   "market": "moneyline",
+   "selection": "San Jose Sharks",
+   "probability": 0.501314,
+   "probability_basis": "P_FIRST_SNAPSHOT",
+   "probability_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "p_first_snapshot": 0.501314,
+   "p_current_scan": null,
+   "ledger_probability": 0.5013142174432498,
+   "normalisation": "",
+   "minutes_to_event_at_prediction": "831.7",
+   "sigma": null,
+   "sigma_method": "NOT_ESTIMATED",
+   "sigma_calibration": null,
+   "calibration_status": "GATE_B on SBR closing consensus (live early-snapshot estimator not validated)",
+   "sigma_half_width": null,
+   "exchange_width": null,
+   "probability_band": "50-54.9%",
+   "engine_id": "nhl_moneyline.market",
+   "engine_version": "1",
+   "engine_status": "PROVISIONAL_PROSPECTIVE",
+   "prediction_timestamp": "2027-01-01T07:18:16.911204+00:00",
+   "historical_support": "hist n=13666; holdout DONE (2020-21, n=2350; gate B); >=80% coverage None; holdout slope 1.2193 CI [1.0439, 1.4097]; live estimator nhl_moneyline.market@1-live (calibration transfer NOT_ASSUMED)",
+   "strength": "BELOW_STRONG_THRESHOLD",
+   "price_status": "POOR_PAYOUT",
+   "stage_a_label": "POOR_PAYOUT",
+   "financially_assessable": true,
+   "price_status_reasons": "NO_CLEAN_QUOTE_ABOVE_FAIR",
+   "best_clean_source": "paddypower",
+   "best_clean_odds": 1.95,
+   "best_clean_net_ev": -0.022437,
+   "n_quotes_latest": 1,
+   "n_clean_quotes_latest": 1,
+   "price_observed_at": "2027-01-01T07:18:16.911204+00:00",
+   "is_bet_recommendation": false,
+   "board_version": "stage-a-2",
+   "rank": 61
   },
   {
    "prediction_id": "23f19fdf45ee8fff",
@@ -2369,7 +2880,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 51
+   "rank": 62
   },
   {
    "prediction_id": "51d10aab6c9d3c65",
@@ -2415,7 +2926,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 52
+   "rank": 63
   },
   {
    "prediction_id": "9f74e929d730ae92",
@@ -2461,7 +2972,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 53
+   "rank": 64
   },
   {
    "prediction_id": "08bd86850a85879d",
@@ -2507,7 +3018,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 54
+   "rank": 65
   },
   {
    "prediction_id": "f906865555a6feb4",
@@ -2553,7 +3064,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 55
+   "rank": 66
   },
   {
    "prediction_id": "ab38b3cb22db8772",
@@ -2599,7 +3110,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 56
+   "rank": 67
   },
   {
    "prediction_id": "e02b8d4ae6e690c4",
@@ -2645,7 +3156,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 57
+   "rank": 68
   },
   {
    "prediction_id": "39803fbdbe800efb",
@@ -2691,7 +3202,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 58
+   "rank": 69
   },
   {
    "prediction_id": "be41742b69101dc2",
@@ -2737,7 +3248,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 59
+   "rank": 70
   },
   {
    "prediction_id": "8fd12cbe1b5021b1",
@@ -2783,7 +3294,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 60
+   "rank": 71
   },
   {
    "prediction_id": "80c968a0c1db15ff",
@@ -2829,7 +3340,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 61
+   "rank": 72
   },
   {
    "prediction_id": "a43a5298d97538e0",
@@ -2875,7 +3386,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 62
+   "rank": 73
   },
   {
    "prediction_id": "4cb32c850fa19b35",
@@ -2921,7 +3432,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 63
+   "rank": 74
   },
   {
    "prediction_id": "6bdef3cffa073411",
@@ -2967,7 +3478,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 64
+   "rank": 75
   },
   {
    "prediction_id": "ba43de2b568370e4",
@@ -3013,7 +3524,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 65
+   "rank": 76
   },
   {
    "prediction_id": "ffab49e3cd4d9ec2",
@@ -3059,7 +3570,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 66
+   "rank": 77
   },
   {
    "prediction_id": "bc07eb01f2033db5",
@@ -3105,7 +3616,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 67
+   "rank": 78
   },
   {
    "prediction_id": "bc65eebc6e3f15bd",
@@ -3151,7 +3662,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 68
+   "rank": 79
   },
   {
    "prediction_id": "840db5a7c2bc504d",
@@ -3197,7 +3708,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 69
+   "rank": 80
   },
   {
    "prediction_id": "abaa8f5a2fbfe0f6",
@@ -3243,7 +3754,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 70
+   "rank": 81
   },
   {
    "prediction_id": "fbc780524ead4a2c",
@@ -3289,7 +3800,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 71
+   "rank": 82
   },
   {
    "prediction_id": "7321c079a9be1c62",
@@ -3335,7 +3846,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 72
+   "rank": 83
   },
   {
    "prediction_id": "338bb05f5922b70c",
@@ -3381,7 +3892,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 73
+   "rank": 84
   },
   {
    "prediction_id": "257a292fcd90e89e",
@@ -3427,7 +3938,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 74
+   "rank": 85
   },
   {
    "prediction_id": "5ba471688308be4b",
@@ -3473,7 +3984,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 75
+   "rank": 86
   },
   {
    "prediction_id": "31066076c1ccceba",
@@ -3519,7 +4030,7 @@
    "price_observed_at": "",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 76
+   "rank": 87
   },
   {
    "prediction_id": "1644fd1e51348795",
@@ -3565,7 +4076,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 77
+   "rank": 88
   },
   {
    "prediction_id": "bd19e457d157ec7e",
@@ -3611,7 +4122,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 78
+   "rank": 89
   },
   {
    "prediction_id": "d6f9101a2b45928e",
@@ -3657,7 +4168,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 79
+   "rank": 90
   },
   {
    "prediction_id": "937f0482924d6fe1",
@@ -3703,7 +4214,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 80
+   "rank": 91
   },
   {
    "prediction_id": "cee40adc5f480f98",
@@ -3749,7 +4260,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 81
+   "rank": 92
   },
   {
    "prediction_id": "389bb56ece5082c7",
@@ -3795,7 +4306,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 82
+   "rank": 93
   },
   {
    "prediction_id": "3a28aeb012082192",
@@ -3841,7 +4352,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 83
+   "rank": 94
   },
   {
    "prediction_id": "db1c43b8c5a479fe",
@@ -3887,7 +4398,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 84
+   "rank": 95
   },
   {
    "prediction_id": "ce70888ee076c928",
@@ -3933,7 +4444,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 85
+   "rank": 96
   },
   {
    "prediction_id": "1a9174f630702f25",
@@ -3979,7 +4490,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 86
+   "rank": 97
   },
   {
    "prediction_id": "8f549d7468e91d11",
@@ -4025,7 +4536,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 87
+   "rank": 98
   },
   {
    "prediction_id": "07b15fa83cf013c8",
@@ -4071,7 +4582,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 88
+   "rank": 99
   },
   {
    "prediction_id": "7001ada84a57be56",
@@ -4117,7 +4628,7 @@
    "price_observed_at": "2026-12-31T07:16:34.785357+00:00",
    "is_bet_recommendation": false,
    "board_version": "stage-a-2",
-   "rank": 89
+   "rank": 100
   }
  ]
 }
