@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2027-01-01T15:41Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2027-01-01T16:05Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 188 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 57 · research predictions: 0
+Predictions in the next window: 188 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 57 · research predictions: 192
 
 ## 1. Best predictions today
 
@@ -131,4 +131,197 @@ ENGINE_STATUS_INELIGIBLE 177 · NO_EXECUTABLE_PRICE 84 · P_BELOW_FLOOR 84 · NE
 
 _Model probabilities from research engines. Shown for information and to build a prospective record; they are NOT betting recommendations._
 
-None in the window (corners collector lists no covered-league fixtures yet).
+| Event | Start | Market | Selection | P | Model fair odds | Model | Status |
+|---|---|---|---|---|---|---|---|
+| Monza v Milan (I1) | 2027-01-02 | total_corners | under 11.5 | 83.1% | 1.20 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Moreirense v Academico Viseu (P1) | 2027-01-03 | total_corners | under 11.5 | 79.7% | 1.25 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Celta v La Coruna (SP1) | 2027-01-03 | total_corners | under 11.5 | 76.7% | 1.30 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Fiorentina v Lazio (I1) | 2027-01-02 | total_corners | under 11.5 | 76.7% | 1.30 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Paris FC v Le Havre (F1) | 2027-01-03 | total_corners | under 11.5 | 76.6% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lille v Strasbourg (F1) | 2027-01-03 | total_corners | under 11.5 | 76.4% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brest v Marseille (F1) | 2027-01-02 | total_corners | under 11.5 | 76.2% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Cagliari v Genoa (I1) | 2027-01-02 | total_corners | under 11.5 | 76.0% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Torino v Venezia (I1) | 2027-01-02 | total_corners | under 11.5 | 76.0% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Levante v Valencia (SP1) | 2027-01-02 | total_corners | under 11.5 | 76.0% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Udinese v Atalanta (I1) | 2027-01-03 | total_corners | under 11.5 | 75.7% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monza v Milan (I1) | 2027-01-02 | total_corners | under 10.5 | 74.6% | 1.34 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Malaga v Elche (SP1) | 2027-01-03 | total_corners | under 11.5 | 73.8% | 1.36 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Motherwell v St Johnstone (SC0) | 2027-01-02 | total_corners | over 8.5 | 73.7% | 1.36 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Lisbon v Santa Clara (P1) | 2027-01-02 | total_corners | under 11.5 | 73.1% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monaco v Nice (F1) | 2027-01-02 | total_corners | under 11.5 | 73.0% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Le Mans v Lyon (F1) | 2027-01-03 | total_corners | under 11.5 | 73.0% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Villarreal v Sevilla (SP1) | 2027-01-03 | total_corners | under 11.5 | 72.9% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Dundee United (SC0) | 2027-01-02 | total_corners | over 8.5 | 72.8% | 1.37 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Toulouse v Angers (F1) | 2027-01-02 | total_corners | under 11.5 | 72.2% | 1.38 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bologna v Juventus (I1) | 2027-01-03 | total_corners | under 11.5 | 72.2% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Arsenal v Ipswich (E0) | 2027-01-02 | total_corners | under 11.5 | 72.1% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nott'm Forest v Fulham (E0) | 2027-01-02 | total_corners | under 11.5 | 72.0% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sunderland v Hull (E0) | 2027-01-02 | total_corners | under 11.5 | 71.9% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leeds v Everton (E0) | 2027-01-01 | total_corners | under 11.5 | 71.9% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hearts v Kilmarnock (SC0) | 2027-01-02 | total_corners | over 8.5 | 71.9% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Troyes v Rennes (F1) | 2027-01-02 | total_corners | under 11.5 | 71.5% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brighton v Man United (E0) | 2027-01-02 | total_corners | under 11.5 | 71.4% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lens v Paris SG (F1) | 2027-01-03 | total_corners | under 11.5 | 71.4% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rangers v Celtic (SC0) | 2027-01-03 | total_corners | over 8.5 | 71.4% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Mirren v Aberdeen (SC0) | 2027-01-03 | total_corners | over 8.5 | 71.4% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lorient v Auxerre (F1) | 2027-01-02 | total_corners | under 11.5 | 71.2% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Falkirk v Hibernian (SC0) | 2027-01-02 | total_corners | over 8.5 | 70.8% | 1.41 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Parma v Napoli (I1) | 2027-01-03 | total_corners | under 11.5 | 70.6% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Como v Lecce (I1) | 2027-01-03 | total_corners | under 11.5 | 70.5% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santander v Ath Bilbao (SP1) | 2027-01-03 | total_corners | over 8.5 | 70.4% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Moreirense v Academico Viseu (P1) | 2027-01-03 | total_corners | under 10.5 | 70.2% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Liverpool v Coventry (E0) | 2027-01-02 | total_corners | over 8.5 | 70.0% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Burnley v Sheffield United (E1) | 2027-01-01 | total_corners | under 11.5 | 69.7% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Inter v Sassuolo (I1) | 2027-01-03 | total_corners | under 11.5 | 69.5% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Espanol v Barcelona (SP1) | 2027-01-02 | total_corners | under 11.5 | 69.1% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Newcastle (E0) | 2027-01-03 | total_corners | under 11.5 | 69.1% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Roma v Frosinone (I1) | 2027-01-02 | total_corners | over 8.5 | 68.7% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Aston Villa (E0) | 2027-01-02 | total_corners | under 11.5 | 68.7% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Guimaraes v Rio Ave (P1) | 2027-01-03 | total_corners | under 11.5 | 68.6% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sociedad v Osasuna (SP1) | 2027-01-02 | total_corners | over 8.5 | 68.6% | 1.46 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man City v Tottenham (E0) | 2027-01-03 | total_corners | under 11.5 | 68.0% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Vallecano v Ath Madrid (SP1) | 2027-01-02 | total_corners | over 8.5 | 67.6% | 1.48 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Crystal Palace (E0) | 2027-01-02 | total_corners | over 8.5 | 67.0% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Real Madrid v Getafe (SP1) | 2027-01-03 | total_corners | over 8.5 | 66.9% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Fiorentina v Lazio (I1) | 2027-01-02 | total_corners | under 10.5 | 66.9% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Celta v La Coruna (SP1) | 2027-01-03 | total_corners | under 10.5 | 66.8% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Paris FC v Le Havre (F1) | 2027-01-03 | total_corners | under 10.5 | 66.8% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lille v Strasbourg (F1) | 2027-01-03 | total_corners | under 10.5 | 66.7% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Crystal Palace (E0) | 2027-01-02 | total_corners | under 11.5 | 66.6% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brest v Marseille (F1) | 2027-01-02 | total_corners | under 10.5 | 66.6% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Vallecano v Ath Madrid (SP1) | 2027-01-02 | total_corners | under 11.5 | 66.5% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Torino v Venezia (I1) | 2027-01-02 | total_corners | under 10.5 | 66.4% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Cagliari v Genoa (I1) | 2027-01-02 | total_corners | under 10.5 | 66.3% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Real Madrid v Getafe (SP1) | 2027-01-03 | total_corners | under 11.5 | 66.3% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Levante v Valencia (SP1) | 2027-01-02 | total_corners | under 10.5 | 66.2% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man City v Tottenham (E0) | 2027-01-03 | total_corners | over 8.5 | 66.1% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Udinese v Atalanta (I1) | 2027-01-03 | total_corners | under 10.5 | 65.8% | 1.52 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Aston Villa (E0) | 2027-01-02 | total_corners | over 8.5 | 65.2% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Newcastle (E0) | 2027-01-03 | total_corners | over 8.5 | 65.2% | 1.53 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Guimaraes v Rio Ave (P1) | 2027-01-03 | total_corners | over 8.5 | 65.1% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sociedad v Osasuna (SP1) | 2027-01-02 | total_corners | under 11.5 | 65.1% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Roma v Frosinone (I1) | 2027-01-02 | total_corners | under 11.5 | 65.0% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Espanol v Barcelona (SP1) | 2027-01-02 | total_corners | over 8.5 | 64.8% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Burnley v Sheffield United (E1) | 2027-01-01 | total_corners | over 8.5 | 64.5% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Inter v Sassuolo (I1) | 2027-01-03 | total_corners | over 8.5 | 64.1% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monza v Milan (I1) | 2027-01-02 | total_corners | under 9.5 | 64.1% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Malaga v Elche (SP1) | 2027-01-03 | total_corners | under 10.5 | 63.7% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santander v Ath Bilbao (SP1) | 2027-01-03 | total_corners | under 11.5 | 63.5% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Como v Lecce (I1) | 2027-01-03 | total_corners | over 8.5 | 63.5% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Motherwell v St Johnstone (SC0) | 2027-01-02 | total_corners | over 9.5 | 63.4% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Falkirk v Hibernian (SC0) | 2027-01-02 | total_corners | under 11.5 | 63.2% | 1.58 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Parma v Napoli (I1) | 2027-01-03 | total_corners | over 8.5 | 63.0% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lorient v Auxerre (F1) | 2027-01-02 | total_corners | over 8.5 | 63.0% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monaco v Nice (F1) | 2027-01-02 | total_corners | under 10.5 | 63.0% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Liverpool v Coventry (E0) | 2027-01-02 | total_corners | under 11.5 | 62.9% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Lisbon v Santa Clara (P1) | 2027-01-02 | total_corners | under 10.5 | 62.9% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brighton v Man United (E0) | 2027-01-02 | total_corners | over 8.5 | 62.8% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Le Mans v Lyon (F1) | 2027-01-03 | total_corners | under 10.5 | 62.8% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lens v Paris SG (F1) | 2027-01-03 | total_corners | over 8.5 | 62.7% | 1.59 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Villarreal v Sevilla (SP1) | 2027-01-03 | total_corners | under 10.5 | 62.7% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Troyes v Rennes (F1) | 2027-01-02 | total_corners | over 8.5 | 62.6% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Mirren v Aberdeen (SC0) | 2027-01-03 | total_corners | under 11.5 | 62.6% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rangers v Celtic (SC0) | 2027-01-03 | total_corners | under 11.5 | 62.4% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leeds v Everton (E0) | 2027-01-01 | total_corners | over 8.5 | 62.3% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bologna v Juventus (I1) | 2027-01-03 | total_corners | under 10.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sunderland v Hull (E0) | 2027-01-02 | total_corners | over 8.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nott'm Forest v Fulham (E0) | 2027-01-02 | total_corners | over 8.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Toulouse v Angers (F1) | 2027-01-02 | total_corners | over 8.5 | 62.0% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nott'm Forest v Fulham (E0) | 2027-01-02 | total_corners | under 10.5 | 62.0% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Toulouse v Angers (F1) | 2027-01-02 | total_corners | under 10.5 | 61.9% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bologna v Juventus (I1) | 2027-01-03 | total_corners | over 8.5 | 61.8% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Dundee United (SC0) | 2027-01-02 | total_corners | over 9.5 | 61.8% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Arsenal v Ipswich (E0) | 2027-01-02 | total_corners | over 8.5 | 61.8% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Arsenal v Ipswich (E0) | 2027-01-02 | total_corners | under 10.5 | 61.7% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leeds v Everton (E0) | 2027-01-01 | total_corners | under 10.5 | 61.6% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sunderland v Hull (E0) | 2027-01-02 | total_corners | under 10.5 | 61.5% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Troyes v Rennes (F1) | 2027-01-02 | total_corners | under 10.5 | 61.3% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brighton v Man United (E0) | 2027-01-02 | total_corners | under 10.5 | 61.3% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hearts v Kilmarnock (SC0) | 2027-01-02 | total_corners | under 11.5 | 61.3% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Le Mans v Lyon (F1) | 2027-01-03 | total_corners | over 8.5 | 61.3% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hearts v Kilmarnock (SC0) | 2027-01-02 | total_corners | over 9.5 | 61.2% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Villarreal v Sevilla (SP1) | 2027-01-03 | total_corners | over 8.5 | 61.2% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lens v Paris SG (F1) | 2027-01-03 | total_corners | under 10.5 | 61.2% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monaco v Nice (F1) | 2027-01-02 | total_corners | over 8.5 | 61.0% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Dundee United (SC0) | 2027-01-02 | total_corners | under 11.5 | 60.9% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lorient v Auxerre (F1) | 2027-01-02 | total_corners | under 10.5 | 60.9% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Lisbon v Santa Clara (P1) | 2027-01-02 | total_corners | over 8.5 | 60.8% | 1.64 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Parma v Napoli (I1) | 2027-01-03 | total_corners | under 10.5 | 60.7% | 1.65 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Malaga v Elche (SP1) | 2027-01-03 | total_corners | over 8.5 | 60.2% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Mirren v Aberdeen (SC0) | 2027-01-03 | total_corners | over 9.5 | 60.2% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rangers v Celtic (SC0) | 2027-01-03 | total_corners | over 9.5 | 60.2% | 1.66 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Como v Lecce (I1) | 2027-01-03 | total_corners | under 10.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Falkirk v Hibernian (SC0) | 2027-01-02 | total_corners | over 9.5 | 59.5% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Moreirense v Academico Viseu (P1) | 2027-01-03 | total_corners | under 9.5 | 59.5% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Burnley v Sheffield United (E1) | 2027-01-01 | total_corners | under 10.5 | 59.4% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Inter v Sassuolo (I1) | 2027-01-03 | total_corners | under 10.5 | 59.3% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santander v Ath Bilbao (SP1) | 2027-01-03 | total_corners | over 9.5 | 59.2% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Liverpool v Coventry (E0) | 2027-01-02 | total_corners | over 9.5 | 59.1% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Espanol v Barcelona (SP1) | 2027-01-02 | total_corners | under 10.5 | 59.0% | 1.70 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Newcastle (E0) | 2027-01-03 | total_corners | under 10.5 | 58.5% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Motherwell v St Johnstone (SC0) | 2027-01-02 | total_corners | under 11.5 | 58.4% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Aston Villa (E0) | 2027-01-02 | total_corners | under 10.5 | 58.3% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Udinese v Atalanta (I1) | 2027-01-03 | total_corners | over 8.5 | 58.3% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Guimaraes v Rio Ave (P1) | 2027-01-03 | total_corners | under 10.5 | 57.9% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Cagliari v Genoa (I1) | 2027-01-02 | total_corners | over 8.5 | 57.8% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Torino v Venezia (I1) | 2027-01-02 | total_corners | over 8.5 | 57.8% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Levante v Valencia (SP1) | 2027-01-02 | total_corners | over 8.5 | 57.7% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man City v Tottenham (E0) | 2027-01-03 | total_corners | under 10.5 | 57.6% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brest v Marseille (F1) | 2027-01-02 | total_corners | over 8.5 | 57.4% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Roma v Frosinone (I1) | 2027-01-02 | total_corners | over 9.5 | 57.4% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lille v Strasbourg (F1) | 2027-01-03 | total_corners | over 8.5 | 57.2% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sociedad v Osasuna (SP1) | 2027-01-02 | total_corners | over 9.5 | 57.2% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Paris FC v Le Havre (F1) | 2027-01-03 | total_corners | over 8.5 | 57.1% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Celta v La Coruna (SP1) | 2027-01-03 | total_corners | over 8.5 | 57.1% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Fiorentina v Lazio (I1) | 2027-01-02 | total_corners | over 8.5 | 56.9% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Vallecano v Ath Madrid (SP1) | 2027-01-02 | total_corners | under 10.5 | 56.0% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Vallecano v Ath Madrid (SP1) | 2027-01-02 | total_corners | over 9.5 | 55.9% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Real Madrid v Getafe (SP1) | 2027-01-03 | total_corners | over 9.5 | 55.8% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Crystal Palace (E0) | 2027-01-02 | total_corners | under 10.5 | 55.8% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Fiorentina v Lazio (I1) | 2027-01-02 | total_corners | under 9.5 | 55.7% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Celta v La Coruna (SP1) | 2027-01-03 | total_corners | under 9.5 | 55.6% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Real Madrid v Getafe (SP1) | 2027-01-03 | total_corners | under 10.5 | 55.6% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brentford v Crystal Palace (E0) | 2027-01-02 | total_corners | over 9.5 | 55.6% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lille v Strasbourg (F1) | 2027-01-03 | total_corners | under 9.5 | 55.4% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brest v Marseille (F1) | 2027-01-02 | total_corners | under 9.5 | 55.3% | 1.81 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Paris FC v Le Havre (F1) | 2027-01-03 | total_corners | under 9.5 | 55.3% | 1.81 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Levante v Valencia (SP1) | 2027-01-02 | total_corners | under 9.5 | 54.9% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Torino v Venezia (I1) | 2027-01-02 | total_corners | under 9.5 | 54.7% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Cagliari v Genoa (I1) | 2027-01-02 | total_corners | under 9.5 | 54.6% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Man City v Tottenham (E0) | 2027-01-03 | total_corners | over 9.5 | 54.4% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Udinese v Atalanta (I1) | 2027-01-03 | total_corners | under 9.5 | 54.2% | 1.85 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sociedad v Osasuna (SP1) | 2027-01-02 | total_corners | under 10.5 | 54.1% | 1.85 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Roma v Frosinone (I1) | 2027-01-02 | total_corners | under 10.5 | 54.1% | 1.85 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bournemouth v Aston Villa (E0) | 2027-01-02 | total_corners | over 9.5 | 53.7% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Guimaraes v Rio Ave (P1) | 2027-01-03 | total_corners | over 9.5 | 53.7% | 1.86 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Moreirense v Academico Viseu (P1) | 2027-01-03 | total_corners | over 8.5 | 53.4% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Chelsea v Newcastle (E0) | 2027-01-03 | total_corners | over 9.5 | 53.3% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Espanol v Barcelona (SP1) | 2027-01-02 | total_corners | over 9.5 | 53.2% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Burnley v Sheffield United (E1) | 2027-01-01 | total_corners | over 9.5 | 52.5% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Santander v Ath Bilbao (SP1) | 2027-01-03 | total_corners | under 10.5 | 52.5% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Motherwell v St Johnstone (SC0) | 2027-01-02 | total_corners | over 10.5 | 52.4% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Inter v Sassuolo (I1) | 2027-01-03 | total_corners | over 9.5 | 52.4% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Liverpool v Coventry (E0) | 2027-01-02 | total_corners | under 10.5 | 52.1% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Malaga v Elche (SP1) | 2027-01-03 | total_corners | under 9.5 | 52.0% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Falkirk v Hibernian (SC0) | 2027-01-02 | total_corners | under 10.5 | 52.0% | 1.92 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Como v Lecce (I1) | 2027-01-03 | total_corners | over 9.5 | 51.6% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monza v Milan (I1) | 2027-01-02 | total_corners | under 8.5 | 51.4% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Rangers v Celtic (SC0) | 2027-01-03 | total_corners | under 10.5 | 51.4% | 1.94 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| St Mirren v Aberdeen (SC0) | 2027-01-03 | total_corners | under 10.5 | 51.2% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Le Mans v Lyon (F1) | 2027-01-03 | total_corners | under 9.5 | 51.2% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sp Lisbon v Santa Clara (P1) | 2027-01-02 | total_corners | under 9.5 | 51.2% | 1.95 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Monaco v Nice (F1) | 2027-01-02 | total_corners | under 9.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Villarreal v Sevilla (SP1) | 2027-01-03 | total_corners | under 9.5 | 51.1% | 1.96 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lorient v Auxerre (F1) | 2027-01-02 | total_corners | over 9.5 | 50.8% | 1.97 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Parma v Napoli (I1) | 2027-01-03 | total_corners | over 9.5 | 50.8% | 1.97 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Lens v Paris SG (F1) | 2027-01-03 | total_corners | over 9.5 | 50.7% | 1.97 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Troyes v Rennes (F1) | 2027-01-02 | total_corners | over 9.5 | 50.6% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Brighton v Man United (E0) | 2027-01-02 | total_corners | over 9.5 | 50.6% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Bologna v Juventus (I1) | 2027-01-03 | total_corners | under 9.5 | 50.6% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Toulouse v Angers (F1) | 2027-01-02 | total_corners | under 9.5 | 50.3% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Hearts v Kilmarnock (SC0) | 2027-01-02 | total_corners | under 10.5 | 50.2% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Leeds v Everton (E0) | 2027-01-01 | total_corners | over 9.5 | 50.2% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Sunderland v Hull (E0) | 2027-01-02 | total_corners | over 9.5 | 50.2% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Nott'm Forest v Fulham (E0) | 2027-01-02 | total_corners | under 9.5 | 50.1% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Dundee v Dundee United (SC0) | 2027-01-02 | total_corners | over 10.5 | 50.1% | 2.00 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
+| Arsenal v Ipswich (E0) | 2027-01-02 | total_corners | over 9.5 | 50.0% | 2.00 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
