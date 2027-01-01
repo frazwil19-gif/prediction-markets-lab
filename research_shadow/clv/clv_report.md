@@ -1,6 +1,6 @@
-# CLV report (clv-1, 2026-12-31T23:59Z)
+# CLV report (clv-1, 2027-01-01T00:14Z)
 
-Credits 2026-12: 0 of 100 (0 paid calls). Missed captures logged: 27.
+Credits 2027-01: 0 of 100 (0 paid calls). Missed captures logged: 27.
 
 ## PAPER_BET (live-rule) CLV
 
