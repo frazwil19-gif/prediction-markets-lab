@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2027-01-01T16:05Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2027-01-01T21:48Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 188 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 57 · research predictions: 192
+Predictions in the next window: 172 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 56 · research predictions: 184
 
 ## 1. Best predictions today
 
@@ -29,19 +29,19 @@ _Ranked by probability. A strong prediction is not automatically a bet._
 | 17 | football | Sporting Lisbon v Santa Clara | 2027-01-02T20:30 | double_chance | 12 | 81.7% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.22 | no price | no |
 | 18 | basketball | Philadelphia 76ers @ Milwaukee Bucks | 2027-01-02T01:10 | moneyline | Philadelphia 76ers | 81.4% | 80%+ | 1.4% | VALIDATED | 1.23 | price not usable (stale/wide/unknown commission) | no |
 | 19 | football | Brentford v Crystal Palace | 2027-01-02T15:00 | double_chance | 1X | 81.4% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | no price | no |
-| 20 | football | Espanyol v Barcelona | 2027-01-02T20:00 | 1x2 | away | 81.0% | 80%+ | 2.2% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | 1.19 (smarkets) | no |
+| 20 | football | Espanyol v Barcelona | 2027-01-02T20:00 | 1x2 | away | 81.0% | 80%+ | 2.2% | PROSPECTIVE_SHADOW_LEAGUE | 1.23 | price not usable (stale/wide/unknown commission) | no |
 | 21 | football | Real Sociedad v CA Osasuna | 2027-01-02T17:30 | double_chance | 1X | 80.4% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.24 | no price | no |
 | 22 | football | Rayo Vallecano v Atlético Madrid | 2027-01-02T13:00 | double_chance | X2 | 80.1% | 80%+ | 0.6% | PROSPECTIVE_SHADOW_LEAGUE | 1.25 | no price | no |
-| 23 | football | Leeds United v Everton | 2027-01-01T20:00 | double_chance | 1X | 79.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.26 | no price | no |
-| 24 | football | Toulouse v Angers | 2027-01-02T20:00 | double_chance | 12 | 79.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
-| 25 | football | Nottingham Forest v Fulham | 2027-01-02T15:00 | double_chance | 1X | 77.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
-| 26 | football | Brentford v Crystal Palace | 2027-01-02T15:00 | double_chance | 12 | 77.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
-| 27 | football | Monza v AC Milan | 2027-01-02T19:45 | double_chance | X2 | 77.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
-| 28 | football | Liverpool v Coventry City | 2027-01-02T15:00 | 1x2 | home | 77.1% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.30 | price not usable (stale/wide/unknown commission) | no |
-| 29 | football | Real Sociedad v CA Osasuna | 2027-01-02T17:30 | double_chance | 12 | 77.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.30 | no price | no |
-| 30 | football | Brighton and Hove Albion v Manchester United | 2027-01-02T12:30 | double_chance | 12 | 76.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 31 | football | Rayo Vallecano v Atlético Madrid | 2027-01-02T13:00 | double_chance | 12 | 76.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
-| 32 | football | Brighton and Hove Albion v Manchester United | 2027-01-02T12:30 | double_chance | 1X | 76.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 23 | football | Toulouse v Angers | 2027-01-02T20:00 | double_chance | 12 | 79.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.27 | no price | no |
+| 24 | football | Nottingham Forest v Fulham | 2027-01-02T15:00 | double_chance | 1X | 77.8% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
+| 25 | football | Brentford v Crystal Palace | 2027-01-02T15:00 | double_chance | 12 | 77.7% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
+| 26 | football | Monza v AC Milan | 2027-01-02T19:45 | double_chance | X2 | 77.4% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.29 | no price | no |
+| 27 | football | Liverpool v Coventry City | 2027-01-02T15:00 | 1x2 | home | 77.1% | 70%+ | 1.7% | PROSPECTIVE_SHADOW_LEAGUE | 1.30 | price not usable (stale/wide/unknown commission) | no |
+| 28 | football | Real Sociedad v CA Osasuna | 2027-01-02T17:30 | double_chance | 12 | 77.0% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.30 | no price | no |
+| 29 | football | Brighton and Hove Albion v Manchester United | 2027-01-02T12:30 | double_chance | 12 | 76.2% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 30 | football | Rayo Vallecano v Atlético Madrid | 2027-01-02T13:00 | double_chance | 12 | 76.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 31 | football | Brighton and Hove Albion v Manchester United | 2027-01-02T12:30 | double_chance | 1X | 76.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.31 | no price | no |
+| 32 | americanfootball | Kansas City Chiefs @ Los Angeles Chargers | 2027-01-03T01:01 | moneyline | Kansas City Chiefs | 75.8% | 70%+ | — | VALIDATED | 1.32 | 1.29 (betway) | no |
 | 33 | football | Sunderland v Hull City | 2027-01-02T15:00 | double_chance | 1X | 75.5% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.32 | no price | no |
 | 34 | football | Lorient v Auxerre | 2027-01-02T20:00 | double_chance | 12 | 75.3% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
 | 35 | football | Troyes v Rennes | 2027-01-02T20:00 | double_chance | 12 | 75.1% | 70%+ | 0.4% | PROSPECTIVE_SHADOW_LEAGUE | 1.33 | no price | no |
@@ -80,23 +80,23 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Lorient v Auxerre (2027-01-02T20:00) | double_chance: 1X | 83.0% | 1.21 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Hearts v Kilmarnock (2027-01-02T15:00) | double_chance: 12 | 82.9% | 1.21 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | AS Roma v Frosinone (2027-01-02T17:00) | double_chance: 12 | 82.9% | 1.21 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Arsenal v Ipswich Town (2027-01-02T15:00) | 1x2: home | 82.6% | 1.21 | — | COMMISSION_UNKNOWN, ENGINE_STATUS_INELIGIBLE |
+| Arsenal v Ipswich Town (2027-01-02T15:00) | 1x2: home | 82.6% | 1.21 | — | PRICE_STALE, COMMISSION_UNKNOWN, ENGINE_STATUS_INELIGIBLE |
 | Sporting Lisbon v Santa Clara (2027-01-02T20:30) | double_chance: 12 | 81.7% | 1.22 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Philadelphia 76ers @ Milwaukee Bucks (2027-01-02T01:10) | moneyline: Philadelphia 76ers | 81.4% | 1.23 | — | PRICE_STALE, NET_EV_NOT_POSITIVE |
 | Brentford v Crystal Palace (2027-01-02T15:00) | double_chance: 1X | 81.4% | 1.23 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Espanyol v Barcelona (2027-01-02T20:00) | 1x2: away | 81.0% | 1.23 | 1.19 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
+| Espanyol v Barcelona (2027-01-02T20:00) | 1x2: away | 81.0% | 1.23 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | Real Sociedad v CA Osasuna (2027-01-02T17:30) | double_chance: 1X | 80.4% | 1.24 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Rayo Vallecano v Atlético Madrid (2027-01-02T13:00) | double_chance: X2 | 80.1% | 1.25 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Leeds United v Everton (2027-01-01T20:00) | double_chance: 1X | 79.1% | 1.26 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Toulouse v Angers (2027-01-02T20:00) | double_chance: 12 | 79.0% | 1.27 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Nottingham Forest v Fulham (2027-01-02T15:00) | double_chance: 1X | 77.8% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Brentford v Crystal Palace (2027-01-02T15:00) | double_chance: 12 | 77.7% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Monza v AC Milan (2027-01-02T19:45) | double_chance: X2 | 77.4% | 1.29 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Liverpool v Coventry City (2027-01-02T15:00) | 1x2: home | 77.1% | 1.30 | — | COMMISSION_UNKNOWN, ENGINE_STATUS_INELIGIBLE |
+| Liverpool v Coventry City (2027-01-02T15:00) | 1x2: home | 77.1% | 1.30 | — | PRICE_STALE, COMMISSION_UNKNOWN, ENGINE_STATUS_INELIGIBLE |
 | Real Sociedad v CA Osasuna (2027-01-02T17:30) | double_chance: 12 | 77.0% | 1.30 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Brighton and Hove Albion v Manchester United (2027-01-02T12:30) | double_chance: 12 | 76.2% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Rayo Vallecano v Atlético Madrid (2027-01-02T13:00) | double_chance: 12 | 76.1% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Brighton and Hove Albion v Manchester United (2027-01-02T12:30) | double_chance: 1X | 76.1% | 1.31 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Kansas City Chiefs @ Los Angeles Chargers (2027-01-03T01:01) | moneyline: Kansas City Chiefs | 75.8% | 1.32 | 1.29 | NET_EV_NOT_POSITIVE |
 | Sunderland v Hull City (2027-01-02T15:00) | double_chance: 1X | 75.5% | 1.32 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Lorient v Auxerre (2027-01-02T20:00) | double_chance: 12 | 75.3% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Troyes v Rennes (2027-01-02T20:00) | double_chance: 12 | 75.1% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -105,7 +105,6 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Monza v AC Milan (2027-01-02T19:45) | double_chance: 12 | 74.6% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | AS Monaco v Nice (2027-01-02T20:00) | double_chance: 1X | 74.0% | 1.35 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Bournemouth v Aston Villa (2027-01-02T17:30) | double_chance: 12 | 73.8% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Leeds United v Everton (2027-01-01T20:00) | double_chance: 12 | 73.6% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Motherwell v St Johnstone (2027-01-02T15:00) | double_chance: 1X | 73.4% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Brest v Marseille (2027-01-02T16:00) | double_chance: 12 | 73.4% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Dundee FC v Dundee United (2027-01-02T12:30) | double_chance: 12 | 73.4% | 1.36 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -115,17 +114,17 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Nottingham Forest v Fulham (2027-01-02T15:00) | double_chance: 12 | 73.0% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Falkirk F.C. v Hibernian (2027-01-02T15:00) | double_chance: 12 | 72.9% | 1.37 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Troyes v Rennes (2027-01-02T20:00) | double_chance: X2 | 72.5% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Burnley v Sheffield United (2027-01-01T17:30) | double_chance: 12 | 72.3% | 1.38 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
+| Washington Commanders @ Jacksonville Jaguars (2027-01-02T21:31) | moneyline: Jacksonville Jaguars | 72.0% | 1.39 | — | COMMISSION_UNKNOWN |
 | Fiorentina v Lazio (2027-01-02T14:00) | double_chance: X2 | 71.8% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Sunderland v Hull City (2027-01-02T15:00) | double_chance: 12 | 71.2% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Levante v Valencia (2027-01-02T15:15) | double_chance: 12 | 71.2% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Torino v Venezia (2027-01-02T14:00) | double_chance: 12 | 71.1% | 1.41 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Sporting Lisbon v Santa Clara (2027-01-02T20:30) | 1x2: home | 70.7% | 1.41 | 1.36 | NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
+| Sporting Lisbon v Santa Clara (2027-01-02T20:30) | 1x2: home | 70.7% | 1.41 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | Torino v Venezia (2027-01-02T14:00) | double_chance: 1X | 70.6% | 1.42 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 177 · NO_EXECUTABLE_PRICE 84 · P_BELOW_FLOOR 84 · NET_EV_NOT_POSITIVE 51 · COMMISSION_UNKNOWN 38 · PRICE_STALE 11
+ENGINE_STATUS_INELIGIBLE 163 · PRICE_STALE 92 · NO_EXECUTABLE_PRICE 78 · P_BELOW_FLOOR 78 · NET_EV_NOT_POSITIVE 46 · COMMISSION_UNKNOWN 33
 
 ## 4. Research predictions — not money eligible
 
@@ -157,7 +156,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Arsenal v Ipswich (E0) | 2027-01-02 | total_corners | under 11.5 | 72.1% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nott'm Forest v Fulham (E0) | 2027-01-02 | total_corners | under 11.5 | 72.0% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sunderland v Hull (E0) | 2027-01-02 | total_corners | under 11.5 | 71.9% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Leeds v Everton (E0) | 2027-01-01 | total_corners | under 11.5 | 71.9% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Hearts v Kilmarnock (SC0) | 2027-01-02 | total_corners | over 8.5 | 71.9% | 1.39 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Troyes v Rennes (F1) | 2027-01-02 | total_corners | under 11.5 | 71.5% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brighton v Man United (E0) | 2027-01-02 | total_corners | under 11.5 | 71.4% | 1.40 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -171,7 +169,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Santander v Ath Bilbao (SP1) | 2027-01-03 | total_corners | over 8.5 | 70.4% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Moreirense v Academico Viseu (P1) | 2027-01-03 | total_corners | under 10.5 | 70.2% | 1.42 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Liverpool v Coventry (E0) | 2027-01-02 | total_corners | over 8.5 | 70.0% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Burnley v Sheffield United (E1) | 2027-01-01 | total_corners | under 11.5 | 69.7% | 1.43 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Inter v Sassuolo (I1) | 2027-01-03 | total_corners | under 11.5 | 69.5% | 1.44 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Espanol v Barcelona (SP1) | 2027-01-02 | total_corners | under 11.5 | 69.1% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Chelsea v Newcastle (E0) | 2027-01-03 | total_corners | under 11.5 | 69.1% | 1.45 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -202,7 +199,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Sociedad v Osasuna (SP1) | 2027-01-02 | total_corners | under 11.5 | 65.1% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Roma v Frosinone (I1) | 2027-01-02 | total_corners | under 11.5 | 65.0% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Espanol v Barcelona (SP1) | 2027-01-02 | total_corners | over 8.5 | 64.8% | 1.54 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Burnley v Sheffield United (E1) | 2027-01-01 | total_corners | over 8.5 | 64.5% | 1.55 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Inter v Sassuolo (I1) | 2027-01-03 | total_corners | over 8.5 | 64.1% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Monza v Milan (I1) | 2027-01-02 | total_corners | under 9.5 | 64.1% | 1.56 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Malaga v Elche (SP1) | 2027-01-03 | total_corners | under 10.5 | 63.7% | 1.57 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -222,7 +218,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Troyes v Rennes (F1) | 2027-01-02 | total_corners | over 8.5 | 62.6% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | St Mirren v Aberdeen (SC0) | 2027-01-03 | total_corners | under 11.5 | 62.6% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Rangers v Celtic (SC0) | 2027-01-03 | total_corners | under 11.5 | 62.4% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Leeds v Everton (E0) | 2027-01-01 | total_corners | over 8.5 | 62.3% | 1.60 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Bologna v Juventus (I1) | 2027-01-03 | total_corners | under 10.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sunderland v Hull (E0) | 2027-01-02 | total_corners | over 8.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nott'm Forest v Fulham (E0) | 2027-01-02 | total_corners | over 8.5 | 62.2% | 1.61 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -233,7 +228,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Dundee v Dundee United (SC0) | 2027-01-02 | total_corners | over 9.5 | 61.8% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Arsenal v Ipswich (E0) | 2027-01-02 | total_corners | over 8.5 | 61.8% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Arsenal v Ipswich (E0) | 2027-01-02 | total_corners | under 10.5 | 61.7% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Leeds v Everton (E0) | 2027-01-01 | total_corners | under 10.5 | 61.6% | 1.62 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sunderland v Hull (E0) | 2027-01-02 | total_corners | under 10.5 | 61.5% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Troyes v Rennes (F1) | 2027-01-02 | total_corners | under 10.5 | 61.3% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brighton v Man United (E0) | 2027-01-02 | total_corners | under 10.5 | 61.3% | 1.63 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -253,7 +247,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Como v Lecce (I1) | 2027-01-03 | total_corners | under 10.5 | 60.0% | 1.67 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Falkirk v Hibernian (SC0) | 2027-01-02 | total_corners | over 9.5 | 59.5% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Moreirense v Academico Viseu (P1) | 2027-01-03 | total_corners | under 9.5 | 59.5% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Burnley v Sheffield United (E1) | 2027-01-01 | total_corners | under 10.5 | 59.4% | 1.68 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Inter v Sassuolo (I1) | 2027-01-03 | total_corners | under 10.5 | 59.3% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Santander v Ath Bilbao (SP1) | 2027-01-03 | total_corners | over 9.5 | 59.2% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Liverpool v Coventry (E0) | 2027-01-02 | total_corners | over 9.5 | 59.1% | 1.69 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -297,7 +290,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Moreirense v Academico Viseu (P1) | 2027-01-03 | total_corners | over 8.5 | 53.4% | 1.87 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Chelsea v Newcastle (E0) | 2027-01-03 | total_corners | over 9.5 | 53.3% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Espanol v Barcelona (SP1) | 2027-01-02 | total_corners | over 9.5 | 53.2% | 1.88 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Burnley v Sheffield United (E1) | 2027-01-01 | total_corners | over 9.5 | 52.5% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Santander v Ath Bilbao (SP1) | 2027-01-03 | total_corners | under 10.5 | 52.5% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Motherwell v St Johnstone (SC0) | 2027-01-02 | total_corners | over 10.5 | 52.4% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Inter v Sassuolo (I1) | 2027-01-03 | total_corners | over 9.5 | 52.4% | 1.91 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -320,7 +312,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Bologna v Juventus (I1) | 2027-01-03 | total_corners | under 9.5 | 50.6% | 1.98 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Toulouse v Angers (F1) | 2027-01-02 | total_corners | under 9.5 | 50.3% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Hearts v Kilmarnock (SC0) | 2027-01-02 | total_corners | under 10.5 | 50.2% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Leeds v Everton (E0) | 2027-01-01 | total_corners | over 9.5 | 50.2% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sunderland v Hull (E0) | 2027-01-02 | total_corners | over 9.5 | 50.2% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Nott'm Forest v Fulham (E0) | 2027-01-02 | total_corners | under 9.5 | 50.1% | 1.99 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Dundee v Dundee United (SC0) | 2027-01-02 | total_corners | over 10.5 | 50.1% | 2.00 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |

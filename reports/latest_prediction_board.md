@@ -2,9 +2,9 @@
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 49 · Valid predictions: 250 · Sports: basketball, football, icehockey
-Counts: >=70: 78 · >=75: 48 · >=80: 29 · >=85: 15 · >=90: 7 · >=95: 1
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 483
+Upcoming events: 45 · Valid predictions: 234 · Sports: americanfootball, basketball, football, icehockey
+Counts: >=70: 77 · >=75: 48 · >=80: 29 · >=85: 15 · >=90: 7 · >=95: 1
+Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 472
 
 ## Top predictions (P ≥ 80%)
 
@@ -51,15 +51,15 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 483
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
 | nba_moneyline.market | VALIDATED_HISTORICAL / AWAITING_SEASON | 407 | 368 | EARLY | 43 | 83.8% → 90.7% |
 | nhl_moneyline.market | PROVISIONAL_PROSPECTIVE / COLLECTING | 242 | 196 | EARLY | 0 | — → — |
-| nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 71 | 55 | EARLY | 4 | 84.4% → 100.0% |
+| nfl_moneyline.market | VALIDATED_HISTORICAL / COLLECTING | 73 | 55 | EARLY | 4 | 84.4% → 100.0% |
 | football_double_chance.derived_1x2 | PROVISIONAL_PROSPECTIVE / COLLECTING | 2697 | 21 | COLLECTING | 1 | 80.2% → 0.0% |
 
 ## System health
 
 - daily_scan: OK (last 2027-01-01T15:41:05.034109+00:00)
 - settlement: OK (last 2027-01-01T01:52:27.140224+00:00)
-- tennis_board: OK (last 2027-01-01T07:18:13.554699+00:00)
-- ci_tests: OK (last 2027-01-01T15:41:05.747221+00:00)
+- tennis_board: OK (last 2027-01-01T21:48:41.750076+00:00)
+- ci_tests: OK (last 2027-01-01T21:48:42.164829+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 

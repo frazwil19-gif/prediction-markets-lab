@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2027-01-01T15:41Z · events scanned 49 · valid predictions 250 · high-P (≥70%) 78 · priced 94 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 250 · new paper bets 0 · Money Card qualified 0
+Run 2027-01-01T21:48Z · events scanned 45 · valid predictions 234 · high-P (≥70%) 77 · priced 89 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 234 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 239 · P_BELOW_FLOOR 114 · NO_EXECUTABLE_PRICE 114 · NET_EV_NOT_POSITIVE 71 · COMMISSION_UNKNOWN 42 · PRICE_STALE 11
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 225 · PRICE_STALE 124 · P_BELOW_FLOOR 108 · NO_EXECUTABLE_PRICE 108 · NET_EV_NOT_POSITIVE 66 · COMMISSION_UNKNOWN 37
 
 ## Candidates (latest run, best price per prediction)
 
@@ -41,7 +41,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 239 · P_BELOW_FLOOR 114 · 
 | Espanyol v Barcelona | 2027-01-02T20:00 | away | 80.9% | 1.24 | 1.19 (smarkets) | 84.3% | -4.0% | REJECT |
 | Real Sociedad v CA Osasuna | 2027-01-02T17:30 | 1X | 80.4% | 1.24 | — | — | — | REJECT |
 | Rayo Vallecano v Atlético Madrid | 2027-01-02T13:00 | X2 | 80.1% | 1.25 | — | — | — | REJECT |
-| Leeds United v Everton | 2027-01-01T20:00 | 1X | 79.1% | 1.26 | — | — | — | REJECT |
 | Toulouse v Angers | 2027-01-02T20:00 | 12 | 79.0% | 1.27 | — | — | — | REJECT |
 | Nottingham Forest v Fulham | 2027-01-02T15:00 | 1X | 77.8% | 1.29 | — | — | — | REJECT |
 | Brentford v Crystal Palace | 2027-01-02T15:00 | 12 | 77.7% | 1.29 | — | — | — | REJECT |
@@ -52,6 +51,7 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 239 · P_BELOW_FLOOR 114 · 
 | Rangers v Celtic | 2027-01-03T12:00 | 1X | 76.8% | 1.30 | — | — | — | REJECT |
 | Rangers v Celtic | 2027-01-03T12:00 | 12 | 76.5% | 1.31 | — | — | — | REJECT |
 | Inter Milan v Sassuolo | 2027-01-03T11:30 | home | 76.4% | 1.31 | 1.26 (smarkets) | 79.7% | -4.2% | REJECT |
+| Chelsea v Newcastle United | 2027-01-03T14:00 | 12 | 76.3% | 1.31 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
