@@ -1,4 +1,4 @@
-# DAILY PREDICTION BOARD — 2026-12-31
+# DAILY PREDICTION BOARD — 2027-01-01
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
@@ -19,8 +19,8 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 84
 
 | Engine | Status | Predictions | Settled | Maturity | ≥80% settled | ≥80% pred → actual |
 |---|---|---|---|---|---|---|
-| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2589 | 1149 | EARLY | 4 | 81.1% → 100.0% |
-| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 399 | 364 | EARLY | 0 | — → — |
+| football_1x2.market_consensus | VALIDATED_HISTORICAL / COLLECTING | 2589 | 1233 | EARLY | 5 | 81.4% → 100.0% |
+| football_ou25.market | VALIDATED_HISTORICAL / COLLECTING | 399 | 388 | EARLY | 0 | — → — |
 | football_btts.market_implied_poisson | RESEARCH_VALIDATED / NOT_WIRED | 0 | 0 | COLLECTING | 0 | — → — |
 | atp_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 224 | 209 | EARLY | 31 | 86.9% → 77.4% |
 | wta_match_winner.betfair_market | VALIDATED_HISTORICAL / COLLECTING | 201 | 177 | EARLY | 31 | 89.3% → 80.6% |
@@ -34,7 +34,7 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 84
 - daily_scan: OK (last 2026-12-31T07:16:39.590231+00:00)
 - settlement: OK (last 2026-12-31T01:37:45.473834+00:00)
 - tennis_board: OK (last 2026-12-31T16:16:36.073892+00:00)
-- ci_tests: OK (last 2026-12-31T16:16:36.978542+00:00)
+- ci_tests: OK (last 2027-01-01T01:52:04.178529+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 
