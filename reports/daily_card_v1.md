@@ -1,8 +1,8 @@
-# Daily Prediction Board & Bet Card — 2027-01-02T13:59Z (card-v1.2)
+# Daily Prediction Board & Bet Card — 2027-01-02T14:49Z (card-v1.2)
 
 **Mode: PAPER — unattended prospective validation (real-money betting paused; nothing to place)** · bankroll £50 · default stake £1 · daily cap £5
 
-Predictions in the next window: 300 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 97 · research predictions: 176
+Predictions in the next window: 288 · bets: 0 (£0, 0.0% of bankroll) · strong predictions with poor price: 93 · research predictions: 168
 
 ## 1. Best predictions today
 
@@ -127,7 +127,6 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Lorient v Auxerre (2027-01-02T20:00) | double_chance: 12 | 75.3% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Troyes v Rennes (2027-01-02T20:00) | double_chance: 12 | 75.1% | 1.33 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Como v Lecce (2027-01-03T14:00) | 1x2: home | 74.9% | 1.34 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
-| Fiorentina v Lazio (2027-01-02T14:00) | double_chance: 12 | 74.9% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | AS Monaco v Nice (2027-01-02T20:00) | double_chance: 12 | 74.7% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Le Mans FC v Lyon (2027-01-03T14:00) | double_chance: X2 | 74.6% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Monza v AC Milan (2027-01-02T19:45) | double_chance: 12 | 74.6% | 1.34 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
@@ -151,21 +150,18 @@ _Not qualified: the price is below fair after costs. Never rescued with other pr
 | Washington Commanders @ Jacksonville Jaguars (2027-01-02T21:31) | moneyline: Jacksonville Jaguars | 72.0% | 1.39 | — | PRICE_STALE, COMMISSION_UNKNOWN |
 | Bologna v Juventus (2027-01-03T19:45) | double_chance: 12 | 71.9% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Udinese v Atalanta BC (2027-01-03T14:00) | double_chance: X2 | 71.8% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Fiorentina v Lazio (2027-01-02T14:00) | double_chance: X2 | 71.8% | 1.39 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Indianapolis Colts @ Cleveland Browns (2027-01-03T18:01) | moneyline: Cleveland Browns | 71.6% | 1.40 | — | COMMISSION_UNKNOWN |
 | Sunderland v Hull City (2027-01-02T15:00) | double_chance: 12 | 71.2% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Levante v Valencia (2027-01-02T15:15) | double_chance: 12 | 71.2% | 1.40 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
-| Torino v Venezia (2027-01-02T14:00) | double_chance: 12 | 71.1% | 1.41 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Moreirense FC v Académico de Viseu (2027-01-03T15:30) | double_chance: 12 | 70.8% | 1.41 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Sporting Lisbon v Santa Clara (2027-01-02T20:30) | 1x2: home | 70.7% | 1.41 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | Chicago Blackhawks @ Dallas Stars (2027-01-03T01:10) | moneyline: Dallas Stars | 70.7% | 1.42 | — | COMMISSION_UNKNOWN |
-| Torino v Venezia (2027-01-02T14:00) | double_chance: 1X | 70.6% | 1.42 | — | NO_EXECUTABLE_PRICE, ENGINE_STATUS_INELIGIBLE |
 | Paris FC v Le Havre (2027-01-03T16:15) | 1x2: home | 70.4% | 1.42 | — | PRICE_STALE, NET_EV_NOT_POSITIVE, ENGINE_STATUS_INELIGIBLE |
 | Los Angeles Lakers @ Chicago Bulls (2027-01-03T01:10) | moneyline: Los Angeles Lakers | 70.2% | 1.42 | — | COMMISSION_UNKNOWN |
 
 ### Why predictions in the window were not bets
 
-ENGINE_STATUS_INELIGIBLE 262 · PRICE_STALE 138 · NO_EXECUTABLE_PRICE 126 · P_BELOW_FLOOR 126 · NET_EV_NOT_POSITIVE 97 · COMMISSION_UNKNOWN 46
+ENGINE_STATUS_INELIGIBLE 250 · PRICE_STALE 132 · NO_EXECUTABLE_PRICE 120 · P_BELOW_FLOOR 120 · NET_EV_NOT_POSITIVE 92 · COMMISSION_UNKNOWN 46
 
 ## 4. Research predictions — not money eligible
 
@@ -176,12 +172,10 @@ _Model probabilities from research engines. Shown for information and to build a
 | Monza v Milan (I1) | 2027-01-02 | total_corners | under 11.5 | 83.1% | 1.20 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Moreirense v Academico Viseu (P1) | 2027-01-03 | total_corners | under 11.5 | 79.7% | 1.25 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Celta v La Coruna (SP1) | 2027-01-03 | total_corners | under 11.5 | 76.7% | 1.30 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Fiorentina v Lazio (I1) | 2027-01-02 | total_corners | under 11.5 | 76.7% | 1.30 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Paris FC v Le Havre (F1) | 2027-01-03 | total_corners | under 11.5 | 76.6% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Lille v Strasbourg (F1) | 2027-01-03 | total_corners | under 11.5 | 76.4% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Estoril v Maritimo (P1) | 2027-01-04 | total_corners | under 11.5 | 76.3% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brest v Marseille (F1) | 2027-01-02 | total_corners | under 11.5 | 76.2% | 1.31 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Torino v Venezia (I1) | 2027-01-02 | total_corners | under 11.5 | 76.0% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Levante v Valencia (SP1) | 2027-01-02 | total_corners | under 11.5 | 76.0% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Udinese v Atalanta (I1) | 2027-01-03 | total_corners | under 11.5 | 75.7% | 1.32 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Monza v Milan (I1) | 2027-01-02 | total_corners | under 10.5 | 74.6% | 1.34 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -219,14 +213,12 @@ _Model probabilities from research engines. Shown for information and to build a
 | Man City v Tottenham (E0) | 2027-01-03 | total_corners | under 11.5 | 68.0% | 1.47 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brentford v Crystal Palace (E0) | 2027-01-02 | total_corners | over 8.5 | 67.0% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Real Madrid v Getafe (SP1) | 2027-01-03 | total_corners | over 8.5 | 66.9% | 1.49 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Fiorentina v Lazio (I1) | 2027-01-02 | total_corners | under 10.5 | 66.9% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Celta v La Coruna (SP1) | 2027-01-03 | total_corners | under 10.5 | 66.8% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Paris FC v Le Havre (F1) | 2027-01-03 | total_corners | under 10.5 | 66.8% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Lille v Strasbourg (F1) | 2027-01-03 | total_corners | under 10.5 | 66.7% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brentford v Crystal Palace (E0) | 2027-01-02 | total_corners | under 11.5 | 66.6% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Estoril v Maritimo (P1) | 2027-01-04 | total_corners | under 10.5 | 66.6% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brest v Marseille (F1) | 2027-01-02 | total_corners | under 10.5 | 66.6% | 1.50 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Torino v Venezia (I1) | 2027-01-02 | total_corners | under 10.5 | 66.4% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Real Madrid v Getafe (SP1) | 2027-01-03 | total_corners | under 11.5 | 66.3% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Levante v Valencia (SP1) | 2027-01-02 | total_corners | under 10.5 | 66.2% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Man City v Tottenham (E0) | 2027-01-03 | total_corners | over 8.5 | 66.1% | 1.51 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -292,7 +284,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Bournemouth v Aston Villa (E0) | 2027-01-02 | total_corners | under 10.5 | 58.3% | 1.71 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Udinese v Atalanta (I1) | 2027-01-03 | total_corners | over 8.5 | 58.3% | 1.72 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Guimaraes v Rio Ave (P1) | 2027-01-03 | total_corners | under 10.5 | 57.9% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Torino v Venezia (I1) | 2027-01-02 | total_corners | over 8.5 | 57.8% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Levante v Valencia (SP1) | 2027-01-02 | total_corners | over 8.5 | 57.7% | 1.73 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Man City v Tottenham (E0) | 2027-01-03 | total_corners | under 10.5 | 57.6% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Estoril v Maritimo (P1) | 2027-01-04 | total_corners | over 8.5 | 57.5% | 1.74 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -302,10 +293,8 @@ _Model probabilities from research engines. Shown for information and to build a
 | Sociedad v Osasuna (SP1) | 2027-01-02 | total_corners | over 9.5 | 57.2% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Paris FC v Le Havre (F1) | 2027-01-03 | total_corners | over 8.5 | 57.1% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Celta v La Coruna (SP1) | 2027-01-03 | total_corners | over 8.5 | 57.1% | 1.75 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Fiorentina v Lazio (I1) | 2027-01-02 | total_corners | over 8.5 | 56.9% | 1.76 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Real Madrid v Getafe (SP1) | 2027-01-03 | total_corners | over 9.5 | 55.8% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brentford v Crystal Palace (E0) | 2027-01-02 | total_corners | under 10.5 | 55.8% | 1.79 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Fiorentina v Lazio (I1) | 2027-01-02 | total_corners | under 9.5 | 55.7% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Celta v La Coruna (SP1) | 2027-01-03 | total_corners | under 9.5 | 55.6% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Real Madrid v Getafe (SP1) | 2027-01-03 | total_corners | under 10.5 | 55.6% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Brentford v Crystal Palace (E0) | 2027-01-02 | total_corners | over 9.5 | 55.6% | 1.80 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
@@ -314,7 +303,6 @@ _Model probabilities from research engines. Shown for information and to build a
 | Paris FC v Le Havre (F1) | 2027-01-03 | total_corners | under 9.5 | 55.3% | 1.81 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Estoril v Maritimo (P1) | 2027-01-04 | total_corners | under 9.5 | 55.2% | 1.81 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Levante v Valencia (SP1) | 2027-01-02 | total_corners | under 9.5 | 54.9% | 1.82 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
-| Torino v Venezia (I1) | 2027-01-02 | total_corners | under 9.5 | 54.7% | 1.83 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Man City v Tottenham (E0) | 2027-01-03 | total_corners | over 9.5 | 54.4% | 1.84 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Udinese v Atalanta (I1) | 2027-01-03 | total_corners | under 9.5 | 54.2% | 1.85 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
 | Sociedad v Osasuna (SP1) | 2027-01-02 | total_corners | under 10.5 | 54.1% | 1.85 | corners-A-1.0 | RESEARCH — NOT MONEY ELIGIBLE |
