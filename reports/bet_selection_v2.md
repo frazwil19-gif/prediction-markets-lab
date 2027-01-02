@@ -4,9 +4,9 @@ _Paper only. Real money disabled. Not a betting card; the Money Card is separate
 
 ## Latest run funnel
 
-Run 2027-01-02T07:20Z · events scanned 48 · valid predictions 289 · high-P (≥70%) 93 · priced 130 · PAPER_BET 0 · MULTI-research 0 · WATCH 0 · REJECT 289 · new paper bets 0 · Money Card qualified 0
+Run 2027-01-02T13:59Z · events scanned 80 · valid predictions 300 · high-P (≥70%) 98 · priced 128 · PAPER_BET 0 · MULTI-research 2 · WATCH 0 · REJECT 298 · new paper bets 0 · Money Card qualified 0
 
-Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 287 · P_BELOW_FLOOR 138 · NO_EXECUTABLE_PRICE 138 · NET_EV_NOT_POSITIVE 95 · COMMISSION_UNKNOWN 21 · PRICE_STALE 5
+Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 262 · PRICE_STALE 138 · P_BELOW_FLOOR 126 · NO_EXECUTABLE_PRICE 126 · NET_EV_NOT_POSITIVE 97 · COMMISSION_UNKNOWN 46
 
 ## Candidates (latest run, best price per prediction)
 
@@ -19,6 +19,8 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 287 · P_BELOW_FLOOR 138 · 
 | Liverpool v Coventry City | 2027-01-02T15:00 | 1X | 90.8% | 1.10 | — | — | — | REJECT |
 | Inter Milan v Sassuolo | 2027-01-03T11:30 | 1X | 90.7% | 1.10 | — | — | — | REJECT |
 | Como v Lecce | 2027-01-03T14:00 | 1X | 90.5% | 1.11 | — | — | — | REJECT |
+| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03T21:26 | San Francisco 49ers | 90.3% | 1.11 | 1.08 (matchbook) | — | — | REJECT |
+| Buffalo Bills @ Miami Dolphins | 2027-01-03T18:01 | Buffalo Bills | 89.8% | 1.11 | 1.08 (matchbook) | — | — | REJECT |
 | Sporting Lisbon v Santa Clara | 2027-01-02T20:30 | 1X | 89.1% | 1.12 | — | — | — | REJECT |
 | Paris FC v Le Havre | 2027-01-03T16:15 | 1X | 88.4% | 1.13 | — | — | — | REJECT |
 | Arsenal v Ipswich Town | 2027-01-02T15:00 | 12 | 88.2% | 1.13 | — | — | — | REJECT |
@@ -30,18 +32,19 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 287 · P_BELOW_FLOOR 138 · 
 | Inter Milan v Sassuolo | 2027-01-03T11:30 | 12 | 85.9% | 1.16 | — | — | — | REJECT |
 | Como v Lecce | 2027-01-03T14:00 | 12 | 84.4% | 1.18 | — | — | — | REJECT |
 | Toulouse v Angers | 2027-01-02T20:00 | 1X | 84.2% | 1.19 | — | — | — | REJECT |
+| Sacramento Kings @ Phoenix Suns | 2027-01-03T02:10 | Phoenix Suns | 83.6% | 1.20 | 1.16 (smarkets) | 86.4% | -3.3% | MULTI_RESEARCH_ELIGIBLE |
 | AS Roma v Frosinone | 2027-01-02T17:00 | 1X | 83.1% | 1.20 | — | — | — | REJECT |
 | Lorient v Auxerre | 2027-01-02T20:00 | 1X | 83.0% | 1.21 | — | — | — | REJECT |
 | Hearts v Kilmarnock | 2027-01-02T15:00 | 12 | 82.9% | 1.21 | — | — | — | REJECT |
 | Vitória SC v Rio Ave FC | 2027-01-03T20:30 | 1X | 82.9% | 1.21 | — | — | — | REJECT |
 | AS Roma v Frosinone | 2027-01-02T17:00 | 12 | 82.9% | 1.21 | — | — | — | REJECT |
+| Utah Jazz @ Oklahoma City Thunder | 2027-01-03T01:10 | Oklahoma City Thunder | 82.3% | 1.22 | 1.17 (smarkets) | 85.7% | -4.0% | MULTI_RESEARCH_ELIGIBLE |
 | Paris FC v Le Havre | 2027-01-03T16:15 | 12 | 82.0% | 1.22 | — | — | — | REJECT |
 | Sporting Lisbon v Santa Clara | 2027-01-02T20:30 | 12 | 81.7% | 1.22 | — | — | — | REJECT |
 | Arsenal v Ipswich Town | 2027-01-02T15:00 | home | 81.6% | 1.22 | 1.18 (ladbrokes) | 84.7% | -3.7% | REJECT |
 | Brentford v Crystal Palace | 2027-01-02T15:00 | 1X | 81.4% | 1.23 | — | — | — | REJECT |
 | Real Sociedad v CA Osasuna | 2027-01-02T17:30 | 1X | 80.4% | 1.24 | — | — | — | REJECT |
 | Parma v Napoli | 2027-01-03T17:00 | 12 | 80.3% | 1.25 | — | — | — | REJECT |
-| Rayo Vallecano v Atlético Madrid | 2027-01-02T13:00 | X2 | 80.1% | 1.25 | — | — | — | REJECT |
 | RC Lens v Paris Saint Germain | 2027-01-03T19:45 | X2 | 80.1% | 1.25 | — | — | — | REJECT |
 | Espanyol v Barcelona | 2027-01-02T20:00 | away | 79.5% | 1.26 | 1.22 (coral) | 82.0% | -3.0% | REJECT |
 | Manchester City v Tottenham Hotspur | 2027-01-03T16:30 | 1X | 79.4% | 1.26 | — | — | — | REJECT |
@@ -49,9 +52,6 @@ Reason codes (latest run): ENGINE_STATUS_INELIGIBLE 287 · P_BELOW_FLOOR 138 · 
 | RC Lens v Paris Saint Germain | 2027-01-03T19:45 | 12 | 78.8% | 1.27 | — | — | — | REJECT |
 | Real Racing Club de Santander v Athletic Bilbao | 2027-01-03T17:30 | 12 | 78.0% | 1.28 | — | — | — | REJECT |
 | Nottingham Forest v Fulham | 2027-01-02T15:00 | 1X | 77.8% | 1.29 | — | — | — | REJECT |
-| Vitória SC v Rio Ave FC | 2027-01-03T20:30 | 12 | 77.8% | 1.29 | — | — | — | REJECT |
-| Real Racing Club de Santander v Athletic Bilbao | 2027-01-03T17:30 | X2 | 77.7% | 1.29 | — | — | — | REJECT |
-| Brentford v Crystal Palace | 2027-01-02T15:00 | 12 | 77.7% | 1.29 | — | — | — | REJECT |
 
 ## Paper results (all time)
 
