@@ -1,8 +1,8 @@
-# STAGE A PREDICTION BOARD — 2027-01-02T01:55Z (stage-a-2)
+# STAGE A PREDICTION BOARD — 2027-01-02T02:48Z (stage-a-2)
 
 _Probability first. Ranked by estimated probability only. **A strong prediction is not a bet** — price status is descriptive; Stage B (bet-selection) alone decides bets._
 
-Predictions: 228 · strong (P ≥ 70%): 73 on 38 events · strong by price status: PRICE_QUALITY_FAIL 10 · PRICE_UNAVAILABLE 63
+Predictions: 227 · strong (P ≥ 70%): 72 on 37 events · strong by price status: PRICE_QUALITY_FAIL 9 · PRICE_UNAVAILABLE 63
 
 | # | Sport | Event | Start (UTC) | Market | Selection | P | P first snapshot | P current scan | σ | Engine | Calibration status | Stage A status | Why not assessable | Best clean price | Net EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -65,20 +65,19 @@ Predictions: 228 · strong (P ≥ 70%): 73 on 38 events · strong by price statu
 | 57 | football | Dundee FC v Dundee United | 2027-01-02T12:30 | double_chance | 12 | 73.4% | 73.4% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 58 | football | Motherwell v St Johnstone | 2027-01-02T15:00 | double_chance | 12 | 73.4% | 73.4% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 | 59 | football | Le Mans FC v Lyon | 2027-01-03T14:00 | double_chance | 12 | 73.2% | 73.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 60 | basketball | Boston Celtics @ Utah Jazz | 2027-01-02T02:40 | moneyline | Boston Celtics | 73.0% | 73.0% | — | 1.4% | nba_moneyline.market | HOLDOUT_PASSED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
-| 61 | football | Nottingham Forest v Fulham | 2027-01-02T15:00 | double_chance | 12 | 73.0% | 73.0% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 62 | football | Falkirk F.C. v Hibernian | 2027-01-02T15:00 | double_chance | 12 | 72.9% | 72.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 63 | football | St Mirren v Aberdeen | 2027-01-03T14:30 | double_chance | 12 | 72.6% | 72.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 64 | football | Troyes v Rennes | 2027-01-02T20:00 | double_chance | X2 | 72.5% | 72.5% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 65 | americanfootball | Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:31 | moneyline | Jacksonville Jaguars | 72.0% | 72.0% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
-| 66 | football | Udinese v Atalanta BC | 2027-01-03T14:00 | double_chance | X2 | 71.8% | 71.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 67 | football | Fiorentina v Lazio | 2027-01-02T14:00 | double_chance | X2 | 71.8% | 71.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 68 | football | Sunderland v Hull City | 2027-01-02T15:00 | double_chance | 12 | 71.2% | 71.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 69 | football | Levante v Valencia | 2027-01-02T15:15 | double_chance | 12 | 71.2% | 71.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 70 | football | Torino v Venezia | 2027-01-02T14:00 | double_chance | 12 | 71.1% | 71.1% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 71 | football | Moreirense FC v Académico de Viseu | 2027-01-03T15:30 | double_chance | 12 | 70.8% | 70.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
-| 72 | football | Sporting Lisbon v Santa Clara | 2027-01-02T20:30 | 1x2 | home | 70.7% | 70.7% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
-| 73 | football | Torino v Venezia | 2027-01-02T14:00 | double_chance | 1X | 70.6% | 70.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 60 | football | Nottingham Forest v Fulham | 2027-01-02T15:00 | double_chance | 12 | 73.0% | 73.0% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 61 | football | Falkirk F.C. v Hibernian | 2027-01-02T15:00 | double_chance | 12 | 72.9% | 72.9% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 62 | football | St Mirren v Aberdeen | 2027-01-03T14:30 | double_chance | 12 | 72.6% | 72.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 63 | football | Troyes v Rennes | 2027-01-02T20:00 | double_chance | X2 | 72.5% | 72.5% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 64 | americanfootball | Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:31 | moneyline | Jacksonville Jaguars | 72.0% | 72.0% | — | — | nfl_moneyline.market | GATE_A | STRONG_PREDICTION_PRICE_QUALITY_FAIL | COMMISSION_UNKNOWN|PRICE_STALE | — | — |
+| 65 | football | Udinese v Atalanta BC | 2027-01-03T14:00 | double_chance | X2 | 71.8% | 71.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 66 | football | Fiorentina v Lazio | 2027-01-02T14:00 | double_chance | X2 | 71.8% | 71.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 67 | football | Sunderland v Hull City | 2027-01-02T15:00 | double_chance | 12 | 71.2% | 71.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 68 | football | Levante v Valencia | 2027-01-02T15:15 | double_chance | 12 | 71.2% | 71.2% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 69 | football | Torino v Venezia | 2027-01-02T14:00 | double_chance | 12 | 71.1% | 71.1% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 70 | football | Moreirense FC v Académico de Viseu | 2027-01-03T15:30 | double_chance | 12 | 70.8% | 70.8% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
+| 71 | football | Sporting Lisbon v Santa Clara | 2027-01-02T20:30 | 1x2 | home | 70.7% | 70.7% | — | 1.7% | football_1x2.market_consensus | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_QUALITY_FAIL | PRICE_STALE | — | — |
+| 72 | football | Torino v Venezia | 2027-01-02T14:00 | double_chance | 1X | 70.6% | 70.6% | — | 0.4% | football_double_chance.derived_1x2 | LEAGUE_SHADOW_NOT_TRANSFERRED | STRONG_PREDICTION_PRICE_UNAVAILABLE | NO_EXECUTABLE_PRICE | — | — |
 
 P = P current scan when one exists, else P first snapshot (football 1X2: normalised H/D/A triplet; raw kept in the ledger). Ranking uses P only.
 ⟳ = start time rescheduled since first observation (est-1: the current provider start is used).
