@@ -1,10 +1,10 @@
-# DAILY PREDICTION BOARD — 2027-01-01
+# DAILY PREDICTION BOARD — 2027-01-02
 
 _Paper research board: what is most likely to happen. Not a betting card (see the Money Card)._
 
-Upcoming events: 45 · Valid predictions: 234 · Sports: americanfootball, basketball, football, icehockey
-Counts: >=70: 77 · >=75: 48 · >=80: 29 · >=85: 15 · >=90: 7 · >=95: 1
-Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 472
+Upcoming events: 39 · Valid predictions: 228 · Sports: americanfootball, basketball, football
+Counts: >=70: 73 · >=75: 45 · >=80: 26 · >=85: 14 · >=90: 7 · >=95: 1
+Settled yesterday: 192 · System: **HEALTHY** · API credits (last observed): 472
 
 ## Top predictions (P ≥ 80%)
 
@@ -22,11 +22,9 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 472
 | football | Espanyol v Barcelona | 2027-01-02T20:00 | double_chance | 12 | 88.2% | 1.13 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Hearts v Kilmarnock | 2027-01-02T15:00 | double_chance | 1X | 87.0% | 1.15 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.11 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Real Madrid v Getafe | 2027-01-03T15:15 | 1x2 | home | 86.9% | 1.15 | 85-89.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.10 (odds_api:Smarkets) | no | yes |
-| basketball | Dallas Mavericks @ Houston Rockets | 2027-01-02T01:40 | moneyline | Houston Rockets | 86.3% | 1.16 | 85-89.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.15 (odds_api:matchbook) | no | yes |
 | football | Liverpool v Coventry City | 2027-01-02T15:00 | double_chance | 12 | 86.3% | 1.16 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.15 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Inter Milan v Sassuolo | 2027-01-03T11:30 | double_chance | 12 | 85.9% | 1.16 | 85-89.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.14 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Como v Lecce | 2027-01-03T14:00 | double_chance | 12 | 84.4% | 1.18 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| basketball | San Antonio Spurs @ Washington Wizards | 2027-01-01T22:10 | moneyline | San Antonio Spurs | 84.4% | 1.18 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.15 (odds_api:matchbook) | no | yes |
 | football | Toulouse v Angers | 2027-01-02T20:00 | double_chance | 1X | 84.2% | 1.19 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.17 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | AS Roma v Frosinone | 2027-01-02T17:00 | double_chance | 1X | 83.1% | 1.20 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.18 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Lorient v Auxerre | 2027-01-02T20:00 | double_chance | 1X | 83.0% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.16 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
@@ -34,7 +32,6 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 472
 | football | AS Roma v Frosinone | 2027-01-02T17:00 | double_chance | 12 | 82.9% | 1.21 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Arsenal v Ipswich Town | 2027-01-02T15:00 | 1x2 | home | 82.5% | 1.21 | 80-84.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.17 (odds_api:Matchbook) | no | yes |
 | football | Sporting Lisbon v Santa Clara | 2027-01-02T20:30 | double_chance | 12 | 81.7% | 1.22 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.20 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
-| basketball | Philadelphia 76ers @ Milwaukee Bucks | 2027-01-02T01:10 | moneyline | Philadelphia 76ers | 81.4% | 1.23 | 80-84.9% | nba_moneyline.market@1 | VALIDATED_HISTORICAL | 1.19 (odds_api:virginbet) | no | yes |
 | football | Brentford v Crystal Palace | 2027-01-02T15:00 | double_chance | 1X | 81.4% | 1.23 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.21 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
 | football | Espanyol v Barcelona | 2027-01-02T20:00 | 1x2 | away | 80.9% | 1.24 | 80-84.9% | football_1x2.market_consensus@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.19 (odds_api:Smarkets) | no | yes |
 | football | Real Sociedad v CA Osasuna | 2027-01-02T17:30 | double_chance | 1X | 80.4% | 1.24 | 80-84.9% | football_double_chance.derived_1x2@1 | PROSPECTIVE_SHADOW_LEAGUE | 1.22 (SYNTHETIC_DUTCH_BEST_1X2) | no | yes |
@@ -59,7 +56,7 @@ Settled yesterday: 0 · System: **HEALTHY** · API credits (last observed): 472
 - daily_scan: OK (last 2027-01-01T15:41:05.034109+00:00)
 - settlement: OK (last 2027-01-01T01:52:27.140224+00:00)
 - tennis_board: OK (last 2027-01-01T21:48:41.750076+00:00)
-- ci_tests: OK (last 2027-01-01T21:48:42.164829+00:00)
+- ci_tests: OK (last 2027-01-02T01:55:18.371965+00:00)
 
 ⟳ = start rescheduled since first observation; the current provider start is shown (rule est-1).
 

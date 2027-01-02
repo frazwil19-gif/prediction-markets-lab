@@ -1,13 +1,13 @@
 {
  "report_version": "qtc-2",
- "generated_at": "2027-01-01T01:52:26.664434+00:00",
+ "generated_at": "2027-01-02T01:55:34.492794+00:00",
  "capacity_rule_version": "bsv2-4",
  "paper_bets_by_rule_version": {
   "bsv2-1": 9,
   "bsv2-3": 1,
   "bsv2-4": 3
  },
- "runs_under_current_rule": 287,
+ "runs_under_current_rule": 290,
  "expected_vs_realised": {
   "settled_bets": 12,
   "stake_per_bet_gbp": 1.0,
@@ -21,10 +21,10 @@
  },
  "capacity": {
   "qualifying_bets": 3,
-  "days_observed": 93,
+  "days_observed": 94,
   "observed_window": [
    "2026-10-01",
-   "2027-01-01"
+   "2027-01-02"
   ],
   "days_with_a_qualifying_bet": 3,
   "qualifying_per_day": 0.03,
@@ -100,15 +100,15 @@
   },
   "flat_turnover": {
    "\u00a31": {
-    "monthly_turnover_gbp": 0.97,
-    "monthly_expected_profit_gbp": 0.03
+    "monthly_turnover_gbp": 0.96,
+    "monthly_expected_profit_gbp": 0.02
    },
    "\u00a35": {
-    "monthly_turnover_gbp": 4.84,
-    "monthly_expected_profit_gbp": 0.13
+    "monthly_turnover_gbp": 4.79,
+    "monthly_expected_profit_gbp": 0.12
    },
    "\u00a310": {
-    "monthly_turnover_gbp": 9.68,
+    "monthly_turnover_gbp": 9.57,
     "monthly_expected_profit_gbp": 0.25
    }
   },
@@ -117,9 +117,9 @@
     "stake_gbp": 1.0,
     "daily_cap_gbp": 5.0,
     "max_bets_per_day": 5,
-    "expected_profit_per_month_theoretical_gbp": 0.03,
-    "expected_profit_per_month_after_daily_cap_gbp": 0.03,
-    "expected_turnover_per_month_gbp": 0.97
+    "expected_profit_per_month_theoretical_gbp": 0.02,
+    "expected_profit_per_month_after_daily_cap_gbp": 0.02,
+    "expected_turnover_per_month_gbp": 0.96
    },
    "\u00a3100": {
     "stake_gbp": 2.0,
@@ -127,15 +127,15 @@
     "max_bets_per_day": 5,
     "expected_profit_per_month_theoretical_gbp": 0.05,
     "expected_profit_per_month_after_daily_cap_gbp": 0.05,
-    "expected_turnover_per_month_gbp": 1.94
+    "expected_turnover_per_month_gbp": 1.91
    },
    "\u00a3250": {
     "stake_gbp": 5.0,
     "daily_cap_gbp": 25.0,
     "max_bets_per_day": 5,
-    "expected_profit_per_month_theoretical_gbp": 0.13,
-    "expected_profit_per_month_after_daily_cap_gbp": 0.13,
-    "expected_turnover_per_month_gbp": 4.84
+    "expected_profit_per_month_theoretical_gbp": 0.12,
+    "expected_profit_per_month_after_daily_cap_gbp": 0.12,
+    "expected_turnover_per_month_gbp": 4.79
    },
    "\u00a3500": {
     "stake_gbp": 10.0,
@@ -143,7 +143,7 @@
     "max_bets_per_day": 5,
     "expected_profit_per_month_theoretical_gbp": 0.25,
     "expected_profit_per_month_after_daily_cap_gbp": 0.25,
-    "expected_turnover_per_month_gbp": 9.68
+    "expected_turnover_per_month_gbp": 9.57
    },
    "\u00a31000": {
     "stake_gbp": 20.0,
@@ -151,7 +151,7 @@
     "max_bets_per_day": 5,
     "expected_profit_per_month_theoretical_gbp": 0.5,
     "expected_profit_per_month_after_daily_cap_gbp": 0.5,
-    "expected_turnover_per_month_gbp": 19.35
+    "expected_turnover_per_month_gbp": 19.15
    }
   },
   "limits": {
@@ -164,14 +164,14 @@
   "caveat": "Expected profit uses the model's own EV estimates; real edge is unproven until settled results and CLV accrue."
  },
  "rejections": {
-  "predictions_evaluated": 6701,
+  "predictions_evaluated": 6939,
   "rejections_by_reason": {
-   "ENGINE_STATUS_INELIGIBLE": 5577,
-   "NET_EV_NOT_POSITIVE": 2824,
-   "P_BELOW_FLOOR": 2613,
-   "NO_EXECUTABLE_PRICE": 2589,
-   "COMMISSION_UNKNOWN": 682,
-   "PRICE_STALE": 78,
+   "ENGINE_STATUS_INELIGIBLE": 5802,
+   "NET_EV_NOT_POSITIVE": 2892,
+   "P_BELOW_FLOOR": 2721,
+   "NO_EXECUTABLE_PRICE": 2697,
+   "COMMISSION_UNKNOWN": 721,
+   "PRICE_STALE": 79,
    "PREDICTION_NOT_VALID": 66,
    "EXCHANGE_SPREAD_TOO_WIDE": 34,
    "NET_EV_BELOW_PAPER_GATE": 13,

@@ -1,4 +1,4 @@
-# Daily Paper Bet Card — 2027-01-01T21:48Z
+# Daily Paper Bet Card — 2027-01-02T01:55Z
 
 **PAPER ONLY. Not a real-money card. No bet here may be placed with real money without a MONEY_ELIGIBILITY_REVIEW and Fraser's explicit approval.**
 

@@ -1,4 +1,4 @@
-# BET-SELECTION V2 — PAPER RESEARCH (2027-01-01)
+# BET-SELECTION V2 — PAPER RESEARCH (2027-01-02)
 
 _Paper only. Real money disabled. Not a betting card; the Money Card is separate and unchanged._
 
